@@ -39,7 +39,7 @@ export default {
   plugins: ['~plugins/sofbox.js'],
 
   router: {
-    base: '/sofbox-vue/'
+    base: '/'
   },
 
   /*

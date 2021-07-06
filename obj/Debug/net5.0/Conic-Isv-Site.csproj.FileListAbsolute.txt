@@ -40,7 +40,6 @@ C:\Users\tana pc\source\repos\Conic-Isv-Site\Conic-Isv-Site\obj\Debug\net5.0\Con
 C:\Users\tana pc\source\repos\Conic-Isv-Site\Conic-Isv-Site\obj\Debug\net5.0\Conic-Isv-Site.csproj.CopyComplete
 C:\ErpSolution\Conic-Isv-Site\bin\Debug\net5.0\appsettings.Development.json
 C:\ErpSolution\Conic-Isv-Site\bin\Debug\net5.0\appsettings.json
-C:\ErpSolution\Conic-Isv-Site\bin\Debug\net5.0\VueJsUi\dist\_nuxt\manifest.d055ea36.json
 C:\ErpSolution\Conic-Isv-Site\bin\Debug\net5.0\VueJsUi\documentation\assets\plugins\jquery-match-height\bower.json
 C:\ErpSolution\Conic-Isv-Site\bin\Debug\net5.0\VueJsUi\documentation\assets\plugins\jquery-match-height\matchHeight.jquery.json
 C:\ErpSolution\Conic-Isv-Site\bin\Debug\net5.0\VueJsUi\documentation\assets\plugins\jquery-scrollTo\bower.json
@@ -89,3 +88,5 @@ C:\ErpSolution\Conic-Isv-Site\obj\Debug\net5.0\ref\Conic-Isv-Site.dll
 C:\ErpSolution\Conic-Isv-Site\obj\Debug\net5.0\Conic-Isv-Site.pdb
 C:\ErpSolution\Conic-Isv-Site\obj\Debug\net5.0\Conic-Isv-Site.genruntimeconfig.cache
 C:\ErpSolution\Conic-Isv-Site\obj\Debug\net5.0\Conic-Isv-Site.csproj.CopyComplete
+C:\ErpSolution\Conic-Isv-Site\bin\Debug\net5.0\VueJsUi\dist\_nuxt\manifest.271a0400.json
+C:\ErpSolution\Conic-Isv-Site\obj\Debug\net5.0\Conic-Isv-Site.csproj.AssemblyReference.cache

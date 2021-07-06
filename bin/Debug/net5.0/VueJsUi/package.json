@@ -1,8 +1,8 @@
 {
-  "name": "sofbox-vue",
+  "name": "Conic-ISV-Site",
   "version": "1.0.0",
-  "description": "Sofbox Vue Landing page",
-  "author": "Goldenmace",
+  "description": "Conic Vue Landing page",
+  "author": "Taha shweiki",
   "private": true,
   "scripts": {
     "dev": "nuxt",
