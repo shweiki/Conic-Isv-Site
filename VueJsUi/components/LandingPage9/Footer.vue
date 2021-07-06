@@ -33,7 +33,7 @@
         </div>
         <div class="col-lg-6 col-md-7 col-sm-12">
           <div class="iq-copyright">
-            © Copyright 2018 Conic Developed by <a href="https://iqonicthemes.com/">Iqonic Themes</a>.
+            © Copyright 2018 Sofbox Developed by <a href="https://iqonicthemes.com/">Iqonic Themes</a>.
           </div>
         </div>
       </div>
@@ -42,10 +42,10 @@
 </template>
 
 <script>
-import FooterMain from '../Conic/Partials/Footer/FooterMain'
-import FooterLogo from '../Conic/Partials/FooterComponents/FooterLogo'
-import FooterAddress from '../Conic/Partials/FooterComponents/FooterAddress'
-import FooterLinks from '../Conic/Partials/FooterComponents/FooterLinks'
+import FooterMain from '../sofbox/Partials/Footer/FooterMain'
+import FooterLogo from '../sofbox/Partials/FooterComponents/FooterLogo'
+import FooterAddress from '../sofbox/Partials/FooterComponents/FooterAddress'
+import FooterLinks from '../sofbox/Partials/FooterComponents/FooterLinks'
 import logoImg from '../../assets/images/logo.png'
 
 export default {
@@ -68,7 +68,7 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-email-outline',
-          text: 'mail@Conic.com'
+          text: 'mail@sofbox.com'
         }
       ],
       footerHome: [

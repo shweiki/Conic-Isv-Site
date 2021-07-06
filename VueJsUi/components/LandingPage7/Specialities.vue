@@ -5,7 +5,7 @@
                 <div class="row">
                     <div class="col-sm-12">
                         <div class="heading-title">
-                        <h3 class="title iq-tw-7">Conic Specialities </h3>
+                        <h3 class="title iq-tw-7">Sofbox Specialities </h3>
                         <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
                         </div>
                     </div>

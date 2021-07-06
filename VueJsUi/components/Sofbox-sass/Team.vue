@@ -33,7 +33,7 @@
           <BlackCardStyle3 class-name="wow slideInUp">
             <template v-slot:cardMedia>
               <div class="team-img">
-                <img src="../../assets/Conic-sass-black/images/team/03.jpg" class="img-fluid" alt="images">
+                <img src="../../assets/sofbox-sass-black/images/team/03.jpg" class="img-fluid" alt="images">
               </div>
             </template>
             <template v-slot:cardContent>
@@ -53,7 +53,7 @@
           <BlackCardStyle3 class-name="wow slideInUp mb-0" :right="false">
             <template v-slot:cardMedia>
               <div class="team-img">
-                <img src="../../assets/Conic-sass-black/images/team/04.jpg" class="img-fluid" alt="images">
+                <img src="../../assets/sofbox-sass-black/images/team/04.jpg" class="img-fluid" alt="images">
               </div>
             </template>
             <template v-slot:cardContent>
@@ -83,11 +83,11 @@ export default {
       teams: [
         {
           class: 'wow slideInUp',
-          src: require('../../assets/Conic-sass-black/images/team/01.jpg')
+          src: require('../../assets/sofbox-sass-black/images/team/01.jpg')
         },
         {
           class: 'wow slideInUp mb-0',
-          src: require('../../assets/Conic-sass-black/images/team/02.jpg')
+          src: require('../../assets/sofbox-sass-black/images/team/02.jpg')
         }
       ]
     }

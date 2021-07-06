@@ -3,7 +3,7 @@
     <div class="container">
       <div class="row align-items-center">
         <div class="col-lg-6">
-          <img class="img-fluid" src="../../assets/Conic-v2/images/home-5/508.jpeg" alt="img">
+          <img class="img-fluid" src="../../assets/sofbox-v2/images/home-5/508.jpeg" alt="img">
         </div>
         <div class="col-lg-6">
           <VTwoSectionTitle :title-section-prop="titleSectionProp" />

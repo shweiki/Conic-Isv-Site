@@ -14,7 +14,7 @@
 </template>
 
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 
 import Home from '../../components/LandingPage6/Home'
 import About from '../../components/LandingPage6/About'
@@ -26,7 +26,7 @@ import Clients from '../../components/LandingPage6/Clients'
 import Contact from '../../components/LandingPage1/Contact'
 import Footer from '../../components/LandingPage6/Footer'
 /*
-import Loader from '../../components/Conic/Loader'
+import Loader from '../../components/sofbox/Loader'
 */
 export default {
   name: 'Index',
@@ -42,7 +42,7 @@ export default {
     Team,
     Features },
   mounted () {
-    Conic.index()
+    sofbox.index()
   }
 }
 </script>

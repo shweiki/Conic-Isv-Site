@@ -23,10 +23,10 @@ export default {
       },
 
       postList: [
-        { title: 'Life Lack Meaning', description: 'It is a long established fact that a reader will be distracted by the readable.', datetime: 'November 28, 2019', image: require('../../assets/Conic-v2/images/home-5/512.jpeg') },
-        { title: 'Life Lack Meaning', description: 'It is a long established fact that a reader will be distracted by the readable.', datetime: 'November 28, 2019', image: require('../../assets/Conic-v2/images/home-5/513.jpeg') },
-        { title: 'Life Lack Meaning', description: 'It is a long established fact that a reader will be distracted by the readable.', datetime: 'November 28, 2019', image: require('../../assets/Conic-v2/images/home-5/514.jpeg') },
-        { title: 'Life Lack Meaning', description: 'It is a long established fact that a reader will be distracted by the readable.', datetime: 'November 28, 2019', image: require('../../assets/Conic-v2/images/home-5/515.jpeg') }
+        { title: 'Life Lack Meaning', description: 'It is a long established fact that a reader will be distracted by the readable.', datetime: 'November 28, 2019', image: require('../../assets/sofbox-v2/images/home-5/512.jpeg') },
+        { title: 'Life Lack Meaning', description: 'It is a long established fact that a reader will be distracted by the readable.', datetime: 'November 28, 2019', image: require('../../assets/sofbox-v2/images/home-5/513.jpeg') },
+        { title: 'Life Lack Meaning', description: 'It is a long established fact that a reader will be distracted by the readable.', datetime: 'November 28, 2019', image: require('../../assets/sofbox-v2/images/home-5/514.jpeg') },
+        { title: 'Life Lack Meaning', description: 'It is a long established fact that a reader will be distracted by the readable.', datetime: 'November 28, 2019', image: require('../../assets/sofbox-v2/images/home-5/515.jpeg') }
       ]
     }
   }

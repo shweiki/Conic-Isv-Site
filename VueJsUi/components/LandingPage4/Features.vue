@@ -9,7 +9,7 @@
         <div class="col-lg-6 col-md-12">
           <div class="heading-title left text-left mt-md-3">
             <h3 class="iq-tw-7 iq-mb-25 title">
-              Conic Service
+              Sofbox Service
             </h3>
           </div>
           <p class="iq-mb-25">

@@ -5,7 +5,7 @@
         <div class="col-md-12 col-lg-6">
           <div class="heading-title left text-left">
             <h3 class="iq-tw-7 iq-mb-25 title">
-              What Conic can do ?
+              What sofbox can do ?
             </h3>
           </div>
           <div class=" text-discover iq-mb-25">

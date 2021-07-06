@@ -31,18 +31,18 @@
 </template>
 
 <script>
-import { Conic } from '../../assets/app/app'
-import Footer from '../../components/Conic-sass/Footer'
-import Detail from '../../components/Conic-sass/Detail'
+import { sofbox } from '../../assets/app/app'
+import Footer from '../../components/Sofbox-sass/Footer'
+import Detail from '../../components/Sofbox-sass/Detail'
 export default {
   name: 'Index',
-  layout: 'ConicSass',
+  layout: 'SofboxSass',
   components: {
     Footer,
     Detail
   },
   mounted () {
-    Conic.index()
+    sofbox.index()
   }
 }
 </script>

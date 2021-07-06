@@ -5,8 +5,8 @@
         <div class="row">
           <div class="col-sm-12">
             <div class="heading-title">
-              <h3 class="title iq-tw-7">What is Conic ?</h3>
-              <p>Conic is a sleek, clean and powerful landing page template</p>
+              <h3 class="title iq-tw-7">What is sofbox ?</h3>
+              <p>Sofbox is a sleek, clean and powerful landing page template</p>
             </div>
           </div>
         </div>
@@ -18,7 +18,7 @@
                 <h5 class="iq-tw-7 iq-mt-25 iq-mb-15">
                   Easy to Customize
                 </h5>
-                <p>Conic allows easily to customize the template as per your business needs. Also it makes easy to tailor-made.</p>
+                <p>Sofbox allows easily to customize the template as per your business needs. Also it makes easy to tailor-made.</p>
               </div>
             </CardStyle5>
           </div>
@@ -40,7 +40,7 @@
                 <h5 class="iq-tw-7 iq-mt-25 iq-mb-15">
                   Unique Design
                 </h5>
-                <p>Conic’s harmonious design and super clean looks will make your website look beautiful and elegant. It makes your creation look good.</p>
+                <p>Sofbox’s harmonious design and super clean looks will make your website look beautiful and elegant. It makes your creation look good.</p>
               </div>
             </CardStyle5>
           </div>
@@ -51,10 +51,10 @@
       <div slot="cardBody" class="col-lg-6">
         <div class="heading-title left text-left">
           <h3 class="iq-tw-7 iq-mb-25 title">
-            What can Conic do ?
+            What can sofbox do ?
           </h3>
         </div>
-        <p>With Conic you can create beautiful and elegant websites that suits your business. </p>
+        <p>With sofbox you can create beautiful and elegant websites that suits your business. </p>
         <p class="iq-mt-20">
           You can fully customize the template with ease. Every page is fully responsive and retina ready which makes your creation look good on any device.
         </p>

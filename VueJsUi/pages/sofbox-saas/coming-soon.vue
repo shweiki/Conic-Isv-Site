@@ -70,12 +70,12 @@ Coming Soon -->
 MAIN CONTENT  END-->
 </template>
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 export default {
   name: 'Index',
-  layout: 'ConicSass',
+  layout: 'SofboxSass',
   mounted () {
-    Conic.index()
+    sofbox.index()
   }
 }
 </script>

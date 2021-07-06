@@ -6,12 +6,12 @@
       </div>
       <div slot="sectionTitle">
         <h2 class="iq-tw-6 iq-mb-25">
-          What is Conic ?
+          What is sofbox ?
         </h2>
       </div>
       <div slot="sectionBody">
         <p class="iq-font-15 iq-mb-25">
-          Conic is a sleek, clean and powerful Saas, Software landing page template. With modern and stunning UI/UX elements.
+          Sofbox is a sleek, clean and powerful Saas, Software landing page template. With modern and stunning UI/UX elements.
         </p>
         <a href="javascript:void(0)" class="button">Click Here</a>
       </div>
@@ -23,7 +23,7 @@
       </div>
       <div slot="sectionTitle">
         <h2 class="iq-mb-25 iq-tw-6">
-          What Conic can do ?
+          What sofbox can do ?
         </h2>
       </div>
       <div slot="sectionBody">
@@ -37,7 +37,7 @@
 </template>
 
 <script>
-import AnimateSection from '../Conic/Sections/AnimateSection'
+import AnimateSection from '../sofbox/Sections/AnimateSection'
 export default {
   name: 'About',
   components: { AnimateSection }

@@ -6,12 +6,12 @@
       </div>
       <div slot="sectionTitle">
         <h2 class="iq-tw-6 iq-mb-25">
-          Conic speciality
+          Sofbox speciality
         </h2>
       </div>
       <div slot="sectionBody">
         <p class="iq-font-15 iq-mb-25">
-          Conic has some popular specialities that can make your website look beautiful. Provided with high resolution images.
+          Sofbox has some popular specialities that can make your website look beautiful. Provided with high resolution images.
         </p>
         <a href="javascript:void(0)" class="button">Click Here</a>
       </div>
@@ -39,7 +39,7 @@
       </div>
       <div slot="sectionTitle">
         <h2 class="iq-tw-6 iq-mb-25">
-          Build beautiful with Conic
+          Build beautiful with sofbox
         </h2>
       </div>
       <div slot="sectionBody">
@@ -53,7 +53,7 @@
 </template>
 
 <script>
-import AnimateSection from '../Conic/Sections/AnimateSection'
+import AnimateSection from '../sofbox/Sections/AnimateSection'
 export default {
   name: 'Features',
   components: { AnimateSection }

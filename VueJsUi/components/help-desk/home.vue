@@ -1,9 +1,9 @@
 <template>
-    	<rs-module-wrap id="rev_slider_4_1_wrapper" data-alias="Conic-3" data-source="gallery" style="background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
+    	<rs-module-wrap id="rev_slider_4_1_wrapper" data-alias="sofbox-3" data-source="gallery" style="background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
 		<rs-module id="rev_slider_4_1" style="display:none;" data-version="6.1.3">
 		<rs-slides>
 		<rs-slide data-key="rs-3" id="iq-home" data-title="Slide" data-anim="ei:d;eo:d;s:1000;r:0;t:fade;sl:0;">
-		<img src="../../assets/Conic-v2/revslider/assets/index-3/BG.jpg" alt="img" title="BG.jpg" width="1600" height="1095" data-bg="p:center bottom;" class="rev-slidebg" data-no-retina>
+		<img src="../../assets/sofbox-v2/revslider/assets/index-3/BG.jpg" alt="img" title="BG.jpg" width="1600" height="1095" data-bg="p:center bottom;" class="rev-slidebg" data-no-retina>
 		<!--
 		--><rs-layer
 		id="slider-3-slide-3-layer-0"
@@ -49,7 +49,7 @@
 		data-loop_0="xR:10px;yR:10px;"
 		data-loop_999="xR:10px;yR:10px;crd:t;sp:3000;"
 		style="z-index:7;font-family:Roboto;"
-		><img src="../../assets/Conic-v2/revslider/assets/index-3/banner-min-1.jpg" alt="img" width="952" height="558" data-no-retina>
+		><img src="../../assets/sofbox-v2/revslider/assets/index-3/banner-min-1.jpg" alt="img" width="952" height="558" data-no-retina>
 		</rs-layer><!--
 		-->						</rs-slide>
 		</rs-slides>

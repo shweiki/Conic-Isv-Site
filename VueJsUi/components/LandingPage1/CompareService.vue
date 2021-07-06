@@ -23,7 +23,7 @@
               <h5 class="iq-tw-6 iq-pb-10 iq-font-white">
                 Easy to Customize
               </h5>
-              <p>Conic allows easily to customize the template as per your business needs. Also it makes easy to tailor-made.</p>
+              <p>Sofbox allows easily to customize the template as per your business needs. Also it makes easy to tailor-made.</p>
               <div class="iq-progress-bar">
                 <p class="iq-progress-bar-text">
                   <span>90</span>
@@ -49,7 +49,7 @@
               <h5 class="iq-tw-6 iq-pb-10 iq-font-white">
                 Easy to Customize
               </h5>
-              <p>Conic allows easily to customize the template as per your business needs. Also it makes easy to tailor-made.</p>
+              <p>Sofbox allows easily to customize the template as per your business needs. Also it makes easy to tailor-made.</p>
               <div class="iq-progress-bar">
                 <p class="iq-progress-bar-text">
                   <span>70</span>
@@ -121,7 +121,7 @@
               <h5 class="iq-tw-6 iq-pb-10 iq-font-white">
                 Unique Design
               </h5>
-              <p>Conic’s harmonious design and super clean looks will make your website look beautiful and elegant. It makes your creation look good.</p>
+              <p>Sofbox’s harmonious design and super clean looks will make your website look beautiful and elegant. It makes your creation look good.</p>
               <div class="iq-progress-bar">
                 <p class="iq-progress-bar-text">
                   <span>100</span>
@@ -147,7 +147,7 @@
               <h5 class="iq-tw-6 iq-pb-10 iq-font-white">
                 Unique Design
               </h5>
-              <p>Conic’s harmonious design and super clean looks will make your website look beautiful and elegant. It makes your creation look good.</p>
+              <p>Sofbox’s harmonious design and super clean looks will make your website look beautiful and elegant. It makes your creation look good.</p>
               <div class="iq-progress-bar">
                 <p class="iq-progress-bar-text">
                   <span>40</span>

@@ -7,17 +7,17 @@
   </div>
 </template>
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 import pricing from '../../components/pricing-plan/pricing'
 export default {
-  layout: 'ConicVTwoLayout2',
+  layout: 'SofboxVTwoLayout2',
   components: {
     pricing
   },
 
   mounted () {
     setTimeout(function () {
-      Conic.index()
+      sofbox.index()
     }, 1000)
   }
 }

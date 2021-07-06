@@ -50,7 +50,7 @@
       <div class="counter-info iq-mt-60 iq-pt-60">
         <div class="row">
           <div class="col-lg-6">
-            <p class="iq-mt-30">Conic’s harmonious design and super clean looks will make your website look beautiful and elegant. It makes your creation look good.</p>
+            <p class="iq-mt-30">Sofbox’s harmonious design and super clean looks will make your website look beautiful and elegant. It makes your creation look good.</p>
             <p>Simply choose the layout that suits your needs, customize the sections, headers, sliders, colors, choose from pre-made useful elements.</p>
             <a href="javascript:void(0)" class="button bt-black iq-mt-15 iq-mb-30">Download</a>
           </div>

@@ -8,11 +8,11 @@
   </div>
 </template>
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 import services from '../../components/team/services'
 import team from '../../components/team/team'
 export default {
-  layout: 'ConicVTwoLayout2',
+  layout: 'SofboxVTwoLayout2',
   components: {
     services,
     team
@@ -20,7 +20,7 @@ export default {
 
   mounted () {
     setTimeout(function () {
-      Conic.index()
+      sofbox.index()
     }, 1000)
   }
 }

@@ -6,7 +6,7 @@
           <SectionStyle>
             <div slot="sectionTitle">
               <h3 class="title iq-tw-7">
-                What is Conic
+                What is sofbox
               </h3>
             </div>
             <div slot="sectionDescription">
@@ -35,7 +35,7 @@
 </template>
 
 <script>
-import SectionStyle from '../Conic/Sections/SectionStyle'
+import SectionStyle from '../sofbox/Sections/SectionStyle'
 export default {
   name: 'About',
   components: { SectionStyle },

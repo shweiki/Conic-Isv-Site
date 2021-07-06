@@ -5,23 +5,23 @@
         <div class="col-lg-6">
           <div class="popup-images align-left  ">
             <div class="img-one wow zoomIn" data-wow-duration="0.6s">
-              <img src="../../assets/Conic-v2/images/home-1/04.png" alt="image1">
+              <img src="../../assets/sofbox-v2/images/home-1/04.png" alt="image1">
             </div>
             <div class="d-block">
               <div class="position-absolute img-two wow zoomIn" data-wow-delay="0.4s" data-wow-duration="0.8s">
-                <img src="../../assets/Conic-v2/images/home-1/05.png" alt="image2">
+                <img src="../../assets/sofbox-v2/images/home-1/05.png" alt="image2">
               </div>
               <div class="position-absolute img-three wow zoomIn" data-wow-delay="0.8s" data-wow-duration="1s">
-                <img src="../../assets/Conic-v2/images/home-1/06.png" alt="image3">
+                <img src="../../assets/sofbox-v2/images/home-1/06.png" alt="image3">
               </div>
             </div>
           </div>
           <div class="layer_wrap iq-objects  style-two left-top">
             <span class="iq-objects-02">
-              <img src="../../assets/Conic-v2/images/home-1/07.png" alt="drive02">
+              <img src="../../assets/sofbox-v2/images/home-1/07.png" alt="drive02">
             </span>
             <span class="iq-objects-03">
-              <img src="../../assets/Conic-v2/images/home-1/image5.png" alt="drive02">
+              <img src="../../assets/sofbox-v2/images/home-1/image5.png" alt="drive02">
             </span>
           </div>
         </div>
@@ -62,8 +62,8 @@
   </section>
 </template>
 <script>
-import { Conic } from '../../assets/app/app'
-const circelProgress = () => import('../../assets/Conic-v2/js/circle-progress')
+import { sofbox } from '../../assets/app/app'
+const circelProgress = () => import('../../assets/sofbox-v2/js/circle-progress')
 export default {
   name: 'About',
   data () {
@@ -84,7 +84,7 @@ export default {
   mounted () {
     circelProgress()
     setTimeout(() => {
-      Conic.progressBar()
+      sofbox.progressBar()
     }, 1000)
   },
   beforeMount () {
@@ -95,7 +95,7 @@ export default {
   },
   methods: {
     handleScroll (event) {
-      Conic.progressBar()
+      sofbox.progressBar()
     }
   }
 }

@@ -49,7 +49,7 @@
             <br>
           </p>
           <p slot="mail">
-            support@Conic.com
+            support@sofbox.com
             <br>24 X 7 online support
             <br>
           </p>
@@ -80,7 +80,7 @@ import Faq from '../../components/LandingPage1/Faq'
 import Blog from '../../components/LandingPage1/Blog'
 import Client from '../../components/LandingPage1/Client'
 import Contact from '../../components/LandingPage1/Contact'
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 
 export default {
   layout: 'LandingPage1',
@@ -100,8 +100,8 @@ export default {
   },
   mounted () {
     setTimeout(function () {
-      Conic.index()
-      // Conic.magnific()
+      sofbox.index()
+      // sofbox.magnific()
     }, 1000)
   }
 }

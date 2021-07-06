@@ -23,9 +23,9 @@ export default {
   data () {
     return {
       List: [
-        { title: 'Connect your cloud', image: require('../../assets/Conic-v2/images/home-6/600.png'), description: 'There are many variations of passages of Lorem Ipsum available, in' },
-        { title: 'Choose a domain', image: require('../../assets/Conic-v2/images/home-6/602.png'), description: 'There are many variations of passages of Lorem Ipsum available, in' },
-        { title: 'Add Your Content', image: require('../../assets/Conic-v2/images/home-6/613.png'), description: 'There are many variations of passages of Lorem Ipsum available, in' }
+        { title: 'Connect your cloud', image: require('../../assets/sofbox-v2/images/home-6/600.png'), description: 'There are many variations of passages of Lorem Ipsum available, in' },
+        { title: 'Choose a domain', image: require('../../assets/sofbox-v2/images/home-6/602.png'), description: 'There are many variations of passages of Lorem Ipsum available, in' },
+        { title: 'Add Your Content', image: require('../../assets/sofbox-v2/images/home-6/613.png'), description: 'There are many variations of passages of Lorem Ipsum available, in' }
       ]
     }
   }

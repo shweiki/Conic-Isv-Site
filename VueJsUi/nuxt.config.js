@@ -36,7 +36,7 @@ export default {
   /*
    ** Plugins to load before mounting the App
    */
-  plugins: ['~plugins/Conic.js'],
+  plugins: ['~plugins/sofbox.js'],
 
   router: {
     base: '/'

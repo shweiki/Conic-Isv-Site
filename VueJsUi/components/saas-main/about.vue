@@ -1,5 +1,5 @@
 <template>
-  <section class="pt-0 Conic-fullrside-img">
+  <section class="pt-0 sofbox-fullrside-img">
     <div class="container">
       <div class="row align-items-center">
         <div class="col-lg-6">
@@ -44,7 +44,7 @@
           </div>
           <div class="layer_wrap iq-objects  style-one right-top">
             <span class="iq-objects-01">
-              <img src="../../assets/Conic-v2/images/home-4/400.png" alt="drive02">
+              <img src="../../assets/sofbox-v2/images/home-4/400.png" alt="drive02">
             </span>
           </div>
         </div>

@@ -31,13 +31,13 @@ export default {
     return {
       slides: [
         {
-          src: require('../../assets/Conic-v2/images/home-1/16.jpg')
+          src: require('../../assets/sofbox-v2/images/home-1/16.jpg')
         },
         {
-          src: require('../../assets/Conic-v2/images/home-1/17.jpg')
+          src: require('../../assets/sofbox-v2/images/home-1/17.jpg')
         },
         {
-          src: require('../../assets/Conic-v2/images/home-1/18.jpg')
+          src: require('../../assets/sofbox-v2/images/home-1/18.jpg')
         }
       ]
     }

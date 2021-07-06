@@ -12,7 +12,7 @@
   </div>
 </template>
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 import Home from '../../components/saas-six/home'
 import service from '../../components/saas-six/service'
 import about from '../../components/saas-six/about'
@@ -38,8 +38,8 @@ export default {
 
   mounted () {
     setTimeout(function () {
-      Conic.index()
-      Conic.initRevSliderSix()
+      sofbox.index()
+      sofbox.initRevSliderSix()
     }, 1000)
   }
 }

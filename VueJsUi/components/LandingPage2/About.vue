@@ -7,7 +7,7 @@
       <div slot="sectionTitle">
         <div class="heading-title left text-left">
           <h3 class="iq-tw-7 iq-mb-25 title">
-            What can Conic do ?
+            What can sofbox do ?
           </h3>
         </div>
       </div>
@@ -31,7 +31,7 @@
       </div>
       <div slot="sectionBody">
         <p class="">
-          Conic’s harmonious design and super clean looks will make your website look beautiful and elegant.
+          Sofbox’s harmonious design and super clean looks will make your website look beautiful and elegant.
         </p>
         <a href="javascript:void(0)" class="button  iq-mt-5 ">Download</a>
       </div>
@@ -39,7 +39,7 @@
   </div>
 </template>
 <script>
-import AnimateSection from '../Conic/Sections/AnimateSection'
+import AnimateSection from '../sofbox/Sections/AnimateSection'
 export default {
   name: 'About',
   components: { AnimateSection }

@@ -5,9 +5,9 @@
         <div class="col-sm-12">
           <div class="heading-title">
             <h3 class="title iq-tw-7">
-              Conic Specialities
+              Sofbox Specialities
             </h3>
-            <p>Conic is popular for the below specialities that can make your website look beautiful</p>
+            <p>Sofbox is popular for the below specialities that can make your website look beautiful</p>
           </div>
         </div>
       </div>

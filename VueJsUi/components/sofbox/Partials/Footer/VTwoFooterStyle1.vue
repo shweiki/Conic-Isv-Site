@@ -9,7 +9,7 @@
               {{ footerText }}
             </div>
             <div class="iq-copyright mt-5">
-              Copyright @ 2018 <a href="#">Conic</a>
+              Copyright @ 2018 <a href="#">Sofbox</a>
             </div>
           </div>
         </div>

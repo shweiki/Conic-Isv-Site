@@ -2,7 +2,7 @@
   <div>
     <div id="loading">
       <div id="loading-center">
-        <img src="../assets/Conic-v2/images/loader.gif" alt="loader">
+        <img src="../assets/sofbox-v2/images/loader.gif" alt="loader">
       </div>
     </div>
     <VTwoHeaderStyle1 :logo-img="logoWhite" :nav-item-list="navItems" :styled-logo="styleLogo" class-name="main-header" :logo-white="logo" />
@@ -11,8 +11,8 @@
   </div>
 </template>
 <script>
-import logoImg from '../assets/Conic-v2/images/logo.png'
-import logoWhite from '../assets/Conic-v2/images/logo-white.png'
+import logoImg from '../assets/sofbox-v2/images/logo.png'
+import logoWhite from '../assets/sofbox-v2/images/logo-white.png'
 import { saasmenu } from '~/config/constant'
 export default {
   name: 'SaasMain',
@@ -48,8 +48,8 @@ export default {
 }
 </script>
 <style>
-@import url('../assets/Conic-v2/css/variable/saasmain-variable.css');
-@import url("../assets/Conic-v2/css/typography.css");
-@import url("../assets/Conic-v2/css/Conic-style.css");
-@import url("../assets/Conic-v2/css/responsive.css");
+@import url('../assets/sofbox-v2/css/variable/saasmain-variable.css');
+@import url("../assets/sofbox-v2/css/typography.css");
+@import url("../assets/sofbox-v2/css/sofbox-style.css");
+@import url("../assets/sofbox-v2/css/responsive.css");
 </style>

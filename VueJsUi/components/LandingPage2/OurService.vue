@@ -5,7 +5,7 @@
         <div class="col-sm-12">
           <div class="heading-title">
             <h3 class="title iq-tw-7">
-              Conic Specialities
+              Sofbox Specialities
             </h3>
             <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
           </div>
@@ -22,7 +22,7 @@
               <h5 class="iq-tw-7 mt-0">
                 Design
               </h5>
-              Conic’s beautiful and super clean looks will make your website look beautiful and elegant.
+              Sofbox’s beautiful and super clean looks will make your website look beautiful and elegant.
             </div>
           </div>
           <div class="media service-box">

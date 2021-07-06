@@ -1,5 +1,5 @@
 <template>
-  <!-- Who is Conic ? -->
+  <!-- Who is Sofbox ? -->
   <div>
     <SectionStyle2 id="how-it-works" small="true">
       <div slot="cardMedia" class="col-lg-6">
@@ -8,7 +8,7 @@
       <div slot="cardBody" class="col-lg-6">
         <div class="heading-title left text-left">
           <h3 class="iq-tw-7 iq-mb-25 title">
-            Conic features
+            Sofbox features
           </h3>
         </div>
         <div class=" text-discover iq-mb-25">
@@ -27,7 +27,7 @@
           <div class="col-md-12 col-lg-6">
             <div class="heading-title left text-left">
               <h3 class="iq-tw-7 iq-mb-25 title">
-                Conic services
+                Sofbox services
               </h3>
             </div>
             <div class="text-discover iq-mb-25 ">
@@ -59,11 +59,11 @@
       </div>
     </section>
   </div>
-  <!-- Who is Conic ? END -->
+  <!-- Who is Sofbox ? END -->
 </template>
 
 <script>
-import SectionStyle2 from '../Conic/Sections/SectionStyle2'
+import SectionStyle2 from '../sofbox/Sections/SectionStyle2'
 export default {
   name: 'Service',
   components: { SectionStyle2 },

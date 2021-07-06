@@ -193,7 +193,7 @@
   </section>
 </template>
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 export default {
   name: 'Faq',
   data () {
@@ -222,7 +222,7 @@ export default {
   },
   mounted () {
     setTimeout(() => {
-      Conic.activeTabPane()
+      sofbox.activeTabPane()
     }, 1000)
   }
 }

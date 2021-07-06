@@ -6,7 +6,7 @@
     </div>
     <div slot="content">
       <h2 class="iq-mb-20 iq-tw-9 r-mt-30">
-        Conic
+        Sofbox
       </h2>
       <p>We are a company boutique for digital transformation and software development that offers state of the art engineering solutions.</p>
       <a href="javascript:void(0)" class="button bt-black iq-mt-5 ">Download</a>
@@ -15,7 +15,7 @@
 </template>
 
 <script>
-import BannerStyle1 from '../Conic/Sections/BannerStyle1'
+import BannerStyle1 from '../sofbox/Sections/BannerStyle1'
 export default {
   name: 'Home',
   components: { BannerStyle1 }

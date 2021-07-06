@@ -14,7 +14,7 @@ Error -->
               <h2 class="mb-5">
                 The Page you Requested Coud Not Be Found.!
               </h2>
-              <nuxt-link to="/Conic-saas" class="button">
+              <nuxt-link to="/sofbox-saas" class="button">
                 Back to Home
               </nuxt-link>
             </div>
@@ -27,12 +27,12 @@ Error -->
   </div>
 </template>
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 export default {
   name: 'Index',
-  layout: 'ConicSass',
+  layout: 'SofboxSass',
   mounted () {
-    Conic.index()
+    sofbox.index()
   }
 }
 </script>

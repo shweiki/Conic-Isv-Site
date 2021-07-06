@@ -15,10 +15,10 @@
 			</div>
 			<div class="col-lg-6">
 				<div class="">
-					<img class="img-fluid" src="../../assets/Conic-v2/images/home-1/35.png" alt="img">
+					<img class="img-fluid" src="../../assets/sofbox-v2/images/home-1/35.png" alt="img">
 					<h5 class="mb-3 mt-5">9840 Shore St. Fond Du Lac, WI 54935</h5>
 					<p class="mb-0">0 1223 456 789</p>
-					<p class="mb-0">mail@Conic.com</p>
+					<p class="mb-0">mail@sofbox.com</p>
 					<div class="deatils-social mt-5 mb-4"><ul class="share-social  list-inline p-0"><li class="list-inline-item"><a href="#"><i class="fab fa-facebook-f"></i></a></li><li class="list-inline-item"><a href="#"><i class="fab fa-twitter"></i></a></li><li class="list-inline-item"><a href="#"><i class="fab fa-github"></i></a></li><li class="list-inline-item"><a href="#"><i class="fab fa-instagram"></i></a></li></ul></div>
 					<h4 class="mb-4">Get in Touch</h4>
 					<form>
@@ -40,7 +40,7 @@
 </section>
 </template>
 <script>
-import contactLogo from '../../assets/Conic-v2/images/home-1/35.png'
+import contactLogo from '../../assets/sofbox-v2/images/home-1/35.png'
 export default {
   name: 'Contact',
   data () {
@@ -58,7 +58,7 @@ export default {
         logo: contactLogo,
         address: '9840 Shore St. Fond Du Lac, WI 54935',
         number: '0 1223 456 789',
-        mail: 'mail@Conic.com'
+        mail: 'mail@sofbox.com'
       }
     }
   }

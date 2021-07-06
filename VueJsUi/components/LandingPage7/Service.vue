@@ -21,7 +21,7 @@
     </div>
 </template>
 <script>
-import SectionStyle2 from '../Conic/Sections/SectionStyle2'
+import SectionStyle2 from '../sofbox/Sections/SectionStyle2'
 export default {
   components: { SectionStyle2 }
 }

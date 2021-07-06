@@ -1,5 +1,5 @@
 <template>
-  <section id="iq-service" class="Conic-gradient">
+  <section id="iq-service" class="sofbox-gradient">
     <div class="container">
       <div class="row">
         <div class="col-lg-12">
@@ -41,11 +41,11 @@
   </section>
 </template>
 <script>
-import { Conic } from "../../assets/app/app";
+import { sofbox } from "../../assets/app/app";
 export default {
   name: 'Services',
   mounted () {
-    Conic.activeTabPane();
+    sofbox.activeTabPane();
   },
   data () {
     return {
@@ -53,7 +53,7 @@ export default {
         {
           title: 'Live Chat Software',
           id: 'tab-live-chat-software',
-          image: require('../../assets/Conic-v2/images/home-3/309.jpeg'),
+          image: require('../../assets/sofbox-v2/images/home-3/309.jpeg'),
           subtitle: 'Live Chat Software Included !',
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using ‘Content here, content here’, making it look like readable English.',
           active: true,
@@ -62,7 +62,7 @@ export default {
         {
           title: 'Cusomer Services',
           id: 'tab-customer-service',
-          image: require('../../assets/Conic-v2/images/home-3/309.jpeg'),
+          image: require('../../assets/sofbox-v2/images/home-3/309.jpeg'),
           subtitle: 'Cusomer Services Included !',
           subclass: 'tab-pane fade',
           active: false,
@@ -71,7 +71,7 @@ export default {
         {
           title: 'Customer Conversation',
           id: 'tab-customer-conversation',
-          image: require('../../assets/Conic-v2/images/home-3/309.jpeg'),
+          image: require('../../assets/sofbox-v2/images/home-3/309.jpeg'),
           subtitle: 'Customer Conversation !',
           subclass: 'tab-pane fade',
           active: false,
@@ -80,7 +80,7 @@ export default {
         {
           title: 'Software For Business',
           id: 'tab-software-for-business',
-          image: require('../../assets/Conic-v2/images/home-3/309.jpeg'),
+          image: require('../../assets/sofbox-v2/images/home-3/309.jpeg'),
           subtitle: 'Software For Business Included !!',
           subclass: 'tab-pane fade',
           active: false,

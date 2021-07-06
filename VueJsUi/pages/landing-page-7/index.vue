@@ -43,7 +43,7 @@
           <br>Mon-Fri 8:00am - 8:00pm
           <br>
         </template>
-        <template slot="mail">support@Conic.com
+        <template slot="mail">support@sofbox.com
           <br>24 X 7 online support
           <br>
         </template>
@@ -59,7 +59,7 @@
 </template>
 
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 import Home from '../../components/LandingPage7/Home'
 import About from '../../components/LandingPage7/About'
 import Service from '../../components/LandingPage7/Service'
@@ -95,7 +95,7 @@ export default {
       Footer
   },
   mounted () {
-    Conic.index()
+    sofbox.index()
   }
 }
 </script>

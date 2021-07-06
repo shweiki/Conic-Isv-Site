@@ -10,9 +10,9 @@
           <div class="col-sm-12">
             <div class="maintenance text-center">
               <div class="maintenance-img">
-                <img src="../../assets/Conic-sass-black/images/bg/02.png" class="img-fluid maintenance-one" alt="image">
-                <img src="../../assets/Conic-sass-black/images/bg/03.png" class="img-fluid maintenance-two" alt="image">
-                <img src="../../assets/Conic-sass-black/images/bg/02.png" class="img-fluid maintenance-three" alt="image">
+                <img src="../../assets/sofbox-sass-black/images/bg/02.png" class="img-fluid maintenance-one" alt="image">
+                <img src="../../assets/sofbox-sass-black/images/bg/03.png" class="img-fluid maintenance-two" alt="image">
+                <img src="../../assets/sofbox-sass-black/images/bg/02.png" class="img-fluid maintenance-three" alt="image">
               </div><br>
               <h2 class="iq-font-100 iq-fw-5 mb-5">
                 Under Maintenance
@@ -30,12 +30,12 @@
   </div>
 </template>
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 export default {
   name: 'Index',
-  layout: 'ConicSass',
+  layout: 'SofboxSass',
   mounted () {
-    Conic.index()
+    sofbox.index()
   }
 }
 </script>

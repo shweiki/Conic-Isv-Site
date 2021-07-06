@@ -9,7 +9,7 @@ if (typeof window !== 'undefined') {
   window.jQuery = $
   tpj = $.noConflict()
   WOW = require('wowjs')
-  scroll = require('../../assets/Conic-v2/js/scrollme')
+  scroll = require('../../assets/sofbox-v2/js/scrollme')
   $skrollr = require('skrollr')
   require('owl.carousel/dist/owl.carousel')
   require('jarallax/dist/jarallax.min')
@@ -19,9 +19,9 @@ if (typeof window !== 'undefined') {
   import('../../static/revslider/js/rs6.min')
   import('../../static/isotop/js/isotope.pkgd.min')
   import('../../static/isotop/js/isotope.pkgd.min')
-  import('../Conic-v2/js/semantic-ui-range')
+  import('../sofbox-v2/js/semantic-ui-range')
 }
-export const Conic = {
+export const sofbox = {
   index () {
     this.loaderInit()
     this.onScroll()

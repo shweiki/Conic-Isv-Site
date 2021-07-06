@@ -3,16 +3,16 @@
     <template v-slot:imageList1>
       <div class="bg-img-jump left">
         <div class="wow zoomIn" data-wow-delay="0.2s">
-          <img class="img-one" src="../../assets/Conic-v2/images/home-1/21.jpeg" alt="image1">
+          <img class="img-one" src="../../assets/sofbox-v2/images/home-1/21.jpeg" alt="image1">
         </div>
         <div class="wow zoomIn" data-wow-delay="0.4s">
-          <img class="img-two" src="../../assets/Conic-v2/images/home-1/22.jpeg" alt="image2">
+          <img class="img-two" src="../../assets/sofbox-v2/images/home-1/22.jpeg" alt="image2">
         </div>
         <div class="wow zoomIn" data-wow-delay="0.6s">
-          <img class="img-three" src="../../assets/Conic-v2/images/home-1/23.jpeg" alt="image3">
+          <img class="img-three" src="../../assets/sofbox-v2/images/home-1/23.jpeg" alt="image3">
         </div>
         <div class="wow zoomIn" data-wow-delay="0.8s">
-          <img class="img-four" src="../../assets/Conic-v2/images/home-1/24.jpeg" alt="image4">
+          <img class="img-four" src="../../assets/sofbox-v2/images/home-1/24.jpeg" alt="image4">
         </div>
       </div>
     </template>
@@ -29,16 +29,16 @@
     <template v-slot:imageList2>
       <div class="bg-img-jump right">
         <div class="wow zoomIn" data-wow-delay="0.2s">
-          <img class="img-one" src="../../assets/Conic-v2/images/home-1/25.jpeg" alt="image1">
+          <img class="img-one" src="../../assets/sofbox-v2/images/home-1/25.jpeg" alt="image1">
         </div>
         <div class="wow zoomIn" data-wow-delay="0.4s">
-          <img class="img-two" src="../../assets/Conic-v2/images/home-1/26.jpeg" alt="image2">
+          <img class="img-two" src="../../assets/sofbox-v2/images/home-1/26.jpeg" alt="image2">
         </div>
         <div class="wow zoomIn" data-wow-delay="0.6s">
-          <img class="img-three" src="../../assets/Conic-v2/images/home-1/27.jpeg" alt="image3">
+          <img class="img-three" src="../../assets/sofbox-v2/images/home-1/27.jpeg" alt="image3">
         </div>
         <div class="wow zoomIn" data-wow-delay="0.8s">
-          <img class="img-four" src="../../assets/Conic-v2/images/home-1/28.jpeg" alt="image4">
+          <img class="img-four" src="../../assets/sofbox-v2/images/home-1/28.jpeg" alt="image4">
         </div>
       </div>
     </template>
@@ -59,9 +59,9 @@ export default {
       },
 
       testimonialList1: [
-        { name: 'Alex xander', designation: 'CEO Conic', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/Conic-v2/images/home-1/25.jpeg') },
-        { name: 'Julia Aann', designation: 'COO Conic', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/Conic-v2/images/home-1/26.jpeg') },
-        { name: 'Mac Znder', designation: 'Manager Conic', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/Conic-v2/images/home-1/27.jpeg') }
+        { name: 'Alex xander', designation: 'CEO Sofbox', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/sofbox-v2/images/home-1/25.jpeg') },
+        { name: 'Julia Aann', designation: 'COO Sofbox', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/sofbox-v2/images/home-1/26.jpeg') },
+        { name: 'Mac Znder', designation: 'Manager Sofbox', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/sofbox-v2/images/home-1/27.jpeg') }
       ]
     }
   }

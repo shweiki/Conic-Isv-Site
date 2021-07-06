@@ -5,7 +5,7 @@
         <div class="col-lg-4">
           <ul class="job-details p-0">
             <li><span class="deatils">Client :</span><span class="pl-3">Soffox</span></li>
-            <li><span class="deatils">Website :</span><span class="pl-3">Conicdummy.com</span></li>
+            <li><span class="deatils">Website :</span><span class="pl-3">sofboxdummy.com</span></li>
           </ul>
         </div>
         <div class="col-lg-4">

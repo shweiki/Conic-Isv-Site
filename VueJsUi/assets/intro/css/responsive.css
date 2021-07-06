@@ -1,6 +1,6 @@
 /*
 
-Template: Conic - Responsive Software Landing Page
+Template: Sofbox - Responsive Software Landing Page
 Author: iqonicthemes.in
 Version: 1.0
 Design and Developed by: iqonicthemes.in
@@ -35,7 +35,7 @@ NOTE: This file contains the styling for responsive Template.
 	.iq-mt-70 { margin-top: 0px !important; }
 	.heading-left h2 { font-size: 35px; }
 	.fancy-content P { font-size: 11px; }
-	.Conic-block h2 { font-size: 22px; }
+	.sofbox-block h2 { font-size: 22px; }
 	#layout .nav-tabs li a { font-size: 14px; padding: 12px 17px; }
 	section .container-fluid { padding: 50px; }
 	.view-demo { font-size: 16px; padding: 10px 15px; bottom: -44px; }
@@ -44,8 +44,8 @@ NOTE: This file contains the styling for responsive Template.
 	.banner-objects .banner-objects-02 { top: -15%; height: 170px; width: 170px; }
 	.banner-deta:before { position: absolute; content: ""; left: 0; top: 0; display: inline-block; height: 100%; width: 35%; background: url('../images/p1.png') no-repeat 0 0 / 100%; }
 	.banner-deta:after { position: absolute; content: ""; right: 0; top: 0; display: inline-block; height: 100%; width: 35%; background: url('../images/p2.png') no-repeat 0 0 / 100%; }
-	.Conic-block h2 { left: 10%; }
-	.inner-page .Conic-block h2 { font-size: 17px; }
+	.sofbox-block h2 { left: 10%; }
+	.inner-page .sofbox-block h2 { font-size: 17px; }
 	.overview-block-ptb h2 { font-size: 24px; }
 	.overview-block-ptb P { font-size: 14px; }
 	.overview-block-ptb img { padding-top: 70px; }
@@ -59,9 +59,9 @@ NOTE: This file contains the styling for responsive Template.
 @media(max-width:992px) {
 	.banner-objects .banner-objects-02  span { top: -15%; height: 170px; width: 170px; }
 	.container-fluid { padding: 0 50px; }
-	.Conic-block h2 { left: 21%; }
+	.sofbox-block h2 { left: 21%; }
 	.big-title h1 { font-size: 100px; }
-	.inner-page .Conic-block h2 { font-size: 16px; }
+	.inner-page .sofbox-block h2 { font-size: 16px; }
 	.overview-block-ptb h2 { font-size: 22px; }
 	.overview-block-ptb img { padding-top: 80px; }
 	.overview-block-ptb { padding: 50px 0; }
@@ -83,11 +83,11 @@ NOTE: This file contains the styling for responsive Template.
 	.iq-banner .banner-mokup .banner-02 { max-width: 40%; left: -20px; }
 	.iq-banner .banner-mokup .banner-01 { max-width: 70%; margin-bottom: -30px; }
 	section .container-fluid { padding: 0 50px; }
-	.inner-page .Conic-block h2 { font-size: 14px; }
+	.inner-page .sofbox-block h2 { font-size: 14px; }
 	.overview-block-ptb img { padding-top: 120PX; }
 	.footer h1 { font-size: 28px; }
 	.footer h4 { font-size: 19px; }
-	.Conic-block h2 { left: 24%; }
+	.sofbox-block h2 { left: 24%; }
 	.big-title h1 { font-size: 89px; }
 	.overview-block-ptb h2 { line-height: 35px; }
 }
@@ -122,9 +122,9 @@ NOTE: This file contains the styling for responsive Template.
 	.big-title.bigger-font h1 { font-size: 90px; }
 	#about-us .center-block { padding: 0px; }
 	.big-title h1 { font-size: 70px; }
-	.Conic-block h2 { left: 11%; }
+	.sofbox-block h2 { left: 11%; }
 	.heading-title p { padding: 0px 10px; }
-	.inner-page .Conic-block h2 { font-size: 36px; }
+	.inner-page .sofbox-block h2 { font-size: 36px; }
 	.overview-block-ptb h2 { line-height: 50px; font-size: 26px; }
 	.overview-block-ptb img { padding-top: 0px; }
 	#support .container-fluid h1 { font-size: 28px; }
@@ -142,7 +142,7 @@ NOTE: This file contains the styling for responsive Template.
 	.iq-boxtop1 h5 { font-size: 12px; }
 	#layout .nav-pills .nav-item .nav-link { padding: 16px 10px; font-size: 12px; text-align: center; }
 	.words span { font-size: 44px; }
-	.Conic-block { margin-top: 50px; }
+	.sofbox-block { margin-top: 50px; }
 	.container-fluid .overview-block-ptb { padding: 50px 0; }
 	.container-fluid h1 { font-size: 53px; }
 	.container-fluid .iq-mt-30 { margin-top: 10px !important; }
@@ -183,8 +183,8 @@ NOTE: This file contains the styling for responsive Template.
 	.iq-objects .iq-objects-01 img { max-width: 30%; }
 	.iq-objects .iq-objects-03 { bottom: 1%; right: -210px; }
 	.iq-objects .iq-objects-03 img { max-width: 35%; }
-	.Conic-block h2 { left: 17%; }
-	.inner-page .Conic-block h2 { font-size: 28px; }
+	.sofbox-block h2 { left: 17%; }
+	.inner-page .sofbox-block h2 { font-size: 28px; }
 	.overview-block-ptb h2 { line-height: 30px; }
 	#support .container-fluid h1 { font-size: 16px; }
 	#support .container-fluid h3 { font-size: 14px; }

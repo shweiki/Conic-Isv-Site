@@ -3,7 +3,7 @@
     <div class="container">
       <div class="row">
         <div class="col-lg-6">
-          <img src="../../assets/Conic-v2/images/home-1/16.jpg" class="img-fluid mb-5 mb-lg-0" alt="blogimage1">
+          <img src="../../assets/sofbox-v2/images/home-1/16.jpg" class="img-fluid mb-5 mb-lg-0" alt="blogimage1">
         </div>
         <div class="col-lg-6">
           <VTwoSectionTitle :title-section-prop="titleSectionProp" />
@@ -36,12 +36,12 @@
   </section>
 </template>
 <script>
-import { Conic } from "../../assets/app/app";
+import { sofbox } from "../../assets/app/app";
 export default {
   name: 'Services',
     mounted () {
     setTimeout(()=> {
-      Conic.progress()
+      sofbox.progress()
     },1000)
   },
   data () {

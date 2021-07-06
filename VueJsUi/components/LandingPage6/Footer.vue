@@ -22,7 +22,7 @@
       <div class="row iq-mt-20 align-items-center">
         <div class="col-lg-8 col-md-7 col-sm-12 text-left iq-font-dark">
           <div class="" >
-            © 2018 Conic Developed by <b>iqonicthemes</b>.
+            © 2018 Sofbox Developed by <b>iqonicthemes</b>.
           </div>
         </div>
         <div class="col-md-5 col-lg-4 col-sm-12 align-self-center">
@@ -38,10 +38,10 @@
 </template>
 
 <script>
-import FooterMain from '../Conic/Partials/Footer/FooterMain'
-import FooterLogo from '../Conic/Partials/FooterComponents/FooterLogo'
-import FooterAddress from '../Conic/Partials/FooterComponents/FooterAddress'
-import FooterLinks from '../Conic/Partials/FooterComponents/FooterLinks'
+import FooterMain from '../sofbox/Partials/Footer/FooterMain'
+import FooterLogo from '../sofbox/Partials/FooterComponents/FooterLogo'
+import FooterAddress from '../sofbox/Partials/FooterComponents/FooterAddress'
+import FooterLinks from '../sofbox/Partials/FooterComponents/FooterLinks'
 import logoImg from '../../assets/images/logo-footer.png'
 
 export default {
@@ -64,7 +64,7 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-email-outline',
-          text: 'mail@Conic.com'
+          text: 'mail@sofbox.com'
         }
       ],
       footerHome: [
@@ -128,7 +128,7 @@ export default {
         }
       ],
       /*
-      footerTextBottom = '© 2018 Conic Developed by <b>iqonicthemes</b>.',
+      footerTextBottom = '© 2018 Sofbox Developed by <b>iqonicthemes</b>.',
 */
 
       socialNavItems: [

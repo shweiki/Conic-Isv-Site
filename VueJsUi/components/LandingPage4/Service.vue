@@ -4,7 +4,7 @@
       <div class="row">
         <div class="col-md-12 col-lg-6">
           <div class="heading-title left text-left">
-            <h3 class="iq-tw-7 iq-mb-25 title">What Conic can do ?</h3>
+            <h3 class="iq-tw-7 iq-mb-25 title">What sofbox can do ?</h3>
           </div>
           <p class="">Simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p>
           <p class="">It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>

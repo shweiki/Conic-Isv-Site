@@ -6,7 +6,7 @@
           <div class="col-sm-12">
             <div class="heading-title">
               <h3 class="title iq-tw-7">
-                What is Conic ?
+                What is sofbox ?
               </h3>
               <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
             </div>

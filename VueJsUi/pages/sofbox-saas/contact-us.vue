@@ -114,16 +114,16 @@
 </template>
 
 <script>
-import { Conic } from '../../assets/app/app'
-import Footer from '../../components/Conic-sass/Footer'
+import { sofbox } from '../../assets/app/app'
+import Footer from '../../components/Sofbox-sass/Footer'
 export default {
   name: 'ContactUs',
-  layout: 'ConicSass',
+  layout: 'SofboxSass',
   components: {
     Footer
   },
   mounted () {
-    Conic.index()
+    sofbox.index()
   }
 }
 </script>

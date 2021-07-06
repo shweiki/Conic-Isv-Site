@@ -39,12 +39,12 @@
 </template>
 
 <script>
-import { Conic } from '../../assets/app/app'
-import BlogListing from '../../components/Conic-sass/BlogListing'
-import Footer from '../..//components/Conic-sass/Footer'
+import { sofbox } from '../../assets/app/app'
+import BlogListing from '../../components/Sofbox-sass/BlogListing'
+import Footer from '../..//components/Sofbox-sass/Footer'
 export default {
   name: 'Index',
-  layout: 'ConicSass',
+  layout: 'SofboxSass',
   components: {
     BlogListing,
     Footer
@@ -53,7 +53,7 @@ export default {
     return {
       blogList: [
         {
-          media: require('../../assets/Conic-sass-black/images/blog/03.jpg'),
+          media: require('../../assets/sofbox-sass-black/images/blog/03.jpg'),
           title: 'Fully Dedicated Finding',
           // tslint:disable-next-line:max-line-length
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
@@ -62,7 +62,7 @@ export default {
           comments: '20'
         },
         {
-          media: require('../../assets/Conic-sass-black/images/blog/03.jpg'),
+          media: require('../../assets/sofbox-sass-black/images/blog/03.jpg'),
           title: 'Fully Dedicated Finding',
           // tslint:disable-next-line:max-line-length
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
@@ -71,7 +71,7 @@ export default {
           comments: '20'
         },
         {
-          media: require('../../assets/Conic-sass-black/images/blog/03.jpg'),
+          media: require('../../assets/sofbox-sass-black/images/blog/03.jpg'),
           title: 'Fully Dedicated Finding',
           // tslint:disable-next-line:max-line-length
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
@@ -80,7 +80,7 @@ export default {
           comments: '20'
         },
         {
-          media: require('../../assets/Conic-sass-black/images/blog/03.jpg'),
+          media: require('../../assets/sofbox-sass-black/images/blog/03.jpg'),
           title: 'Fully Dedicated Finding',
           // tslint:disable-next-line:max-line-length
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
@@ -89,7 +89,7 @@ export default {
           comments: '20'
         },
         {
-          media: require('../../assets/Conic-sass-black/images/blog/03.jpg'),
+          media: require('../../assets/sofbox-sass-black/images/blog/03.jpg'),
           title: 'Fully Dedicated Finding',
           // tslint:disable-next-line:max-line-length
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
@@ -98,7 +98,7 @@ export default {
           comments: '20'
         },
         {
-          media: require('../../assets/Conic-sass-black/images/blog/03.jpg'),
+          media: require('../../assets/sofbox-sass-black/images/blog/03.jpg'),
           title: 'Fully Dedicated Finding',
           // tslint:disable-next-line:max-line-length
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
@@ -107,7 +107,7 @@ export default {
           comments: '20'
         },
         {
-          media: require('../../assets/Conic-sass-black/images/blog/03.jpg'),
+          media: require('../../assets/sofbox-sass-black/images/blog/03.jpg'),
           title: 'Fully Dedicated Finding',
           // tslint:disable-next-line:max-line-length
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
@@ -116,7 +116,7 @@ export default {
           comments: '20'
         },
         {
-          media: require('../../assets/Conic-sass-black/images/blog/03.jpg'),
+          media: require('../../assets/sofbox-sass-black/images/blog/03.jpg'),
           title: 'Fully Dedicated Finding',
           // tslint:disable-next-line:max-line-length
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
@@ -153,7 +153,7 @@ export default {
     }
   },
   mounted () {
-    Conic.index()
+    sofbox.index()
   }
 }
 </script>

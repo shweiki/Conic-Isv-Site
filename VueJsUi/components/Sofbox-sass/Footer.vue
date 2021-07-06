@@ -41,7 +41,7 @@
         <div class="col-md-5 col-lg-4 col-sm-12">
           <ul class="links text-md-left">
             <li class="list-inline">
-              <a href="#">Conic Terms</a>
+              <a href="#">Sofbox Terms</a>
             </li>
             <li class="list-inline">
               <a href="#">Privacy Policy</a>
@@ -50,7 +50,7 @@
         </div>
         <div class="col-lg-8 col-md-7 col-sm-12 iq-font-dark text-md-right">
           <div>
-            © 2018 Conic Developed by <b>iqonicthemes</b>.
+            © 2018 Sofbox Developed by <b>iqonicthemes</b>.
           </div>
         </div>
       </div>
@@ -58,7 +58,7 @@
   </FooterMain>
 </template>
 <script>
-import logoImg from '../../assets/Conic-sass-black/images/footer-logo.png'
+import logoImg from '../../assets/sofbox-sass-black/images/footer-logo.png'
 export default {
   name: 'Footer',
   data () {
@@ -84,7 +84,7 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-email-outline',
-          text: 'mail@Conic.com'
+          text: 'mail@sofbox.com'
         }
       ],
       footerHome: [

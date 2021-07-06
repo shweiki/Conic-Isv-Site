@@ -23,13 +23,13 @@
         <div class="col-lg-6">
           <div class="popup-images align-left">
             <div class="img-one wow zoomIn" data-wow-duration="0.6s">
-              <img src="../../assets/Conic-v2/images/home-7/701.png" alt="image1">
+              <img src="../../assets/sofbox-v2/images/home-7/701.png" alt="image1">
             </div>
             <div class="d-block" />
           </div>
           <div class="layer_wrap iq-objects  style-two left-top">
             <span class="iq-objects-02">
-              <img src="../../assets/Conic-v2/images/home-7/704.png" alt="drive02">
+              <img src="../../assets/sofbox-v2/images/home-7/704.png" alt="drive02">
             </span>
           </div>
         </div>
@@ -49,12 +49,12 @@ export default {
       },
       lists: [
         {
-          img: require('../../assets/Conic-v2/images/home-7/702.png'),
+          img: require('../../assets/sofbox-v2/images/home-7/702.png'),
           title: 'Virtual Card',
           subtitle: 'There are many variations of passages of Lorem Ipsum available.'
         },
         {
-          img: require('../../assets/Conic-v2/images/home-7/703.png'),
+          img: require('../../assets/sofbox-v2/images/home-7/703.png'),
           title: 'Buyer Protection',
           subtitle: 'There are many variations of passages of Lorem Ipsum available.'
         }

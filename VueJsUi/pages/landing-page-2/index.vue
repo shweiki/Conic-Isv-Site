@@ -25,7 +25,7 @@ import AboutApp from '../../components/LandingPage2/AboutApp'
 import Clients from '../../components/LandingPage2/Clients'
 import Overview from '../../components/LandingPage2/Overview'
 import Footer from '../../components/LandingPage2/Footer'
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 
 export default {
   layout: 'LandingPage2',
@@ -40,7 +40,7 @@ export default {
     }
   },
   mounted () {
-    Conic.index()
+    sofbox.index()
   }
 }
 </script>

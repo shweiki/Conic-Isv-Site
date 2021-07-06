@@ -1,6 +1,6 @@
 # Conic-vue
 
-> Conic Vue Landing page
+> Sofbox Vue Landing page
 
 ## Build Setup
 

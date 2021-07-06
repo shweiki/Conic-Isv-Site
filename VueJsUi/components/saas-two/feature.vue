@@ -15,7 +15,7 @@
         <div class="col-lg-6">
           <div class="popup-images align-right">
             <div class="img-one wow zoomIn" data-wow-duration="0.6s">
-              <img src="../../assets/Conic-v2/images/home-7/700.png" alt="image1">
+              <img src="../../assets/sofbox-v2/images/home-7/700.png" alt="image1">
             </div><div class="d-block" />
           </div>
         </div>

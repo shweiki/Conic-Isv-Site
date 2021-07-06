@@ -10,13 +10,13 @@
   </div>
 </template>
 <script>
-import { Conic } from '../../assets/app/app'
+import { sofbox } from '../../assets/app/app'
 import slider from '../../components/portfoliodetail/slider'
 import counter from '../../components/portfoliodetail/counter'
 // import detail from '../../components/portfoliodetail/detail'
 import portfolio from '../../components/portfoliodetail/portfolio'
 export default {
-  layout: 'ConicVTwoLayout2',
+  layout: 'SofboxVTwoLayout2',
   components: {
     slider,
     counter,
@@ -26,7 +26,7 @@ export default {
 
   mounted () {
     setTimeout(function () {
-      Conic.index()
+      sofbox.index()
     }, 1000)
   }
 }

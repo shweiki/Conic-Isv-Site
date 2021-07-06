@@ -12,7 +12,7 @@
       <div class="row">
         <div class="col-lg-6 col-md-12">
           <h2 class="iq-tw-6 iq-mt-100 iq-mb-20 iq-font-white">
-            How To use Conic ?
+            How To use Sofbox ?
           </h2>
           <p class="">
             Simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, Simply dummy text of the printing and typesetting industry.

@@ -30,11 +30,11 @@
               "Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat."
             </template>
             <template v-slot:cardMedia>
-              <img src="../../assets/Conic-sass-black/images/testimonials/01.jpg" class="img-fluid mb-5 img-shap " alt="">
+              <img src="../../assets/sofbox-sass-black/images/testimonials/01.jpg" class="img-fluid mb-5 img-shap " alt="">
             </template>
             <template v-slot:cardFooter>
               <h4>Kips Leo</h4>
-              <p>CEO - Conic</p>
+              <p>CEO - Sofbox</p>
             </template>
           </BlackCardStyle5>
           <BlackCardStyle5>
@@ -42,11 +42,11 @@
               "Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat."
             </template>
             <template v-slot:cardMedia>
-              <img src="../../assets/Conic-sass-black/images/testimonials/02.jpg" class="img-fluid mb-5 img-shap " alt="">
+              <img src="../../assets/sofbox-sass-black/images/testimonials/02.jpg" class="img-fluid mb-5 img-shap " alt="">
             </template>
             <template v-slot:cardFooter>
               <h4>Kips Leo</h4>
-              <p>CEO - Conic</p>
+              <p>CEO - Sofbox</p>
             </template>
           </BlackCardStyle5>
           <BlackCardStyle5>
@@ -54,11 +54,11 @@
               "Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat."
             </template>
             <template v-slot:cardMedia>
-              <img src="../../assets/Conic-sass-black/images/testimonials/03.jpg" class="img-fluid mb-5 img-shap " alt="">
+              <img src="../../assets/sofbox-sass-black/images/testimonials/03.jpg" class="img-fluid mb-5 img-shap " alt="">
             </template>
             <template v-slot:cardFooter>
               <h4>Kips Leo</h4>
-              <p>CEO - Conic</p>
+              <p>CEO - Sofbox</p>
             </template>
           </BlackCardStyle5>
           <BlackCardStyle5>
@@ -66,11 +66,11 @@
               "Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat."
             </template>
             <template v-slot:cardMedia>
-              <img src="../../assets/Conic-sass-black/images/testimonials/04.jpg" class="img-fluid mb-5 img-shap " alt="">
+              <img src="../../assets/sofbox-sass-black/images/testimonials/04.jpg" class="img-fluid mb-5 img-shap " alt="">
             </template>
             <template v-slot:cardFooter>
               <h4>Kips Leo</h4>
-              <p>CEO - Conic</p>
+              <p>CEO - Sofbox</p>
             </template>
           </BlackCardStyle5>
           <BlackCardStyle5>
@@ -78,11 +78,11 @@
               "Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat."
             </template>
             <template v-slot:cardMedia>
-              <img src="../../assets/Conic-sass-black/images/testimonials/01.jpg" class="img-fluid mb-5 img-shap " alt="">
+              <img src="../../assets/sofbox-sass-black/images/testimonials/01.jpg" class="img-fluid mb-5 img-shap " alt="">
             </template>
             <template v-slot:cardFooter>
               <h4>Kips Leo</h4>
-              <p>CEO - Conic</p>
+              <p>CEO - Sofbox</p>
             </template>
           </BlackCardStyle5>
         </div>

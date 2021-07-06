@@ -24,11 +24,11 @@ export default {
   },
   data () {
     return {
-      current: { image: require('../../assets/Conic-v2/images/home-5/501.jpeg'), class: 'active' },
+      current: { image: require('../../assets/sofbox-v2/images/home-5/501.jpeg'), class: 'active' },
       List: [
-        { image: require('../../assets/Conic-v2/images/home-5/501.jpeg'), class: 'active' },
-        { image: require('../../assets/Conic-v2/images/home-5/502.jpeg'), class: 'proactive' },
-        { image: require('../../assets/Conic-v2/images/home-5/503.jpeg'), class: 'preactive' }
+        { image: require('../../assets/sofbox-v2/images/home-5/501.jpeg'), class: 'active' },
+        { image: require('../../assets/sofbox-v2/images/home-5/502.jpeg'), class: 'proactive' },
+        { image: require('../../assets/sofbox-v2/images/home-5/503.jpeg'), class: 'preactive' }
       ]
     }
   },

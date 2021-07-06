@@ -13,7 +13,7 @@
 
           <div class="layer_wrap iq-objects style-two right-top">
             <span class="iq-objects-02">
-              <img src="../../../assets/Conic-v2/images/home-1/29.png" alt="drive02">
+              <img src="../../../assets/sofbox-v2/images/home-1/29.png" alt="drive02">
             </span>
           </div>
         </div>

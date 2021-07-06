@@ -5,9 +5,9 @@
         <div class="col-sm-12">
           <div class="heading-title">
             <h3 class="title iq-tw-7">
-              What is Conic ?
+              What is sofbox ?
             </h3>
-            <p>Conic is a sleek, clean and powerful landing page template</p>
+            <p>Sofbox is a sleek, clean and powerful landing page template</p>
           </div>
         </div>
 

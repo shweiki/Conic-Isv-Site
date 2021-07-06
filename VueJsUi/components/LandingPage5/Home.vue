@@ -10,7 +10,7 @@
         <div class="row">
           <div class="col-md-12">
             <h1 class=" iq-font-white iq-tw-8">
-              Conic <span class="iq-font-blue">Landing Template</span>
+              Sofbox <span class="iq-font-blue">Landing Template</span>
             </h1>
             <p class="iq-font-white iq-pt-15 iq-mb-20 iq-mlr-100 iq-plr-50">
               Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley,
@@ -42,7 +42,7 @@
 </template>
 
 <script>
-import ParallaxStyle1 from '../Conic/Parallax/ParallaxStyle1'
+import ParallaxStyle1 from '../sofbox/Parallax/ParallaxStyle1'
 export default {
   name: 'Home',
   components: { ParallaxStyle1 }

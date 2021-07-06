@@ -51,7 +51,7 @@
       <div class="row iq-mt-40">
         <div class="col-sm-12 text-center">
           <div class="footer-copyright iq-ptb-20">
-            © <span id="copyright"> 2019</span> <a href="javascript:void(0)" class="text-green">Conic.</a> All Rights Reserved
+            © <span id="copyright"> 2019</span> <a href="javascript:void(0)" class="text-green">Sofbox.</a> All Rights Reserved
           </div>
         </div>
       </div>

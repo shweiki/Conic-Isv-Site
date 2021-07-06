@@ -35,25 +35,25 @@ export default {
       },
       services: [
         {
-          img: require('../../assets/Conic-v2/images/home-8/900.png'),
+          img: require('../../assets/sofbox-v2/images/home-8/900.png'),
           title: 'Customized Invoices',
           subtitle: 'It is a long established fact that a reader will be distracted.'
         },
         {
 
-          img: require('../../assets/Conic-v2/images/home-8/901.png'),
+          img: require('../../assets/sofbox-v2/images/home-8/901.png'),
           title: ' Detailed Reports',
           subtitle: 'It is a long established fact that a reader will be distracted.'
         },
         {
 
-          img: require('../../assets/Conic-v2/images/home-8/902.png'),
+          img: require('../../assets/sofbox-v2/images/home-8/902.png'),
           title: 'Stock Management',
           subtitle: 'It is a long established fact that a reader will be distracted.'
         },
         {
 
-          img: require('../../assets/Conic-v2/images/home-8/903.png'),
+          img: require('../../assets/sofbox-v2/images/home-8/903.png'),
           title: ' Secure Backup',
           subtitle: 'It is a long established fact that a reader will be distracted.'
         }

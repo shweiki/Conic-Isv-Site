@@ -37,17 +37,17 @@
   </section>
 </template>
 <script>
-import { Conic } from "../../assets/app/app";
+import { sofbox } from "../../assets/app/app";
 export default {
   name: 'Servicetabs',
   mounted () {
-    Conic.activeTabPane();
+    sofbox.activeTabPane();
   },
   data () {
     return {
       titleSectionProp: {
         class: 'text-center',
-        title: 'What Conic can do for you?',
+        title: 'What Sofbox can do for you?',
         description: 'If you are planning on developing a product landing'
       },
 
@@ -55,21 +55,21 @@ export default {
         {
           title: 'Unique Design',
           id: 'tab-unique-design',
-          image: require('../../assets/Conic-v2/images/home-9/96.png'),
+          image: require('../../assets/sofbox-v2/images/home-9/96.png'),
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
           active: true
         },
         {
           title: 'Easy to Customize',
           id: 'tab-easy-to-customize',
-          image: require('../../assets/Conic-v2/images/home-6/615.png'),
+          image: require('../../assets/sofbox-v2/images/home-6/615.png'),
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
           active: false
         },
         {
           title: 'Multipurpose layout',
           id: 'tab-multipurpose-layout',
-          image: require('../../assets/Conic-v2/images/home-6/612.jpg'),
+          image: require('../../assets/sofbox-v2/images/home-6/612.jpg'),
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
           active: false
         }

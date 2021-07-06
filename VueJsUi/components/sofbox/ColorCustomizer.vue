@@ -5,7 +5,7 @@
     </div>
     <div class="clearfix content-chooser">
       <h3 class="iq-font-black">
-        Conic Awesome Color
+        Sofbox Awesome Color
       </h3>
       <p>This color combo available inside whole template. You can change on your wish, Even you can create your own with limitless possibilities! </p>
       <ul class="iq-colorChange clearfix">

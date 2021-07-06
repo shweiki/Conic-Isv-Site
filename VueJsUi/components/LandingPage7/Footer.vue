@@ -47,7 +47,7 @@
         <br />
       </template>
       <template slot="mail">
-        support@Conic.com
+        support@sofbox.com
         <br />24 X 7 online support
         <br />
       </template>

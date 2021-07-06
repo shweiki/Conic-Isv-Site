@@ -3,7 +3,7 @@
     <div class="container">
       <div class="row">
         <div class="col-lg-12">
-          <img src="../../assets/Conic-v2/images/home-6/611.png" class="img-fluid center-block" alt="blogimage1">
+          <img src="../../assets/sofbox-v2/images/home-6/611.png" class="img-fluid center-block" alt="blogimage1">
         </div>
       </div>
     </div>

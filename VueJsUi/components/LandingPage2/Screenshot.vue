@@ -5,9 +5,9 @@
         <div class="col-sm-12">
           <div class="heading-title iq-font-white white">
             <h3 class="title iq-tw-7 iq-font-white">
-              Why Choose Conic ?
+              Why Choose Sofbox ?
             </h3>
-            <p>Conic provides beautiful and elegant look for your website</p>
+            <p>Sofbox provides beautiful and elegant look for your website</p>
           </div>
         </div>
       </div>

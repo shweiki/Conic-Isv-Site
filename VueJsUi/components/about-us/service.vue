@@ -29,14 +29,14 @@ export default {
   data () {
     return {
       titleSectionProp: {
-        title: 'Conic, the platform you deserve',
+        title: 'Sofbox, the platform you deserve',
         description: 'If you are planning on developing a product landing app or website, take a look at this beautiful-crafted'
       },
 
       List: [
-        { title: 'Fast Setup', image: require('../../assets/Conic-v2/images/home-1/01.png'), description: 'There are many variations of passages of Lorem Ipsum available', classColor:'purple-hover' },
-        { title: 'Integrations', image: require('../../assets/Conic-v2/images/home-1/02.png'), description: 'There are many variations of passages of Lorem Ipsum available' , classColor:'org-hover'},
-        { title: 'Data Sources', image: require('../../assets/Conic-v2/images/home-1/03.png'), description: 'There are many variations of passages of Lorem Ipsum available' , classColor:'green-hover' }
+        { title: 'Fast Setup', image: require('../../assets/sofbox-v2/images/home-1/01.png'), description: 'There are many variations of passages of Lorem Ipsum available', classColor:'purple-hover' },
+        { title: 'Integrations', image: require('../../assets/sofbox-v2/images/home-1/02.png'), description: 'There are many variations of passages of Lorem Ipsum available' , classColor:'org-hover'},
+        { title: 'Data Sources', image: require('../../assets/sofbox-v2/images/home-1/03.png'), description: 'There are many variations of passages of Lorem Ipsum available' , classColor:'green-hover' }
       ]
     }
   }
