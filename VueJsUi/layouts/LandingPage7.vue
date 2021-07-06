@@ -11,7 +11,7 @@
 <script>
 import {menu} from '../config/constant.js'
 import logoImg from '../assets/images/logo-footer.png'
-import TopbarStyle1 from '../components/sofbox/Partials/Topbar/TopbarStyle1'
+import TopbarStyle1 from '../components/Conic/Partials/Topbar/TopbarStyle1'
 
 export default {
   name: 'LandingPage7',

@@ -35,27 +35,27 @@ export default {
     return {
       features: [
         {
-          src: require('../../assets/sofbox-sass-black/images/features/01.png'),
+          src: require('../../assets/Conic-sass-black/images/features/01.png'),
           title: ' Calculate Your Work'
         },
         {
-          src: require('../../assets/sofbox-sass-black/images/features/02.png'),
+          src: require('../../assets/Conic-sass-black/images/features/02.png'),
           title: ' Expenses & Reporting'
         },
         {
-          src: require('../../assets/sofbox-sass-black/images/features/01.png'),
+          src: require('../../assets/Conic-sass-black/images/features/01.png'),
           title: '  Mail Management'
         },
         {
-          src: require('../../assets/sofbox-sass-black/images/features/02.png'),
+          src: require('../../assets/Conic-sass-black/images/features/02.png'),
           title: ' Fast Performance'
         },
         {
-          src: require('../../assets/sofbox-sass-black/images/features/01.png'),
+          src: require('../../assets/Conic-sass-black/images/features/01.png'),
           title: ' Fully Responsive'
         },
         {
-          src: require('../../assets/sofbox-sass-black/images/features/02.png'),
+          src: require('../../assets/Conic-sass-black/images/features/02.png'),
           title: ' Awesome Design'
         }
       ]

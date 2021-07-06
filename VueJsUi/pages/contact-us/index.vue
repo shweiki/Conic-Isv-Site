@@ -1,7 +1,6 @@
 <template>
   <div>
     <breadcrumb title="Contact US" />
-    hhkjkjk
     <div class="main-content overflow">
       <contact />
       <getintouch />
@@ -9,11 +8,11 @@
   </div>
 </template>
 <script>
-import { sofbox } from '../../assets/app/app'
+import { Conic } from '../../assets/app/app'
 import contact from '@/components/contact-us/contact'
 import getintouch from '../../components/contact-us/getintouch'
 export default {
-  layout: 'SofboxVTwoLayout2',
+  layout: 'ConicVTwoLayout2',
   components: {
     contact,
     getintouch
@@ -21,7 +20,7 @@ export default {
 
   mounted () {
     setTimeout(function () {
-      sofbox.index()
+      Conic.index()
     }, 1000)
   }
 }

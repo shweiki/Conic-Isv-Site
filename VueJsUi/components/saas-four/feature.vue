@@ -3,7 +3,7 @@
     <div class="container">
       <div class="row">
         <div class="col-lg-12">
-          <div class="conatiner Sofbox-tab verticaltab">
+          <div class="conatiner Conic-tab verticaltab">
             <div class="row align-items-center flex-row-reverse">
               <div class="col-lg-6 tabContent">
                 <div :id="list.id" v-for="(list,index) in tabList" :key="index" :class=" list.active !== undefined && list.active ? 'tab-pane fade active show' : 'tab-pane fade'">
@@ -60,16 +60,16 @@ export default {
         {
           title: 'Reporting Analysis',
           id: 'tab-reporting-analysis',
-          tabImage: require('../../assets/sofbox-v2/images/home-5/509.jpeg'),
-          image: require('../../assets/sofbox-v2/images/home-5/510.png'),
+          tabImage: require('../../assets/Conic-v2/images/home-5/509.jpeg'),
+          image: require('../../assets/Conic-v2/images/home-5/510.png'),
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
           active: 'true'
         },
         {
           title: 'Technical SEO Audit',
           id: 'tab-technical-seo-audit',
-          tabImage: require('../../assets/sofbox-v2/images/home-5/508.jpeg'),
-          image: require('../../assets/sofbox-v2/images/home-5/511.png'),
+          tabImage: require('../../assets/Conic-v2/images/home-5/508.jpeg'),
+          image: require('../../assets/Conic-v2/images/home-5/511.png'),
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
           active: ''
         }

@@ -5,7 +5,7 @@
         <div class="row justify-content-between">
           <div class="col-md-6 align-self-center">
             <h1 class="iq-font-white iq-tw-4">
-              Why do we use it <b>Sofbox Template</b>
+              Why do we use it <b>Conic Template</b>
             </h1>
             <h5 class="iq-font-white iq-mtb-20">
               Lorem Ipsum is simply dummy text

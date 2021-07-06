@@ -64,7 +64,7 @@
 </template>
 
 <script>
-import SectionStyle from '../sofbox/Sections/SectionStyle'
+import SectionStyle from '../Conic/Sections/SectionStyle'
 export default {
   name: 'Faq',
   components: { SectionStyle }

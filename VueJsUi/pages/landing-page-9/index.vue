@@ -13,7 +13,7 @@
 </template>
 
 <script>
-import { sofbox } from '../../assets/app/app'
+import { Conic } from '../../assets/app/app'
 import Home from '../../components/LandingPage9/Home'
 import About from '../../components/LandingPage9/About'
 import Features from '../../components/LandingPage9/Features'
@@ -39,7 +39,7 @@ export default {
     Footer
   },
   mounted () {
-    sofbox.index()
+    Conic.index()
   }
 }
 </script>

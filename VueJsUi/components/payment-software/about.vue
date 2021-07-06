@@ -24,7 +24,7 @@
 								data-translatey="-600"
 								data-easing="linear"
 								data-rotatez="-25">
-								<img class="img-fluid scrollme-img" src="../../assets/sofbox-v2/images/home-2/201.png" alt="image">
+								<img class="img-fluid scrollme-img" src="../../assets/Conic-v2/images/home-2/201.png" alt="image">
             </div>
           </div>
         </div>
@@ -51,7 +51,7 @@
 </template>
 <script>
 const $ = require('jquery')
-import { sofbox } from '../../assets/app/app'
+import { Conic } from '../../assets/app/app'
 export default {
   name: 'About',
   data () {
@@ -63,15 +63,15 @@ export default {
       },
 
       List: [
-        { title: 'Secure Payment', image: require('../../assets/sofbox-v2/images/home-2/202.png'), description: 'There are many variations of passages of Lorem Ipsum available.' },
-        { title: 'Payment Overview', image: require('../../assets/sofbox-v2/images/home-2/203.png'), description: 'There are many variations of passages of Lorem Ipsum available.' },
-        { title: 'Get Discount', image: require('../../assets/sofbox-v2/images/home-2/204.png'), description: 'There are many variations of passages of Lorem Ipsum available.' }
+        { title: 'Secure Payment', image: require('../../assets/Conic-v2/images/home-2/202.png'), description: 'There are many variations of passages of Lorem Ipsum available.' },
+        { title: 'Payment Overview', image: require('../../assets/Conic-v2/images/home-2/203.png'), description: 'There are many variations of passages of Lorem Ipsum available.' },
+        { title: 'Get Discount', image: require('../../assets/Conic-v2/images/home-2/204.png'), description: 'There are many variations of passages of Lorem Ipsum available.' }
       ]
     }
   },
   mounted () {
     this.$nextTick()
-    sofbox.scrollme()
+    Conic.scrollme()
   }
 }
 </script>

@@ -5,7 +5,7 @@
         <div class="col-sm-12">
           <div class="heading-title white iq-font-white">
             <h3 class="title iq-tw-7">
-              Sofbox is Porfect for U
+              Conic is Porfect for U
             </h3>
             <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
           </div>

@@ -53,7 +53,7 @@
                   Mail
                 </h5>
                 <p class="mb-0">
-                  support@sofbox.com
+                  support@Conic.com
                 </p>
               </div>
             </div>

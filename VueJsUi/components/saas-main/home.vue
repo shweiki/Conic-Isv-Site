@@ -1,7 +1,7 @@
 <template>
     <div>
          <p class="rs-p-wp-fix"></p>
-      <rs-module-wrap id="rev_slider_6_1_wrapper" data-alias="sofbox-4" data-source="gallery" style="background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
+      <rs-module-wrap id="rev_slider_6_1_wrapper" data-alias="Conic-4" data-source="gallery" style="background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
          <rs-module id="rev_slider_6_1" style="display:none;" data-version="6.1.3">
             <rs-slides>
                <rs-slide data-key="rs-3" id="iq-home" data-title="Slide" data-anim="ei:d;eo:d;s:1000;r:0;t:fade;sl:0;">
@@ -86,7 +86,7 @@
                      data-loop_0="x:-200px;"
                      data-loop_999="x:200px;sp:15000;e:Sine.easeInOut;yym:t;"
                      style="z-index:9;font-family:var(--body-font-family);"
-                     >SOFBOX
+                     >Conic
                   </rs-layer>
                      <rs-layer
                      id="slider-3-slide-3-layer-7"

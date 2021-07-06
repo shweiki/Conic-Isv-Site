@@ -2,7 +2,7 @@
   <section>
     <div class="container">
     <div class="row"> 
-    <div v-for="(blog,index) in blogs" :key="index" class="col-lg-6 col-md-6 col-sm-6 sofbox-space-bottom">
+    <div v-for="(blog,index) in blogs" :key="index" class="col-lg-6 col-md-6 col-sm-6 Conic-space-bottom">
     <div class="iq-blog-box">
       <div class="iq-blog-image clearfix">
         <img :src="blog.src" class="img-fluid center-block" alt="blogimage1">
@@ -50,37 +50,37 @@ export default {
     return {
       blogs: [
         {
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           date: 'November 28, 2019',
           title: 'Life Lack Meaning',
           desc: 'It is a long established fact that a reader will be distracted by the readable.'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/17.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/17.jpg'),
           date: 'November 28, 2019',
           title: 'Life Lack Meaning',
           desc: 'It is a long established fact that a reader will be distracted by the readable.'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/18.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/18.jpg'),
           date: 'November 28, 2019',
           title: 'Life Lack Meaning',
           desc: 'It is a long established fact that a reader will be distracted by the readable.'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           date: 'November 28, 2019',
           title: 'Life Lack Meaning',
           desc: 'It is a long established fact that a reader will be distracted by the readable.'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/20.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/20.jpg'),
           date: 'November 28, 2019',
           title: 'Life Lack Meaning',
           desc: 'It is a long established fact that a reader will be distracted by the readable.'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/19.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/19.jpg'),
           date: 'November 28, 2019',
           title: 'Life Lack Meaning',
           desc: 'It is a long established fact that a reader will be distracted by the readable.'

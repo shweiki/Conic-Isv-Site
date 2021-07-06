@@ -57,7 +57,7 @@ export default {
   data () {
     return {
       name: 'About Author',
-      image: require('../../../assets/sofbox-sass-black/images/blog/clients/01.jpg'),
+      image: require('../../../assets/Conic-sass-black/images/blog/clients/01.jpg'),
       description: 'Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.',
 
       categoriesData: [
@@ -101,22 +101,22 @@ export default {
 
       RecentPosts: [
         {
-          image: require('../../../assets/sofbox-sass-black/images/blog/blog-detail/01.jpg'),
+          image: require('../../../assets/Conic-sass-black/images/blog/blog-detail/01.jpg'),
           title: 'Fully dedicated finding.',
           date: '01 February 2019'
         },
         {
-          image: require('../../../assets/sofbox-sass-black/images/blog/blog-detail/02.jpg'),
+          image: require('../../../assets/Conic-sass-black/images/blog/blog-detail/02.jpg'),
           title: 'Progravida nibh vel.',
           date: '01 February 2019'
         },
         {
-          image: require('../../../assets/sofbox-sass-black/images/blog/blog-detail/03.jpg'),
+          image: require('../../../assets/Conic-sass-black/images/blog/blog-detail/03.jpg'),
           title: 'Auctor alinean.',
           date: '01 February 2019'
         },
         {
-          image: require('../../../assets/sofbox-sass-black/images/blog/blog-detail/04.jpg'),
+          image: require('../../../assets/Conic-sass-black/images/blog/blog-detail/04.jpg'),
           title: 'Alinean sollicitudin.',
           date: '01 February 2019'
         }

@@ -5,7 +5,7 @@
         <div class="col-lg-6 align-self-center">
           <BlackSectionTitle2
             title="About Us"
-            subtitle="About Sofbox"
+            subtitle="About Conic"
             titlecontent="There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words
           which don't look even slightly believable."
           />
@@ -30,7 +30,7 @@
         <div class="col-lg-6" />
       </div>
       <div class="right-image wow slideInRight">
-        <img src="../../assets/sofbox-sass-black/images/about/01.png" class="img-fluid" alt="images" style="max-width: 95%">
+        <img src="../../assets/Conic-sass-black/images/about/01.png" class="img-fluid" alt="images" style="max-width: 95%">
       </div>
     </div>
   </section>

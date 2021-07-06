@@ -30,7 +30,7 @@
         >
           <!-- MAIN IMAGE -->
           <img
-            src="../../assets/sofbox-sass-black/revslider/assets/transparent.png"
+            src="../../assets/Conic-sass-black/revslider/assets/transparent.png"
             alt=""
             data-bgposition="center center"
             data-bgfit="cover"
@@ -135,7 +135,7 @@
               data-ys="0"
               data-ye="0"
             >
-              <img src="../../assets/sofbox-sass-black/revslider/assets/881cd-01.png" alt="" data-ww="auto" data-hh="auto" data-no-retina>
+              <img src="../../assets/Conic-sass-black/revslider/assets/881cd-01.png" alt="" data-ww="auto" data-hh="auto" data-no-retina>
             </div>
           </div>
         </li>

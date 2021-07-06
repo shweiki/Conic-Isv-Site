@@ -21,7 +21,7 @@
           </div>
         </div>
         <div class="col-lg-6">
-          <img src="../../assets/sofbox-v2/images/home-8/907.png" alt="fancybox">
+          <img src="../../assets/Conic-v2/images/home-8/907.png" alt="fancybox">
         </div>
       </div>
     </div>
@@ -39,12 +39,12 @@ export default {
       },
       lists: [
         {
-          img: require('../../assets/sofbox-v2/images/home-8/905.png'),
+          img: require('../../assets/Conic-v2/images/home-8/905.png'),
           title: 'Virtual Card',
           subtitle: 'There are many variations of passages of Lorem Ipsum available.'
         },
         {
-          img: require('../../assets/sofbox-v2/images/home-8/906.png'),
+          img: require('../../assets/Conic-v2/images/home-8/906.png'),
           title: 'Buyer Protection',
           subtitle: 'There are many variations of passages of Lorem Ipsum available.'
         }

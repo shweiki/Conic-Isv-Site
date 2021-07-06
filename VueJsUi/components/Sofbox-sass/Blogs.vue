@@ -31,7 +31,7 @@
             <div v-for="(blog,index) in blogs" :key="index" class="item">
               <BlackCardStyle4 :image="img">
                 <template v-slot:cardBody>
-                  <a routerLink="/sofbox-saas/blog-detail-left-sidebar"><h2 class="font-weight-bold">{{ blog.title }}</h2></a>
+                  <a routerLink="/Conic-saas/blog-detail-left-sidebar"><h2 class="font-weight-bold">{{ blog.title }}</h2></a>
                   <p>{{ blog.desc }}</p>
                 </template>
                 <template v-slot:cardFooter>
@@ -57,7 +57,7 @@
   <!-- Blog End -->
 </template>
 <script>
-import BlogImg from '../../assets/sofbox-sass-black/images/blog/02.jpg'
+import BlogImg from '../../assets/Conic-sass-black/images/blog/02.jpg'
 export default {
   name: 'Blogs',
   data () {

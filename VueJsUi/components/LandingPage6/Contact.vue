@@ -26,7 +26,7 @@
 </template>
 
 <script>
-import ContactForm from '../sofbox/ContactForm/ContactForm'
+import ContactForm from '../Conic/ContactForm/ContactForm'
 export default {
   name: 'Contact',
   components: { ContactForm }

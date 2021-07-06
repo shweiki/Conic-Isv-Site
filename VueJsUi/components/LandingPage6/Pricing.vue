@@ -30,7 +30,7 @@
 </template>
 
 <script>
-import PricingCardStyle1 from '../sofbox/Card/PricingCardStyle1'
+import PricingCardStyle1 from '../Conic/Card/PricingCardStyle1'
 export default {
   name: 'Pricing',
   components: { PricingCardStyle1 },

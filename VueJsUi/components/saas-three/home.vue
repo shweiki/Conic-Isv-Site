@@ -1,5 +1,5 @@
 <template>
-  <rs-module-wrap id="rev_slider_5_1_wrapper" data-alias="sofbox-1" data-source="gallery" style="background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
+  <rs-module-wrap id="rev_slider_5_1_wrapper" data-alias="Conic-1" data-source="gallery" style="background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
       <rs-module id="rev_slider_5_1" style="display:none;" data-version="6.2.1">
         <rs-slides>
           <rs-slide data-key="rs-7" id="iq-home" data-title="Slide" data-anim="ei:d;eo:d;s:1000;r:0;t:fade;sl:0;">

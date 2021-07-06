@@ -9,7 +9,7 @@
       <div class="col-md-6 col-lg-4" />
     </div>
     <div class="right-slider-image">
-      <img src="../../assets/sofbox-sass-black/images/about/01.png" class="img-fluid" alt="images">
+      <img src="../../assets/Conic-sass-black/images/about/01.png" class="img-fluid" alt="images">
     </div>
   </div>
 </template>

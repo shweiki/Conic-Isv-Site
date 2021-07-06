@@ -92,8 +92,8 @@
 </template>
 
 <script>
-import SectionStyle from '../sofbox/Sections/SectionStyle'
-import PricingCardStyle4 from '../sofbox/Card/PricingCardStyle4'
+import SectionStyle from '../Conic/Sections/SectionStyle'
+import PricingCardStyle4 from '../Conic/Card/PricingCardStyle4'
 export default {
   name: 'Pricing',
   components: { PricingCardStyle4, SectionStyle }

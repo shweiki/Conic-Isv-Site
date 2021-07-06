@@ -4,7 +4,7 @@
       <div class="row">
         <div class="col-lg-8 col-md-7 col-sm-12 text-left iq-font-dark">
           <div v-html="footerText" class="iq-ptb-20">
-            © 2018 Sofbox Developed by <b>iqonicthemes</b>.
+            © 2018 Conic Developed by <b>iqonicthemes</b>.
           </div>
         </div>
         <div class="col-md-5 col-lg-4 col-sm-12 align-self-center">

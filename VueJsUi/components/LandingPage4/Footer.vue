@@ -1,7 +1,7 @@
 <template>
   <FooterStyle4>
     <div slot="copyright">
-      © 2018 Sofbox Developed by <b>iqonicthemes</b>.
+      © 2018 Conic Developed by <b>iqonicthemes</b>.
     </div>
     <ul slot="links">
       <li><a href="javascript:void(0)"><i class="fab fa-twitter" /></a></li>
@@ -13,7 +13,7 @@
 </template>
 
 <script>
-import FooterStyle4 from '../sofbox/Partials/Footer/FooterStyle4'
+import FooterStyle4 from '../Conic/Partials/Footer/FooterStyle4'
 export default {
   name: 'Footer',
   components: { FooterStyle4 }

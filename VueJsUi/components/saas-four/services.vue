@@ -39,13 +39,13 @@ export default {
   data () {
     return {
       titleSectionProp: {
-        title: 'Best Ever Services Sofbox',
+        title: 'Best Ever Services Conic',
         description: 'If you are planning on developing a product landing app or website, take a look at this beautiful-crafted'
       },
 
       List: [
-        { title: 'About Documentation', description: 'There are many variations of passages of Lorem Ipsum available.', linkText: 'Find out More', image: require('../../assets/sofbox-v2/images/home-5/506.jpeg') },
-        { title: 'Start your business on', description: 'There are many variations of passages of Lorem Ipsum available.', linkText: 'Find out More', image: require('../../assets/sofbox-v2/images/home-5/507.jpeg') }
+        { title: 'About Documentation', description: 'There are many variations of passages of Lorem Ipsum available.', linkText: 'Find out More', image: require('../../assets/Conic-v2/images/home-5/506.jpeg') },
+        { title: 'Start your business on', description: 'There are many variations of passages of Lorem Ipsum available.', linkText: 'Find out More', image: require('../../assets/Conic-v2/images/home-5/507.jpeg') }
       ]
     }
   }

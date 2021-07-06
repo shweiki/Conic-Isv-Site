@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Sofbox - Vue - Documentation</title>
+    <title>Conic - Vue - Documentation</title>
     <!-- Meta -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -32,7 +32,7 @@
                     <h1 class="logo">
                         <a href="index.html">
                             <img src="./images/logo.png" alt="logo" class="logo-img">
-                            <span class="text-highlight"><b>Sofbox</b></span><span class="text-bold">Docs</span>
+                            <span class="text-highlight"><b>Conic</b></span><span class="text-bold">Docs</span>
                         </a>
                     </h1>
 
@@ -88,7 +88,7 @@
                                 <h3 class="block-title">Folder Structure</h3>
                                 <p>Here is the <strong>general structure of the template:</strong></p>
                                 <pre><code class="language-markup">
-sofbox-vue
+Conic-vue
 
 | - assets
     | - app
@@ -120,8 +120,8 @@ sofbox-vue
     | - payment-software
     | - cloud-hosting
     | - help-desk
-    | - sofbox-sass
-    | - sofbox
+    | - Conic-sass
+    | - Conic
 
 | - Layouts
       - default.vue
@@ -157,7 +157,7 @@ sofbox-vue
     | - payment-software
     | - cloud-hosting
     | - help-desk
-    | - sofbox-sass
+    | - Conic-sass
     
 | - plugins
 | - static
@@ -168,14 +168,14 @@ sofbox-vue
   - README.md</code></pre>
                             </div><!--//section-block-->
 
-                            <div class="section-block" id="sofbox-structure">
-                                <h3 class="block-title">Sofbox custom components structure</h3>
-                                <p>Here is the general structure of the sofbox custom components:</p>
+                            <div class="section-block" id="Conic-structure">
+                                <h3 class="block-title">Conic custom components structure</h3>
+                                <p>Here is the general structure of the Conic custom components:</p>
                                 <pre><code class="language-markup">
-&lt;!-- Sofbox components --&gt;
+&lt;!-- Conic components --&gt;
 
 | - components
-| - sofbox
+| - Conic
     | - Card
         | - CardStyle1.vue
         | - CardStyle2.vue
@@ -230,7 +230,7 @@ sofbox-vue
                                 <p>this is an example how we import custom css files in <b>main style.css</b></p>
                                 <pre><code class="language-markup">
 &lt;!-- assets folder --&gt;
-| - sofbox-vue
+| - Conic-vue
     | - assets
       | - app
           | - app.css
@@ -244,7 +244,7 @@ sofbox-vue
                               <p><b>ex: @import('assets/css/variable/saasmain-variable')</b></p>
                               <pre><code class="language-markup">
 &lt;!-- assets folder --&gt;
-| - sofbox-vue
+| - Conic-vue
   | - assets
     | - app
       |- css 
@@ -252,7 +252,7 @@ sofbox-vue
             |- variable.css  //This is for landing page 1 to landing page 9
       | - softbox-v2 
           |- css 
-            |- variable // This is for all sofbox-v2 saas pages.
+            |- variable // This is for all Conic-v2 saas pages.
             |- saasmain-variable.css             
             |- saastwo-variable.css             
             |- saasthree-variable.css             
@@ -272,7 +272,7 @@ sofbox-vue
     --primary-rgb-theme-color:74,196,243;
   }
 
-  //This is for sofbox-v2 version saas pages.
+  //This is for Conic-v2 version saas pages.
   :root {   
     --primary-color: #a37cfc;
     --secondary-color: #1e1e1e;
@@ -295,7 +295,7 @@ sofbox-vue
                             <p>Favicon is an icon associated with the URL that is displayed at various places, such as in a browser’s address bar or next to the site name in a bookmark list.</p>
                             <p>You can add a Favicon to your Website using the following code:</p>
                             <pre><code class="language-markup">
-| - sofbox-vue
+| - Conic-vue
 | - static
       - favicon.ico
 
@@ -311,7 +311,7 @@ link: [
                             <p>Page Loading Transitions are enabled by default. If you wish to disable the page loading transition you can simply delete below section</p>
                             <pre><code class="language-markup">
 | - components
-| - sofbox
+| - Conic
     | - Loader.vue
 
         &lt;template&gt;
@@ -345,7 +345,7 @@ link: [
                             <h3 class="block-title">For Logo</h3>
                             <p>The Logo Container can be found in the Header Container - <span class="atv"> #header</span>. Replace <span class="atv">"logo-black.png"</span> with your own logo image URL.</p>
                             <pre><code class="language-markup">
-| - sofbox-vue
+| - Conic-vue
 | - layouts
     | - LandingPage.vue
 
@@ -360,7 +360,7 @@ link: [
                             <h3 class="block-title">For Changing Fonts</h3>
                             <p> You can add/change the site font, from all fonts used from <a href="https://www.google.com/fonts"> Google Web Font Services,</a> with the one that suits you the best. You can find the font link in top of the <span class="atv">Style.css</span> in all HTML file. See example below:</p>
                             <pre><code class="language-markup">
-| - sofbox-vue
+| - Conic-vue
 | - assets
     | - app
         | - app.css  // file content
@@ -369,7 +369,7 @@ link: [
 </code></pre>
                             <p>To include new font you can simply add another link like this: </p>
                             <pre><code class="language-markup">
-| - sofbox-vue
+| - Conic-vue
 | - assets
     | - app
         | - app.css  // file content
@@ -649,7 +649,7 @@ link: [
     &lt;a href="team-details-1.html"&gt;
       &lt;h6 class="iq-font-white iq-tw-6"&gt;Elli Davis&lt;/h6&gt;
     &lt;/a&gt;
-    &lt;span&gt;Ceo, Sofbox &lt;/span&gt;
+    &lt;span&gt;Ceo, Conic &lt;/span&gt;
   &lt;/div&gt;
   &lt;ul class="list-inline" slot="cardFooter"&gt;
     &lt;li&gt;
@@ -754,7 +754,7 @@ link: [
   &lt;/div&gt;
   &lt;div slot="cardHeader"&gt;
     &lt;h5 class="iq-tw-6"&gt;Jason Adams&lt;/h5&gt;
-    &lt;span class="sub-title iq-tw-6"&gt;CEO, Sofbox&lt;/span&gt;
+    &lt;span class="sub-title iq-tw-6"&gt;CEO, Conic&lt;/span&gt;
   &lt;/div&gt;
   &lt;div slot="cardBody"&gt;
     &lt;p&gt;Lorem ipsum madolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor coli incididunt ut labore.&lt;/p&gt;
@@ -829,9 +829,9 @@ link: [
                                    <h6>Source code</h6>
                                    <pre><code class="language-markup">
 List: [
-{ title: 'Fast Setup', image: require('../../assets/sofbox-v2/images/home-1/01.png'), description: 'There are many variations of passages of Lorem Ipsum available' },
-{ title: 'Integrations', image: require('../../assets/sofbox-v2/images/home-1/02.png'), description: 'There are many variations of passages of Lorem Ipsum available' },
-{ title: 'Data Sources', image: require('../../assets/sofbox-v2/images/home-1/03.png'), description: 'There are many variations of passages of Lorem Ipsum available' }
+{ title: 'Fast Setup', image: require('../../assets/Conic-v2/images/home-1/01.png'), description: 'There are many variations of passages of Lorem Ipsum available' },
+{ title: 'Integrations', image: require('../../assets/Conic-v2/images/home-1/02.png'), description: 'There are many variations of passages of Lorem Ipsum available' },
+{ title: 'Data Sources', image: require('../../assets/Conic-v2/images/home-1/03.png'), description: 'There are many variations of passages of Lorem Ipsum available' }
 ]
 
 &#x3C;VTwoCardStyle1 :image=&#x22;list.image&#x22; :title=&#x22;list.title&#x22; :text=&#x22;list.description&#x22; /&#x3E;
@@ -945,7 +945,7 @@ List: [
     return {
       features: [
         {
-          src: require('../../assets/sofbox-sass-black/images/features/02.png'),
+          src: require('../../assets/Conic-sass-black/images/features/02.png'),
           title: ' Expenses & Reporting'
         }
       ]
@@ -986,7 +986,7 @@ List: [
       teams: [
         {
           class: 'wow slideInUp',
-          src: require('../../assets/sofbox-sass-black/images/team/01.jpg')
+          src: require('../../assets/Conic-sass-black/images/team/01.jpg')
         }
       ]
     }
@@ -994,7 +994,7 @@ List: [
   &#x3C;BlackCardStyle3 class-name=&#x22;wow slideInUp&#x22;&#x3E;
   &#x3C;template v-slot:cardMedia&#x3E;
     &#x3C;div class=&#x22;team-img&#x22;&#x3E;
-      &#x3C;img src=&#x22;../../assets/sofbox-sass-black/images/team/03.jpg&#x22; class=&#x22;img-fluid&#x22; alt=&#x22;images&#x22;&#x3E;
+      &#x3C;img src=&#x22;../../assets/Conic-sass-black/images/team/03.jpg&#x22; class=&#x22;img-fluid&#x22; alt=&#x22;images&#x22;&#x3E;
     &#x3C;/div&#x3E;
   &#x3C;/template&#x3E;
   &#x3C;template v-slot:cardContent&#x3E;
@@ -1042,7 +1042,7 @@ List: [
   }
   &#x3C;BlackCardStyle4 :image=&#x22;img&#x22;&#x3E;
   &#x3C;template v-slot:cardBody&#x3E;
-    &#x3C;a routerLink=&#x22;/sofbox-saas/blog-detail-left-sidebar&#x22;&#x3E;&#x3C;h2 class=&#x22;font-weight-bold&#x22;&#x3E;{{ blog.title }}&#x3C;/h2&#x3E;&#x3C;/a&#x3E;
+    &#x3C;a routerLink=&#x22;/Conic-saas/blog-detail-left-sidebar&#x22;&#x3E;&#x3C;h2 class=&#x22;font-weight-bold&#x22;&#x3E;{{ blog.title }}&#x3C;/h2&#x3E;&#x3C;/a&#x3E;
     &#x3C;p&#x3E;{{ blog.desc }}&#x3C;/p&#x3E;
   &#x3C;/template&#x3E;
   &#x3C;template v-slot:cardFooter&#x3E;
@@ -1079,11 +1079,11 @@ List: [
     &#x22;Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.&#x22;
   &#x3C;/template&#x3E;
   &#x3C;template v-slot:cardMedia&#x3E;
-    &#x3C;img src=&#x22;../../assets/sofbox-sass-black/images/testimonials/01.jpg&#x22; class=&#x22;img-fluid mb-5 img-shap &#x22; alt=&#x22;&#x22;&#x3E;
+    &#x3C;img src=&#x22;../../assets/Conic-sass-black/images/testimonials/01.jpg&#x22; class=&#x22;img-fluid mb-5 img-shap &#x22; alt=&#x22;&#x22;&#x3E;
   &#x3C;/template&#x3E;
   &#x3C;template v-slot:cardFooter&#x3E;
     &#x3C;h4&#x3E;Kips Leo&#x3C;/h4&#x3E;
-    &#x3C;p&#x3E;CEO - Sofbox&#x3C;/p&#x3E;
+    &#x3C;p&#x3E;CEO - Conic&#x3C;/p&#x3E;
   &#x3C;/template&#x3E;
 &#x3C;/BlackCardStyle5&#x3E;
                                          </code></pre>
@@ -1106,7 +1106,7 @@ data () {
     comments: [
       {
         name: 'John Deo',
-        image: './assets/sofbox-sass-black/images/blog/clients/02.jpg',
+        image: './assets/Conic-sass-black/images/blog/clients/02.jpg',
         date: '01 January 2019',
         description: 'Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.',
         parent: 0
@@ -1547,7 +1547,7 @@ data (){
         {
           icon: true,
           iconClass: 'ion-ios-email-outline',
-          text: 'mail@sofbox.com'
+          text: 'mail@Conic.com'
         }
       ],
 
@@ -1698,7 +1698,7 @@ data (){
       &lt;br&gt;Mon-Fri 8:00am - 8:00pm
       &lt;br&gt;
     &lt;/p&gt;
-    &lt;p slot="mail"&gt;support@sofbox.com
+    &lt;p slot="mail"&gt;support@Conic.com
       &lt;br&gt;24 X 7 online support
       &lt;br&gt;
     &lt;/p&gt;
@@ -1728,7 +1728,7 @@ data (){
 
 data (){
   return{
-    footerText: '© Copyright 2018 Sofbox Developed by <b>iqonicthemes</b>.',
+    footerText: '© Copyright 2018 Conic Developed by <b>iqonicthemes</b>.',
     socialNavItems: [
       { href: 'javascript:void(0)', icon: '&lt;i class="fab fa-twitter"&gt;&lt;/i&gt;' },
       { href: 'javascript:void(0)', icon: '&lt;i class="fab fa-facebook-f"&gt;&lt;/i&gt;' },
@@ -1757,7 +1757,7 @@ data (){
                                        <pre><code class="language-markup">
 &lt;!--Declare variable in data property --&gt;
 
-import footerLogo from '../../assets/sofbox-v2/images/home-1/35.png';
+import footerLogo from '../../assets/Conic-v2/images/home-1/35.png';
 
 footerLogo,
 footerText: 'It is a long established fact that a reader will be distracted by the readable content.',
@@ -1782,7 +1782,7 @@ footerDescription: 'It is a long established fact that a page when looking at it
 &#x3C;/template&#x3E;
 &#x3C;template v-slot:aboutus&#x3E;
   &#x3C;ul&#x3E;
-    &#x3C;li&#x3E;&#x3C;a href=&#x22;javascript:void(0)&#x22;&#x3E;About Sofbox&#x3C;/a&#x3E;&#x3C;/li&#x3E;
+    &#x3C;li&#x3E;&#x3C;a href=&#x22;javascript:void(0)&#x22;&#x3E;About Conic&#x3C;/a&#x3E;&#x3C;/li&#x3E;
     &#x3C;li&#x3E;&#x3C;a href=&#x22;javascript:void(0)&#x22;&#x3E;Roadmap&#x3C;/a&#x3E;&#x3C;/li&#x3E;
     &#x3C;li&#x3E;&#x3C;a href=&#x22;javascript:void(0)&#x22;&#x3E;How it Work&#x3C;/a&#x3E;&#x3C;/li&#x3E;
     &#x3C;li&#x3E;&#x3C;a href=&#x22;javascript:void(0)&#x22;&#x3E;Team&#x3C;/a&#x3E;&#x3C;/li&#x3E;
@@ -1824,9 +1824,9 @@ footerDescription: 'It is a long established fact that a page when looking at it
     footerTitle: 'Ready to get started?',
     footerDescription: 'It is a long established fact that a page when looking at its layout.',
     List: [
-      { name: 'Walhan Bobe', design: 'CEO Sofbox', image: require('../../assets/sofbox-v2/images/home-2/215.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' },
-      { name: 'Walhan Bobe', design: 'CEO Sofbox', image: require('../../assets/sofbox-v2/images/home-2/216.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' },
-      { name: 'Walhan Bobe', design: 'CEO Sofbox', image: require('../../assets/sofbox-v2/images/home-2/217.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' }
+      { name: 'Walhan Bobe', design: 'CEO Conic', image: require('../../assets/Conic-v2/images/home-2/215.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' },
+      { name: 'Walhan Bobe', design: 'CEO Conic', image: require('../../assets/Conic-v2/images/home-2/216.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' },
+      { name: 'Walhan Bobe', design: 'CEO Conic', image: require('../../assets/Conic-v2/images/home-2/217.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' }
     ]
   }
 },
@@ -1865,7 +1865,7 @@ footerDescription: 'It is a long established fact that a page when looking at it
   &#x3C;template v-slot:aboutus&#x3E;
     &#x3C;ul&#x3E;
       &#x3C;li&#x3E;
-        &#x3C;a class=&#x22;text-white&#x22; href=&#x22;javascript:void(0)&#x22;&#x3E;About Sofbox&#x3C;/a&#x3E;
+        &#x3C;a class=&#x22;text-white&#x22; href=&#x22;javascript:void(0)&#x22;&#x3E;About Conic&#x3C;/a&#x3E;
       &#x3C;/li&#x3E;
       &#x3C;li&#x3E;
         &#x3C;a class=&#x22;text-white&#x22; href=&#x22;javascript:void(0)&#x22;&#x3E;Roadmap&#x3C;/a&#x3E;
@@ -2018,7 +2018,7 @@ footerDescription: 'It is a long established fact that a page when looking at it
                             <nav class="doc-sub-menu nav flex-column">
                                 <a class="nav-link scrollto" href="#installation-section">Basic Installation</a>
                                 <a class="nav-link scrollto" href="#folder-stuc-section">Folder Structure</a>
-                                <a class="nav-link scrollto" href="#sofbox-structure">Sofbox custom components structure</a>
+                                <a class="nav-link scrollto" href="#Conic-structure">Conic custom components structure</a>
                                 <a class="nav-link scrollto" href="#basic-css">CSS Structure</a>
                                 <a class="nav-link scrollto" href="#varible-css">Variable CSS Structure</a>
                                 <a class="nav-link scrollto" href="#basic-favicon">For Favicon icon</a>

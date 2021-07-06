@@ -16,19 +16,19 @@ export default {
     return {
       blogs: [
         {
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           date: 'November 28, 2019',
           title: 'Life Lack Meaning',
           desc: 'It is a long established fact that a reader will be distracted by the readable.'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/17.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/17.jpg'),
           date: 'November 28, 2019',
           title: 'Life Lack Meaning',
           desc: 'It is a long established fact that a reader will be distracted by the readable.'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/18.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/18.jpg'),
           date: 'November 28, 2019',
           title: 'Life Lack Meaning',
           desc: 'It is a long established fact that a reader will be distracted by the readable.'
@@ -36,28 +36,28 @@ export default {
       ],
       posts: [
         {
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           title: 'Construction industry',
           date: 'November 28, 2019'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           title: 'Life Lack Meaning',
           date: 'November 28, 2019'
         },
 
         {
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           title: 'Construction industry',
           date: 'November 28, 2019'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           title: 'Life Lack Meaning',
           date: 'November 28, 2019'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           title: 'All types of service.',
           date: 'November 28, 2019'
         }

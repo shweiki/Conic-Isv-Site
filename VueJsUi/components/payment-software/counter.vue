@@ -25,19 +25,19 @@
         <div class="col-lg-6">
           <div class="mobile-effect">
             <div class="img-one wow fadeInRight" data-wow-delay="0.4s">
-              <img src="../../assets/sofbox-v2/images/home-2/211.png" alt="image1">
+              <img src="../../assets/Conic-v2/images/home-2/211.png" alt="image1">
             </div>
             <div class="img-two wow fadeInRight" data-wow-delay="0.6s">
-              <img src="../../assets/sofbox-v2/images/home-2/212.png" alt="image2">
+              <img src="../../assets/Conic-v2/images/home-2/212.png" alt="image2">
             </div>
             <div class="img-three wow fadeInRight" data-wow-delay="0.8s">
-              <img src="../../assets/sofbox-v2/images/home-2/213.png" alt="image3">
+              <img src="../../assets/Conic-v2/images/home-2/213.png" alt="image3">
             </div>
             <div class="img-four wow fadeInRight" data-wow-delay="1s">
-              <img src="../../assets/sofbox-v2/images/home-2/212.png" alt="image4">
+              <img src="../../assets/Conic-v2/images/home-2/212.png" alt="image4">
             </div>
             <div class="img-five wow fadeInRight" data-wow-delay="1.2s">
-              <img src="../../assets/sofbox-v2/images/home-2/211.png" alt="image5">
+              <img src="../../assets/Conic-v2/images/home-2/211.png" alt="image5">
             </div>
           </div>
         </div>

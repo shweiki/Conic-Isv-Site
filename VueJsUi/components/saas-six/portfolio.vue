@@ -1,5 +1,5 @@
 <template>
-  <section class="sofbox-gradient-bg-top pb-0">
+  <section class="Conic-gradient-bg-top pb-0">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-8">
@@ -23,19 +23,19 @@ export default {
       },
 
       List: [
-        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/sofbox-v2/images/home-1/16.jpg') },
-        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/sofbox-v2/images/home-1/17.jpg') },
-        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/sofbox-v2/images/home-1/18.jpg') },
-        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/sofbox-v2/images/home-1/19.jpg') },
-        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/sofbox-v2/images/home-1/20.jpg') }
+        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/Conic-v2/images/home-1/16.jpg') },
+        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/Conic-v2/images/home-1/17.jpg') },
+        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/Conic-v2/images/home-1/18.jpg') },
+        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/Conic-v2/images/home-1/19.jpg') },
+        { title: 'Dignissimos wisi cillum', description: 'Wordpress — eCommerce', image: require('../../assets/Conic-v2/images/home-1/20.jpg') }
       ]
     }
   }
 }
 </script>
 <style Scoped>
-sofbox-gradient-bg-top {
-    background-image: url(../../assets/sofbox-v2/images/home-1/15.png);
+Conic-gradient-bg-top {
+    background-image: url(../../assets/Conic-v2/images/home-1/15.png);
     background-position: 0 0 !important;
     background-repeat: no-repeat !important;
 }

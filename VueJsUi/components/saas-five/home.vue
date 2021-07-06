@@ -1,6 +1,6 @@
 <template>
     <div>
-        <rs-module-wrap id="rev_slider_10_1_wrapper" data-alias="sofbox-8" data-source="gallery" style="background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
+        <rs-module-wrap id="rev_slider_10_1_wrapper" data-alias="Conic-8" data-source="gallery" style="background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
 		<rs-module id="rev_slider_10_1" style="display:none;" data-version="6.1.3">
 		<rs-slides>
 		<rs-slide data-key="rs-4" data-title="Slide" data-anim="ei:d;eo:d;s:1000;r:0;t:fade;sl:0;">
@@ -46,7 +46,7 @@
 		data-frame_1_mask="u:t;"
 		data-frame_999="o:0;st:w;sR:7050;"
 		style="z-index:13;font-family:var(--body-font-family);"
-		>Sofbox is the best Software<br />
+		>Conic is the best Software<br />
 		landing website ever.
 		</rs-layer><!--
 		--><rs-layer

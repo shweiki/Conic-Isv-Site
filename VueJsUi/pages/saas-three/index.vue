@@ -24,7 +24,7 @@
       </template>
       <template v-slot:aboutus>
         <ul>
-          <li><a href="javascript:void(0)">About Sofbox</a></li>
+          <li><a href="javascript:void(0)">About Conic</a></li>
           <li><a href="javascript:void(0)">Roadmap</a></li>
           <li><a href="javascript:void(0)">How it Work</a></li>
           <li><a href="javascript:void(0)">Team</a></li>
@@ -44,7 +44,7 @@
   </div>
 </template>
 <script>
-import { sofbox } from '../../assets/app/app'
+import { Conic } from '../../assets/app/app'
 import Home from '../../components/saas-three/home'
 import Platform from '../../components/saas-three/platform'
 import service from '../../components/saas-three/service'
@@ -55,7 +55,7 @@ import portfolio from '../../components/saas-three/portfolio'
 import testimonial from '../../components/saas-three/testimonial'
 import post from '../../components/saas-three/post'
 import contact from '../../components/saas-three/contact'
-import footerLogo from '../../assets/sofbox-v2/images/home-1/35.png'
+import footerLogo from '../../assets/Conic-v2/images/home-1/35.png'
 // import Home from '../../components/saas-two/Home'
 export default {
   layout: 'SaasThree',
@@ -82,8 +82,8 @@ export default {
 
   mounted () {
     setTimeout(function () {
-      sofbox.index()
-      sofbox.initRevSliderSaasThree()
+      Conic.index()
+      Conic.initRevSliderSaasThree()
     }, 1000)
   }
 }

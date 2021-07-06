@@ -37,7 +37,7 @@ export default {
   data () {
     return {
       titleSectionProp: {
-        title: 'What Sofbox can do for you?',
+        title: 'What Conic can do for you?',
         description: 'If you are planning on developing a product landing'
       },
 
@@ -45,43 +45,43 @@ export default {
         {
           name: 'Sal Monella',
           title: 'Business Advisor',
-          image: require('../../assets/sofbox-v2/images/home-2/214.jpeg'),
+          image: require('../../assets/Conic-v2/images/home-2/214.jpeg'),
           links: [{ icon: 'fa fa-facebook-f' }, { icon: 'fa fa-twitter' }, { icon: 'fa fa-instagram' }]
         },
         {
           name: 'Rick O\'Shea',
           title: 'Business Advisor',
-          image: require('../../assets/sofbox-v2/images/home-2/215.jpeg'),
+          image: require('../../assets/Conic-v2/images/home-2/215.jpeg'),
           links: [{ icon: 'fa fa-facebook-f' }, { icon: 'fa fa-twitter' }, { icon: 'fa fa-instagram' }]
         },
         {
           name: 'Brock Lee',
           title: 'Business Advisor',
-          image: require('../../assets/sofbox-v2/images/home-2/216.jpeg'),
+          image: require('../../assets/Conic-v2/images/home-2/216.jpeg'),
           links: [{ icon: 'fa fa-facebook-f' }, { icon: 'fa fa-twitter' }, { icon: 'fa fa-instagram' }]
         },
         {
           name: 'Paige Turner',
           title: 'Business Advisor',
-          image: require('../../assets/sofbox-v2/images/home-2/217.jpeg'),
+          image: require('../../assets/Conic-v2/images/home-2/217.jpeg'),
           links: [{ icon: 'fa fa-facebook-f' }, { icon: 'fa fa-twitter' }, { icon: 'fa fa-instagram' }]
         },
         {
           name: 'Gail Forcewind',
           title: 'Business Advisor',
-          image: require('../../assets/sofbox-v2/images/home-2/218.jpeg'),
+          image: require('../../assets/Conic-v2/images/home-2/218.jpeg'),
           links: [{ icon: 'fa fa-facebook-f' }, { icon: 'fa fa-twitter' }, { icon: 'fa fa-instagram' }]
         },
         {
           name: 'Paul Molive',
           title: 'Business Advisor',
-          image: require('../../assets/sofbox-v2/images/home-2/219.jpeg'),
+          image: require('../../assets/Conic-v2/images/home-2/219.jpeg'),
           links: [{ icon: 'fa fa-facebook-f' }, { icon: 'fa fa-twitter' }, { icon: 'fa fa-instagram' }]
         },
         {
           name: 'Anna Sthesia',
           title: 'Business Advisor',
-          image: require('../../assets/sofbox-v2/images/home-2/220.jpeg'),
+          image: require('../../assets/Conic-v2/images/home-2/220.jpeg'),
           links: [{ icon: 'fa fa-facebook-f' }, { icon: 'fa fa-twitter' }, { icon: 'fa fa-instagram' }]
         }
       ]

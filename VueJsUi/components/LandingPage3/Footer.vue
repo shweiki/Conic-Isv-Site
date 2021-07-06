@@ -35,7 +35,7 @@
         </div>
         <div class="col-auto">
           <div class="iq-copyright iq-ml-10">
-            © 2018 <a href="index-12.html">Sofbox</a> All Rights Reserved
+            © 2018 <a href="index-12.html">Conic</a> All Rights Reserved
           </div>
         </div>
       </div>
@@ -44,9 +44,9 @@
 </template>
 
 <script>
-import FooterMain from '../sofbox/Partials/Footer/FooterMain'
-import FooterLinks from '../sofbox/Partials/FooterComponents/FooterLinks'
-import FooterAddress from '../sofbox/Partials/FooterComponents/FooterAddress'
+import FooterMain from '../Conic/Partials/Footer/FooterMain'
+import FooterLinks from '../Conic/Partials/FooterComponents/FooterLinks'
+import FooterAddress from '../Conic/Partials/FooterComponents/FooterAddress'
 export default {
   name: 'Footer',
   components: { FooterAddress, FooterLinks, FooterMain },
@@ -69,7 +69,7 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-email-outline',
-          text: 'mail@sofbox.com'
+          text: 'mail@Conic.com'
         }
       ],
 

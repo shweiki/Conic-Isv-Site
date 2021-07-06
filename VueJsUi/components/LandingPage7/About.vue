@@ -24,13 +24,13 @@
         </section>
         <!-- How it works ? END -->
 
-        <!-- What is Sofbox ? -->
+        <!-- What is Conic ? -->
         <section id="how-works" class="overview-block-ptb how-works r-mt-40">
         <div class="container">
             <div class="row">
             <div class="col-lg-6">
                 <div class="heading-title left text-left">
-                <h3 class="iq-tw-7 iq-mb-25 title">What is Sofbox ?</h3>
+                <h3 class="iq-tw-7 iq-mb-25 title">What is Conic ?</h3>
                 </div>
                 <p class="iq-font-15">Simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
                 <p class="iq-font-15 iq-mt-20">It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
@@ -57,7 +57,7 @@
             </span>
         </div>
         </section>
-        <!-- What is Sofbox ? END -->
+        <!-- What is Conic ? END -->
 
     </div>
 </template>

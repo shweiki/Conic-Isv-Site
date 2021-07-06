@@ -42,77 +42,77 @@ export default {
       },
       teams: [
         {
-          src: require('../../assets/sofbox-v2/images/home-1/21.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/21.jpeg'),
           name: 'Sal Monella',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/22.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/22.jpeg'),
           name: 'Rick O Shea',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/23.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/23.jpeg'),
           name: 'Brock Lee',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/24.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/24.jpeg'),
           name: 'Paige Turner',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/25.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/25.jpeg'),
           name: ' Gail Forcewind',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/26.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/26.jpeg'),
           name: '  Paul Molive',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/27.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/27.jpeg'),
           name: '  Anna Sthesia',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/28.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/28.jpeg'),
           name: 'Petey Cruiser',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/27.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/27.jpeg'),
           name: 'Maxt Hang',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/21.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/21.jpeg'),
           name: 'Handry White',
           post: 'Business Advisor'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/22.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/22.jpeg'),
           name: ' Anna Mull',
           post: 'CEO'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/23.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/23.jpeg'),
           name: 'Petey Cruiser',
           post: 'COO'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/24.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/24.jpeg'),
           name: 'Greta Life',
           post: 'Web Designer'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/25.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/25.jpeg'),
           name: ' Marcash Dane',
           post: 'Project Manager'
         },
         {
-          src: require('../../assets/sofbox-v2/images/home-1/26.jpeg'),
+          src: require('../../assets/Conic-v2/images/home-1/26.jpeg'),
           name: 'Jany White',
           post: 'wp developer'
         }

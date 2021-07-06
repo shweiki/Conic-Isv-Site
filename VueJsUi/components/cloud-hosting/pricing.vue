@@ -42,8 +42,8 @@ export default {
       List: [
         {
           title: 'Starter',
-          image: require('../../assets/sofbox-v2/images/home-6/602.png'),
-          arrow_image: require('../../assets/sofbox-v2/images/home-6/603.png'),
+          image: require('../../assets/Conic-v2/images/home-6/602.png'),
+          arrow_image: require('../../assets/Conic-v2/images/home-6/603.png'),
           hoverClass: 'purple-hover',
           price: '$29',
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
@@ -58,8 +58,8 @@ export default {
         },
         {
           title: 'Deluxe',
-          image: require('../../assets/sofbox-v2/images/home-6/602.png'),
-          arrow_image: require('../../assets/sofbox-v2/images/home-6/605.png'),
+          image: require('../../assets/Conic-v2/images/home-6/602.png'),
+          arrow_image: require('../../assets/Conic-v2/images/home-6/605.png'),
           class: 'flex-row-reverse',
           hoverClass: 'org-hover',
           price: '$29',
@@ -75,7 +75,7 @@ export default {
         },
         {
           title: 'Ultimate',
-          image: require('../../assets/sofbox-v2/images/home-6/602.png'),
+          image: require('../../assets/Conic-v2/images/home-6/602.png'),
           hoverClass: 'green-hover',
           price: '$29',
           description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',

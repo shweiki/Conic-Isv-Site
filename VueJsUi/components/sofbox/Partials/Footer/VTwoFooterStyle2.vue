@@ -5,7 +5,7 @@
   >
     <div class="container">
       <div class="footer-top">
-        <div class="row align-items-center sofbox-subscribe">
+        <div class="row align-items-center Conic-subscribe">
           <div class="col-lg-5 col-sm-12 title-fancy mb-5 mb-lg-0">
             <h4 class="footer-title">
               {{ footerTitle }}
@@ -31,7 +31,7 @@
             </div>
             <div class="iq-copyright mt-5 text-white">
               Copyright @ 2018
-              <a href="#" class="text-white">Sofbox</a>
+              <a href="#" class="text-white">Conic</a>
             </div>
           </div>
         </div>

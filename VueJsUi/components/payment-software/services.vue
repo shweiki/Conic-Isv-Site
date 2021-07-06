@@ -5,10 +5,10 @@
         <div class="col-lg-6">
           <div class="card-img-effect  ">
             <div class="main-img wow fadeIn" data-wow-delay="0.2s">
-              <img src="../../assets/sofbox-v2/images/home-2/205.png" alt="image1">
+              <img src="../../assets/Conic-v2/images/home-2/205.png" alt="image1">
             </div>
             <div class="sub-img wow rotate-effect-two" data-wow-delay="0.4s">
-              <img src="../../assets/sofbox-v2/images/home-2/206.png" alt="image2">
+              <img src="../../assets/Conic-v2/images/home-2/206.png" alt="image2">
             </div>
           </div>
         </div>
@@ -55,8 +55,8 @@ export default {
 }
 </script>
 <style Scoped>
-sofbox-gradient-bg-top {
-    background-image: url(../../assets/sofbox-v2/images/home-1/15.png);
+Conic-gradient-bg-top {
+    background-image: url(../../assets/Conic-v2/images/home-1/15.png);
     background-position: 0 0 !important;
     background-repeat: no-repeat !important;
 }

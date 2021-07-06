@@ -14,7 +14,7 @@
 
 <script>
 import Home from '../../components/LandingPage4/Home'
-import { sofbox } from '../../assets/app/app'
+import { Conic } from '../../assets/app/app'
 import About from '../../components/LandingPage4/About'
 import Service from '../../components/LandingPage4/Service'
 import Features from '../../components/LandingPage4/Features'
@@ -31,7 +31,7 @@ export default {
     Home, About, Service, Features, Blog, AboutMe, Clients, Contact, Footer
   },
   mounted () {
-    sofbox.index()
+    Conic.index()
   }
 }
 </script>

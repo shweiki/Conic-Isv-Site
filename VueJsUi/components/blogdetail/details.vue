@@ -3,7 +3,7 @@
     <div class="container">
       <div class="row">
         <div class="col-lg-12">
-          <img src="../../assets/sofbox-v2/images/home-1/18.jpg" class="img-fluid w-100" alt="blogimage1">
+          <img src="../../assets/Conic-v2/images/home-1/18.jpg" class="img-fluid w-100" alt="blogimage1">
           <h3 class="pt-3 pb-3">
             Construction industry
           </h3>

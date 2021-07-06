@@ -2,7 +2,7 @@
   <div data-spy="scroll" data-offset="80">
     <div id="loading">
       <div id="loading-center">
-        <img src="../assets/sofbox-v2/images/loader.gif" alt="loader">
+        <img src="../assets/Conic-v2/images/loader.gif" alt="loader">
       </div>
     </div>
     <VTwoHeaderStyle1 :logo-img="logo" :nav-item-list="navItems" :styled-logo="styleLogo" :logo-white="logo">
@@ -45,7 +45,7 @@
       <template v-slot:aboutus>
         <ul>
           <li>
-            <a class="text-white" href="javascript:void(0)">About Sofbox</a>
+            <a class="text-white" href="javascript:void(0)">About Conic</a>
           </li>
           <li>
             <a class="text-white" href="javascript:void(0)">Roadmap</a>
@@ -71,10 +71,10 @@
   </div>
 </template>
 <script>
-import logoImg from '../assets/sofbox-v2/images/logo.png'
-import footerLogo from '../assets/sofbox-v2/images/home-2/logo-white.png'
+import logoImg from '../assets/Conic-v2/images/logo.png'
+import footerLogo from '../assets/Conic-v2/images/home-2/logo-white.png'
 export default {
-  name: 'SofboxVTwoLayout2',
+  name: 'ConicVTwoLayout2',
   data () {
     return {
       styleLogo: false,
@@ -88,22 +88,22 @@ export default {
       List: [
         {
           name: 'Walhan Bobe',
-          design: 'CEO Sofbox',
-          image: require('../assets/sofbox-v2/images/home-2/215.jpeg'),
+          design: 'CEO Conic',
+          image: require('../assets/Conic-v2/images/home-2/215.jpeg'),
           description:
             'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.'
         },
         {
           name: 'Walhan Bobe',
-          design: 'CEO Sofbox',
-          image: require('../assets/sofbox-v2/images/home-2/216.jpeg'),
+          design: 'CEO Conic',
+          image: require('../assets/Conic-v2/images/home-2/216.jpeg'),
           description:
             'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.'
         },
         {
           name: 'Walhan Bobe',
-          design: 'CEO Sofbox',
-          image: require('../assets/sofbox-v2/images/home-2/217.jpeg'),
+          design: 'CEO Conic',
+          image: require('../assets/Conic-v2/images/home-2/217.jpeg'),
           description:
             'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.'
         }
@@ -175,8 +175,8 @@ export default {
 }
 </script>
 <style>
-@import url('../assets/sofbox-v2/css/variable/saassix-variable.css');
-@import url("../assets/sofbox-v2/css/typography.css");
-@import url("../assets/sofbox-v2/css/sofbox-style.css");
-@import url("../assets/sofbox-v2/css/responsive.css");
+@import url('../assets/Conic-v2/css/variable/saassix-variable.css');
+@import url("../assets/Conic-v2/css/typography.css");
+@import url("../assets/Conic-v2/css/Conic-style.css");
+@import url("../assets/Conic-v2/css/responsive.css");
 </style>

@@ -4,7 +4,7 @@
       <div class="effect-chico blog">
         <img :src="list.media" class="img-fluid" alt="img">
         <div class="blog-info">
-          <a routerLink="/sofbox-saas/blog-detail-left-sidebar"><h2 class="font-weight-bold">{{ list.title }}</h2></a>
+          <a routerLink="/Conic-saas/blog-detail-left-sidebar"><h2 class="font-weight-bold">{{ list.title }}</h2></a>
           <p>{{ list.description }}</p>
         </div>
         <div class="blog-comment">

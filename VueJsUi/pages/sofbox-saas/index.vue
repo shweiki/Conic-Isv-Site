@@ -16,22 +16,22 @@
 </template>
 
 <script>
-import { sofbox } from '../../assets/app/app'
-import HowItWork from '../../components/Sofbox-sass/HowItWork'
-import AboutUs from '~/components/Sofbox-sass/AboutUs'
-import AboutFeature from '~/components/Sofbox-sass/AboutFeature'
-import Footer from '~/components/Sofbox-sass/Footer'
-import WhyChooseUs from '~/components/Sofbox-sass/WhyChooseUs'
-import Feature from '~/components/Sofbox-sass/Feature'
-import Team from '~/components/Sofbox-sass/Team'
-import Testimonial from '~/components/Sofbox-sass/Testimonial'
-import Pricing from '~/components/Sofbox-sass/Pricing'
-import Blogs from '~/components/Sofbox-sass/Blogs'
-import Client from '~/components/Sofbox-sass/Client'
-import Home from '~/components/Sofbox-sass/Home'
+import { Conic } from '../../assets/app/app'
+import HowItWork from '../../components/Conic-sass/HowItWork'
+import AboutUs from '~/components/Conic-sass/AboutUs'
+import AboutFeature from '~/components/Conic-sass/AboutFeature'
+import Footer from '~/components/Conic-sass/Footer'
+import WhyChooseUs from '~/components/Conic-sass/WhyChooseUs'
+import Feature from '~/components/Conic-sass/Feature'
+import Team from '~/components/Conic-sass/Team'
+import Testimonial from '~/components/Conic-sass/Testimonial'
+import Pricing from '~/components/Conic-sass/Pricing'
+import Blogs from '~/components/Conic-sass/Blogs'
+import Client from '~/components/Conic-sass/Client'
+import Home from '~/components/Conic-sass/Home'
 export default {
   name: 'Index',
-  layout: 'SofboxSass',
+  layout: 'ConicSass',
   components: {
     Home,
     Client,
@@ -47,7 +47,7 @@ export default {
     WhyChooseUs
   },
   mounted () {
-    sofbox.index()
+    Conic.index()
   }
 }
 </script>

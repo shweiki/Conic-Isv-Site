@@ -3,7 +3,7 @@
     <div class="container">
       <div class="row full-img-left">
         <div class="col-lg-6 mb-5 mb-lg-0 ">
-          <img src="../../assets/sofbox-v2/images/home-8/904.png" class="img-fluid" alt="blogimage1">
+          <img src="../../assets/Conic-v2/images/home-8/904.png" class="img-fluid" alt="blogimage1">
         </div>
         <div class="col-lg-6">
           <VTwoSectionTitle :title-section-prop="titleSectionProp" />
@@ -33,7 +33,7 @@ export default {
   data () {
     return {
       titleSectionProp: {
-        title: 'How does sofbox work?',
+        title: 'How does Conic work?',
         description: 'If you are planning on developing a product landing',
         class: 'text-left'
       },

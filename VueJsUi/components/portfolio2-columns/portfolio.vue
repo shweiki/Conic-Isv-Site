@@ -36,61 +36,61 @@ export default {
       items: [
         {
           class: 'iq-masonry-item creative print-branding',
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: ' Print — Branding'
         },
         {
           class: 'iq-masonry-item creative wordpress-ecommerce',
-          src: require('../../assets/sofbox-v2/images/home-1/17.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/17.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: ' Wordpress — eCommerce'
         },
         {
           class: 'iq-masonry-item print-branding wordpress-ecommerce',
-          src: require('../../assets/sofbox-v2/images/home-1/18.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/18.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: ' Wordpress — eCommerce'
         },
         {
           class: 'iq-masonry-item',
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: 'Wordpress — eCommerce'
         },
         {
           class: 'iq-masonry-item creative design print-branding wordpress-ecommerce',
-          src: require('../../assets/sofbox-v2/images/home-1/17.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/17.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: ' Wordpress — eCommerce'
         },
         {
           class: 'iq-masonry-item creative print-branding wordpress-ecommerce',
-          src: require('../../assets/sofbox-v2/images/home-1/18.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/18.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: '  Wordpress — eCommerce'
         },
         {
           class: 'iq-masonry-item creative design',
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: ' Design'
         },
         {
           class: 'iq-masonry-item print-branding',
-          src: require('../../assets/sofbox-v2/images/home-1/17.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/17.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: ' Print — Branding'
         },
         {
           class: 'iq-masonry-item wordpress-ecommerce',
-          src: require('../../assets/sofbox-v2/images/home-1/18.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/18.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: ' Wordpress — eCommerce'
         },
         {
           class: 'iq-masonry-item creative',
-          src: require('../../assets/sofbox-v2/images/home-1/16.jpg'),
+          src: require('../../assets/Conic-v2/images/home-1/16.jpg'),
           title: 'Dignissimos wisi cillum',
           subtitle: ' Creative'
         }

@@ -21,7 +21,7 @@
 </template>
 
 <script>
-import ParallaxStyle1 from '../sofbox/Parallax/ParallaxStyle1'
+import ParallaxStyle1 from '../Conic/Parallax/ParallaxStyle1'
 export default {
   name: 'GetInTouch',
   components: { ParallaxStyle1 }

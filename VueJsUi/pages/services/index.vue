@@ -9,12 +9,12 @@
   </div>
 </template>
 <script>
-import { sofbox } from '../../assets/app/app'
+import { Conic } from '../../assets/app/app'
 import feature from '../../components/services/feature'
 import about from '../../components/services/about'
 import sales from '../../components/services/sales'
 export default {
-  layout: 'SofboxVTwoLayout2',
+  layout: 'ConicVTwoLayout2',
   components: {
     feature,
     about,
@@ -23,7 +23,7 @@ export default {
 
   mounted () {
     setTimeout(function () {
-      sofbox.index()
+      Conic.index()
     }, 1000)
   }
 }

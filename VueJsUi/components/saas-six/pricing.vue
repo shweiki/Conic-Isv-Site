@@ -251,13 +251,13 @@
   </section>
 </template>
 <script>
-import { sofbox } from "../../assets/app/app";
+import { Conic } from "../../assets/app/app";
 export default {
   name: 'Pricing',
   mounted () {
     setTimeout(()=>{
-      sofbox.activeTabPane();
-      sofbox.pricingProcess()
+      Conic.activeTabPane();
+      Conic.pricingProcess()
     },1000)
     
   },

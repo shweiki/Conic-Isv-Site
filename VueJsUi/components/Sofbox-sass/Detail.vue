@@ -1,10 +1,10 @@
 <template>
   <div class="blog-img">
-    <img src="../../assets/sofbox-sass-black/images/blog/01.jpg" class="img-fluid mb-3" alt="image">
+    <img src="../../assets/Conic-sass-black/images/blog/01.jpg" class="img-fluid mb-3" alt="image">
     <div class="blog-box">
       <ul class="d-inline-block float-left">
         <li class="d-inline">
-          <img src="../../assets/sofbox-sass-black/images/blog/clients/01.jpg" class="img-fluid rounded-circle" alt="img"> <span class="pl-2 text-white">Nik Jordern</span>
+          <img src="../../assets/Conic-sass-black/images/blog/clients/01.jpg" class="img-fluid rounded-circle" alt="img"> <span class="pl-2 text-white">Nik Jordern</span>
         </li>
         <li class="d-inline ml-3">
           <a href="javascript:void(0)" class=""><i class="far fa-calendar-alt" /> 01 January 2019</a>
@@ -39,13 +39,13 @@
     <div class="iq-post">
       <div class="row">
         <div class="col-lg-4">
-          <img src="../../assets/sofbox-sass-black/images/blog/blog-detail/06.jpg" class="img-fluid" alt="img">
+          <img src="../../assets/Conic-sass-black/images/blog/blog-detail/06.jpg" class="img-fluid" alt="img">
         </div>
         <div class="col-lg-4">
-          <img src="../../assets/sofbox-sass-black/images/blog/blog-detail/07.jpg" class="img-fluid" alt="img">
+          <img src="../../assets/Conic-sass-black/images/blog/blog-detail/07.jpg" class="img-fluid" alt="img">
         </div>
         <div class="col-lg-4">
-          <img src="../../assets/sofbox-sass-black/images/blog/blog-detail/08.jpg" class="img-fluid" alt="img">
+          <img src="../../assets/Conic-sass-black/images/blog/blog-detail/08.jpg" class="img-fluid" alt="img">
         </div>
       </div>
       <div class="row">
@@ -120,21 +120,21 @@ export default {
       comments: [
         {
           name: 'John Deo',
-          image: './assets/sofbox-sass-black/images/blog/clients/02.jpg',
+          image: './assets/Conic-sass-black/images/blog/clients/02.jpg',
           date: '01 January 2019',
           description: 'Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.',
           parent: 0
         },
         {
           name: 'Kips Leo',
-          image: './assets/sofbox-sass-black/images/blog/clients/03.jpg',
+          image: './assets/Conic-sass-black/images/blog/clients/03.jpg',
           date: '01 January 2019',
           description: 'Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.',
           parent: 1
         },
         {
           name: 'Glen Jax',
-          image: './assets/sofbox-sass-black/images/blog/clients/01.jpg',
+          image: './assets/Conic-sass-black/images/blog/clients/01.jpg',
           date: '01 January 2019',
           description: 'Progravida nibh vel velit auctor alinean sollicitudin, lorem quis bibendum auctor, nisi elit consequat.',
           parent: 0

@@ -24,7 +24,7 @@
         </div>
         <div class="iq-objects  style-two left-top">
           <span class="iq-objects-02">
-            <img src="../../assets/sofbox-v2/images/home-7/704.png" alt="drive02">
+            <img src="../../assets/Conic-v2/images/home-7/704.png" alt="drive02">
           </span>
         </div>
       </div>
@@ -37,7 +37,7 @@ export default {
   data () {
     return {
       titleSectionProp: {
-        title: 'How Does Sofbox Work?',
+        title: 'How Does Conic Work?',
         description: 'If you are planning on developing a product landing app or website,take a look at this beautiful-crafted'
       },
       lists: [

@@ -14,7 +14,7 @@
         <div class="row">
           <div class="col-sm-12 text-center iq-font-dark">
             <div class="iq-pb-20">
-              © 2019 Sofbox Developed by <b>iqonicthemes</b>.
+              © 2019 Conic Developed by <b>iqonicthemes</b>.
             </div>
           </div>
         </div>
@@ -26,7 +26,7 @@
 </template>
 
 <script>
-import { sofbox } from '../../assets/app/app'
+import { Conic } from '../../assets/app/app'
 import Home from '../../components/LandingPage5/Home'
 import About from '../../components/LandingPage5/About'
 import Features from '../../components/LandingPage5/Features'
@@ -53,7 +53,7 @@ export default {
 
   },
   mounted () {
-    sofbox.index()
+    Conic.index()
   }
 }
 </script>

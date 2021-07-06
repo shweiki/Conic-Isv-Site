@@ -104,7 +104,7 @@
 
 <script>
 import countTo from 'vue-count-to'
-import CardStyle2 from '../sofbox/Card/CardStyle2'
+import CardStyle2 from '../Conic/Card/CardStyle2'
 export default {
   name: 'Features',
   components: { CardStyle2, countTo },

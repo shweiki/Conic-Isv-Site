@@ -15,7 +15,7 @@ if (typeof window !== 'undefined') {
 Vue.use(BootstrapVue)
 Vue.use(VueRetina, { retina })
 
-const components = require.context('@/components/sofbox')
+const components = require.context('@/components/Conic')
 _.forEach(components.keys(), (fileName) => {
   const componentConfig = components(fileName)
   const componentName = fileName.split('/').pop().split('.')[0]

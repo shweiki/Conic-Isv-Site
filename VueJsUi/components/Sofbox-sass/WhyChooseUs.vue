@@ -12,7 +12,7 @@
         <div class="col-lg-6" />
       </div>
       <div class="right-image wow slideInRight">
-        <img src="../../assets/sofbox-sass-black/images/about/01.png" class="img-fluid" alt="images">
+        <img src="../../assets/Conic-sass-black/images/about/01.png" class="img-fluid" alt="images">
       </div>
     </div>
   </section>

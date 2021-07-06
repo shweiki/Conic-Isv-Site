@@ -28,17 +28,17 @@
                       </a>
                     </div>
                     <div class="swiper-img">
-                      <img src="../../assets/sofbox-v2/images/home-1/16.jpg" class="img-fluid img-two" alt="img">
+                      <img src="../../assets/Conic-v2/images/home-1/16.jpg" class="img-fluid img-two" alt="img">
                     </div>
                   </div>
                   <div class="swiper-slide swiper-slide-prev">
                     <div class="swiper-img">
-                      <img src="../../assets/sofbox-v2/images/home-1/17.jpg" class="img-fluid img-two" alt="img">
+                      <img src="../../assets/Conic-v2/images/home-1/17.jpg" class="img-fluid img-two" alt="img">
                     </div>
                   </div>
                   <div class="swiper-slide swiper-slide-active">
                     <div class="swiper-img">
-                      <img src="../../assets/sofbox-v2/images/home-1/18.jpg" class="img-fluid img-two" alt="img">
+                      <img src="../../assets/Conic-v2/images/home-1/18.jpg" class="img-fluid img-two" alt="img">
                     </div>
                   </div>
                   <div class="swiper-slide swiper-slide-next">
@@ -53,7 +53,7 @@
                       </a>
                     </div>
                     <div class="swiper-img">
-                      <img src="../../assets/sofbox-v2/images/home-1/17.jpg" class="img-fluid img-two" alt="#">
+                      <img src="../../assets/Conic-v2/images/home-1/17.jpg" class="img-fluid img-two" alt="#">
                     </div>
                   </div>
                 </div>

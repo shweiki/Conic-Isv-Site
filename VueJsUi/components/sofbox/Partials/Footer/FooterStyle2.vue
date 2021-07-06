@@ -26,7 +26,7 @@
               </li>
               <li>
                 <i class="ion-ios-email-outline" />
-                <p>mail@sofbox.com</p>
+                <p>mail@Conic.com</p>
               </li>
             </ul>
           </div>
@@ -85,7 +85,7 @@
         </div>
         <div class="col-auto">
           <div class="iq-copyright ">
-            @ 2018 <a href="index-11.html">Sofbox</a> All Rights Reserved
+            @ 2018 <a href="index-11.html">Conic</a> All Rights Reserved
           </div>
         </div>
       </div>

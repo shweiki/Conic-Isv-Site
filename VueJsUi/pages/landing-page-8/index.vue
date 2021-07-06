@@ -42,7 +42,7 @@
 </template>
 
 <script>
-import { sofbox } from '../../assets/app/app'
+import { Conic } from '../../assets/app/app'
 import Home from '../../components/LandingPage8/Home'
 import About from '../../components/LandingPage8/About'
 import Licence from '../../components/LandingPage8/Licence'
@@ -66,7 +66,7 @@ export default {
     Footer
   },
   mounted () {
-    sofbox.index()
+    Conic.index()
   }
 }
 </script>

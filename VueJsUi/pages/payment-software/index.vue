@@ -39,7 +39,7 @@
       <template v-slot:aboutus>
         <ul>
           <li>
-            <a class="text-white" href="javascript:void(0)">About Sofbox</a>
+            <a class="text-white" href="javascript:void(0)">About Conic</a>
           </li>
           <li>
             <a class="text-white" href="javascript:void(0)">Roadmap</a>
@@ -64,14 +64,14 @@
   </div>
 </template>
 <script>
-import { sofbox } from '../../assets/app/app'
+import { Conic } from '../../assets/app/app'
 import Home from '../../components/payment-software/home'
 import about from '../../components/payment-software/about'
 import services from '../../components/payment-software/services'
 import feature from '../../components/payment-software/feature'
 import counter from '../../components/payment-software/counter'
 import team from '../../components/payment-software/team'
-import footerLogo from '../../assets/sofbox-v2/images/home-2/logo-white.png'
+import footerLogo from '../../assets/Conic-v2/images/home-2/logo-white.png'
 export default {
   layout: 'PaymentSoftware',
   components: {
@@ -93,22 +93,22 @@ export default {
       List: [
         {
           name: 'Walhan Bobe',
-          design: 'CEO Sofbox',
-          image: require('../../assets/sofbox-v2/images/home-2/215.jpeg'),
+          design: 'CEO Conic',
+          image: require('../../assets/Conic-v2/images/home-2/215.jpeg'),
           description:
             'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.'
         },
         {
           name: 'Walhan Bobe',
-          design: 'CEO Sofbox',
-          image: require('../../assets/sofbox-v2/images/home-2/216.jpeg'),
+          design: 'CEO Conic',
+          image: require('../../assets/Conic-v2/images/home-2/216.jpeg'),
           description:
             'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.'
         },
         {
           name: 'Walhan Bobe',
-          design: 'CEO Sofbox',
-          image: require('../../assets/sofbox-v2/images/home-2/217.jpeg'),
+          design: 'CEO Conic',
+          image: require('../../assets/Conic-v2/images/home-2/217.jpeg'),
           description:
             'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.'
         }
@@ -117,8 +117,8 @@ export default {
   },
   mounted () {
     setTimeout(function () {
-      sofbox.index()
-      sofbox.initRevSliderPaymentSoftware()
+      Conic.index()
+      Conic.initRevSliderPaymentSoftware()
     }, 1000)
   }
 }
