@@ -41,9 +41,12 @@ namespace Conic_Isv_Site
             }
 
             app.UseHttpsRedirection();
+            app.UseDefaultFiles();
+
             app.UseStaticFiles();
 
             app.UseRouting();
+
 
             app.UseAuthorization();
 

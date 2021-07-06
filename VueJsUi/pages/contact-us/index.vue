@@ -1,6 +1,7 @@
 <template>
   <div>
     <breadcrumb title="Contact US" />
+    hhkjkjk
     <div class="main-content overflow">
       <contact />
       <getintouch />
@@ -9,7 +10,7 @@
 </template>
 <script>
 import { sofbox } from '../../assets/app/app'
-import contact from '../../components/contact-us/contact'
+import contact from '@/components/contact-us/contact'
 import getintouch from '../../components/contact-us/getintouch'
 export default {
   layout: 'SofboxVTwoLayout2',
