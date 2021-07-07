@@ -5,7 +5,7 @@
         <div class="col-lg-6 text-center">
           <div class="title-box mb-4 text-center">
             <h3 class="mb-3">
-              With Sofbox help desks
+              With Conic help desks
             </h3>
             <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
           </div>

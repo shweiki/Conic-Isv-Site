@@ -30,8 +30,8 @@
               {{ footerText }}
             </div>
             <div class="iq-copyright mt-5 text-white">
-              Copyright @ 2018
-              <a href="#" class="text-white">Sofbox</a>
+              Copyright @ 2021
+              <a href="#" class="text-white">Conic-isv</a>
             </div>
           </div>
         </div>

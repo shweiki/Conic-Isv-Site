@@ -48,7 +48,7 @@ export default {
         {
           media: require('../../assets/images/team/small/01.jpg'),
           title: 'Ellie Davis',
-          subtitle: 'CEO, Sofbox',
+          subtitle: 'CEO, Conic',
           socialLinks: [
             { icon: 'fab fa-facebook-f', link: '#' },
             { icon: 'fab fa-twitter', link: '#' },
@@ -58,7 +58,7 @@ export default {
         {
           media: require('../../assets/images/team/small/02.jpg'),
           title: 'Dylan Wilson',
-          subtitle: 'CEO, Sofbox',
+          subtitle: 'CEO, Conic',
           socialLinks: [
             { icon: 'fab fa-facebook-f', link: '#' },
             { icon: 'fab fa-twitter', link: '#' },
@@ -68,7 +68,7 @@ export default {
         {
           media: require('../../assets/images/team/small/03.jpg'),
           title: 'Alvin Martin',
-          subtitle: 'CEO, Sofbox',
+          subtitle: 'CEO, Conic',
           socialLinks: [
             { icon: 'fab fa-facebook-f', link: '#' },
             { icon: 'fab fa-twitter', link: '#' },
@@ -78,7 +78,7 @@ export default {
         {
           media: require('../../assets/images/team/small/04.jpg'),
           title: 'Caleb Nelson',
-          subtitle: 'CEO, Sofbox',
+          subtitle: 'CEO, Conic',
           socialLinks: [
             { icon: 'fab fa-facebook-f', link: '#' },
             { icon: 'fab fa-twitter', link: '#' },

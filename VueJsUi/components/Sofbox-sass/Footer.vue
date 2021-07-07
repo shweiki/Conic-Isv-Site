@@ -41,7 +41,7 @@
         <div class="col-md-5 col-lg-4 col-sm-12">
           <ul class="links text-md-left">
             <li class="list-inline">
-              <a href="#">Sofbox Terms</a>
+              <a href="#">Conic Terms</a>
             </li>
             <li class="list-inline">
               <a href="#">Privacy Policy</a>
@@ -50,7 +50,7 @@
         </div>
         <div class="col-lg-8 col-md-7 col-sm-12 iq-font-dark text-md-right">
           <div>
-            © 2018 Sofbox Developed by <b>iqonicthemes</b>.
+            © 2021 Conic Developed by <b>iqonicthemes</b>.
           </div>
         </div>
       </div>
@@ -74,17 +74,17 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-location-outline',
-          text: '1234 North Luke Lane, South Bend, IN 360001'
+          text: 'Aqabah - th8  - almarsa complex F2'
         },
         {
           icon: true,
           iconClass: 'ion-ios-telephone-outline',
-          text: '+0123 456 789'
+          text: '+962788675843'
         },
         {
           icon: true,
           iconClass: 'ion-ios-email-outline',
-          text: 'mail@sofbox.com'
+          text: 'hello@conic-isv.com'
         }
       ],
       footerHome: [

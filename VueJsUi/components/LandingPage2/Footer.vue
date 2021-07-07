@@ -35,7 +35,7 @@
         </div>
         <div class="col-auto">
           <div class="iq-copyright iq-ml-10">
-            © 2018 <a href="index-12.html">Sofbox</a> All Rights Reserved
+            © 2021 <a href="index-12.html">Conic-isv</a> All Rights Reserved
           </div>
         </div>
       </div>
@@ -57,19 +57,19 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-location-outline',
-          text: '1234 North Luke Lane, South Bend, IN 360001'
+          text: 'Aqabah - th8  - almarsa complex F2'
         },
 
         {
           icon: true,
           iconClass: 'ion-ios-telephone-outline',
-          text: '+0123 456 789'
+          text: '+962788675843'
         },
 
         {
           icon: true,
           iconClass: 'ion-ios-email-outline',
-          text: 'mail@sofbox.com'
+          text: 'hello@conic-isv.com'
         }
       ],
 

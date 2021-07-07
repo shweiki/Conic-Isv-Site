@@ -24,7 +24,7 @@ NOTE: This is main stylesheet of template, This file contains the styling for th
 :: Header
 :: Navigation
 :: counter
-:: Who is sofbox ?
+:: Who is conic ?
 :: Progress Bar
 :: list Style
 :: Loved By Our Customers
@@ -957,7 +957,7 @@ Portfolio style-two
 
 
 /*---------------------------------------------------------------------
-Sofbox tab
+Conic tab
 -----------------------------------------------------------------------*/
 .Sofbox-tab .nav-pills .nav-link.active,.Sofbox-tab .nav-pills .show>.nav-link,.Sofbox-tab .nav-pills .nav-link{background: transparent; color: #8e989f; }
 .Sofbox-tab .nav-pills .nav-link{padding: 0; }

@@ -5,7 +5,7 @@
         <div class="col-sm-12">
           <div class="text-center">
             <h3 class="iq-tw-6 iq-mb-25 ">
-              Sofbox Features
+              Conic Features
             </h3>
           </div>
         </div>
@@ -40,7 +40,7 @@
               Product Review
             </h4>
             <p slot="cardBody">
-              Sofbox has unique and creative elements that makes website look elegant.
+              Conic has unique and creative elements that makes website look elegant.
             </p>
           </CardStyle9>
         </div>

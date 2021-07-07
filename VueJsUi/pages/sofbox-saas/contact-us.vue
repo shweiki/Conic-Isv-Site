@@ -67,7 +67,7 @@
                       <h5 class="iq-tw-6">
                         Phone
                       </h5>
-                      <span class="lead iq-tw-5">+0123 456 789</span>
+                      <span class="lead iq-tw-5">+962788675843</span>
                       <p class="">
                         Mon-Fri 8:00am - 8:00pm
                       </p>

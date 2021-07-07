@@ -37,7 +37,7 @@ export default {
   data () {
     return {
       titleSectionProp: {
-        title: 'How Does Sofbox Work?',
+        title: 'How Does Conic Work?',
         description: 'If you are planning on developing a product landing app or website,take a look at this beautiful-crafted'
       },
       lists: [

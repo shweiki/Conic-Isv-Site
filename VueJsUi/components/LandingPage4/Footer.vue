@@ -1,7 +1,7 @@
 <template>
   <FooterStyle4>
     <div slot="copyright">
-      © 2018 Sofbox Developed by <b>iqonicthemes</b>.
+      © 2021 Conic Developed by <b>iqonicthemes</b>.
     </div>
     <ul slot="links">
       <li><a href="javascript:void(0)"><i class="fab fa-twitter" /></a></li>

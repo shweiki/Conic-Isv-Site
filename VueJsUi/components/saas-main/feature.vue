@@ -57,7 +57,7 @@ export default {
     return {
       titleSectionProp: {
         class: 'text-left',
-        title: 'Plan & Run a Dream Event with Sofbox.',
+        title: 'Plan & Run a Dream Event with Conic.',
         description: 'Faff about only a quid blower I don’t want no agro bleeding chimney pot burke tosser cras nice one boot fanny.!'
       },
 

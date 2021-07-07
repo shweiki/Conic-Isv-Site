@@ -79,21 +79,21 @@ export default {
       List: [
         {
           name: 'Walhan Bobe',
-          design: 'CEO Sofbox',
+          design: 'CEO Conic',
           image: require('../assets/sofbox-v2/images/home-2/215.jpeg'),
           description:
             'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.'
         },
         {
           name: 'Walhan Bobe',
-          design: 'CEO Sofbox',
+          design: 'CEO Conic',
           image: require('../assets/sofbox-v2/images/home-2/216.jpeg'),
           description:
             'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.'
         },
         {
           name: 'Walhan Bobe',
-          design: 'CEO Sofbox',
+          design: 'CEO Conic',
           image: require('../assets/sofbox-v2/images/home-2/217.jpeg'),
           description:
             'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.'

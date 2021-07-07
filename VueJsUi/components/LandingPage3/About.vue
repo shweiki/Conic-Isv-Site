@@ -6,12 +6,12 @@
       </div>
       <div slot="sectionTitle">
         <h2 class="iq-tw-6 iq-mb-25">
-          What is sofbox ?
+          What is conic ?
         </h2>
       </div>
       <div slot="sectionBody">
         <p class="iq-font-15 iq-mb-25">
-          Sofbox is a sleek, clean and powerful Saas, Software landing page template. With modern and stunning UI/UX elements.
+          Conic is a sleek, clean and powerful Saas, Software landing page template. With modern and stunning UI/UX elements.
         </p>
         <a href="javascript:void(0)" class="button">Click Here</a>
       </div>

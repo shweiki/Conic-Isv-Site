@@ -8,7 +8,7 @@
             <SectionStyle>
               <div slot="sectionTitle">
                 <h3 class="title iq-tw-7">
-                  What is sofbox ?
+                  What is conic ?
                 </h3>
               </div>
               <div slot="sectionDescription">
@@ -53,7 +53,7 @@
       <div slot="cardBody" class="col-lg-5 align-self-center">
         <span class="badge iq-badge blue-bg iq-font-white">Primary new</span>
         <h3 class="iq-tw-7 iq-mb-15">
-          What can sofbox do ?
+          What can conic do ?
         </h3>
         <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
       </div>
@@ -65,7 +65,7 @@
       <div slot="cardBody" class="col-lg-5 align-self-center">
         <span class="badge iq-badge blue-bg iq-font-white">Primary new</span>
         <h3 class="iq-tw-7 iq-mb-15">
-          Why Choose Sofbox ?
+          Why Choose Conic ?
         </h3>
         <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
       </div>

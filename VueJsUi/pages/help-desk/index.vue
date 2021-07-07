@@ -89,9 +89,9 @@ export default {
       footerTitle: 'Ready to get started?',
       footerDescription: 'It is a long established fact that a page when looking at its layout.',
       List: [
-        { name: 'Walhan Bobe', design: 'CEO Sofbox', image: require('../../assets/sofbox-v2/images/home-2/215.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' },
-        { name: 'Walhan Bobe', design: 'CEO Sofbox', image: require('../../assets/sofbox-v2/images/home-2/216.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' },
-        { name: 'Walhan Bobe', design: 'CEO Sofbox', image: require('../../assets/sofbox-v2/images/home-2/217.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' }
+        { name: 'Walhan Bobe', design: 'CEO Conic', image: require('../../assets/sofbox-v2/images/home-2/215.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' },
+        { name: 'Walhan Bobe', design: 'CEO Conic', image: require('../../assets/sofbox-v2/images/home-2/216.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' },
+        { name: 'Walhan Bobe', design: 'CEO Conic', image: require('../../assets/sofbox-v2/images/home-2/217.jpeg'), description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.' }
       ]
     }
   },

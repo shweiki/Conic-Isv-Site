@@ -18,15 +18,15 @@
             <ul class="iq-contact">
               <li>
                 <i class="ion-ios-location-outline" />
-                <p>1234 North Luke Lane, South Bend, IN 360001</p>
+                <p>Aqabah - th8  - almarsa complex F2</p>
               </li>
               <li>
                 <i class="ion-ios-telephone-outline" />
-                <p>+0123 456 789</p>
+                <p>+962788675843</p>
               </li>
               <li>
                 <i class="ion-ios-email-outline" />
-                <p>mail@sofbox.com</p>
+                <p>hello@conic-isv.com</p>
               </li>
             </ul>
           </div>
@@ -85,7 +85,7 @@
         </div>
         <div class="col-auto">
           <div class="iq-copyright ">
-            @ 2018 <a href="index-11.html">Sofbox</a> All Rights Reserved
+            @ 2021 <a href="index-11.html">Conic-isv</a> All Rights Reserved
           </div>
         </div>
       </div>

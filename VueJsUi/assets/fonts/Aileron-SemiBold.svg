@@ -742,7 +742,7 @@ d="M243 578l-102 114h100l68 -114h-66zM534 531l-216 -565q-37 -95 -83.5 -135.5t-11
 d="M425 259h-350v66h350v-66z" />
     <glyph glyph-name="emdash" unicode="&#x2014;" horiz-adv-x="1000" 
 d="M925 259h-850v66h850v-66z" />
-    <glyph glyph-name="quoteleft" unicode="&#x2018;" horiz-adv-x="266" 
+    <glyph glyph-name="quoteleft" unicode="&#x2021;" horiz-adv-x="266" 
 d="M55 484l98 251h92l-78 -261h-112v10z" />
     <glyph glyph-name="quoteright" unicode="&#x2019;" horiz-adv-x="266" 
 d="M211 725l-98 -251h-92l78 261h112v-10z" />

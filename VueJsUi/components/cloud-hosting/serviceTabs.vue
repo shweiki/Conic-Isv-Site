@@ -47,7 +47,7 @@ export default {
     return {
       titleSectionProp: {
         class: 'text-center',
-        title: 'What Sofbox can do for you?',
+        title: 'What Conic can do for you?',
         description: 'If you are planning on developing a product landing'
       },
 

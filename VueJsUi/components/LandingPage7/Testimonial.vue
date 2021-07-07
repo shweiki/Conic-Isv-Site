@@ -20,7 +20,7 @@
                 </div>
                 <div slot="cardHeader">
                     <h5 class="iq-tw-6">Jason Adams</h5>
-                    <span class="sub-title">CEO, Sofbox</span>
+                    <span class="sub-title">CEO, Conic</span>
                 </div>
                 <div slot="cardBody">
                     <p>Lorem ipsum madolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor</p>
@@ -34,7 +34,7 @@
                 </div>
                 <div slot="cardHeader">
                     <h5 class="iq-tw-6">Jenny Adams</h5>
-                    <span class="sub-title">CEO, Sofbox</span>
+                    <span class="sub-title">CEO, Conic</span>
                 </div>
                 <div slot="cardBody">
                     <p>Lorem ipsum madolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor</p>
@@ -48,7 +48,7 @@
                 </div>
                 <div slot="cardHeader">
                     <h5 class="iq-tw-6">John Deo</h5>
-                    <span class="sub-title">CEO, Sofbox</span>
+                    <span class="sub-title">CEO, Conic</span>
                 </div>
                 <div slot="cardBody">
                     <p>Lorem ipsum madolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor</p>

@@ -1,7 +1,7 @@
 /* eslint-disable no-undef */
 /*
 
-Template: Sofbox - Responsive Software Landing Page
+Template: Conic - Responsive Software Landing Page
 Author: iqonicthemes.in
 Version: 3.0
 

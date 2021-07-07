@@ -25,8 +25,8 @@ export default {
       },
       testimonialList1: [
         { name: 'Marcal Hansh', designation: 'Business Advisor', description: 'Consectetur Lorem ipsum dolor sit amet, consectetur adip isicing elit, dolor sed do eiusmod tempor consectetur adip isicing elit tempor.', image: require('../../assets/sofbox-v2/images/home-1/22.jpeg') },
-        { name: 'Jancy Hanck', designation: 'CEO Sofbox', description: 'Richard McClintock, a Latin professor at Hampden-Sydney consectetur adip isicing elit, sed dolore magna aliqua hampden elit.', image: require('../../assets/sofbox-v2/images/home-1/21.jpeg') },
-        { name: 'Walhan Bobe', designation: 'CEO Sofbox', description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.', image: require('../../assets/sofbox-v2/images/home-1/23.jpeg') }
+        { name: 'Jancy Hanck', designation: 'CEO Conic', description: 'Richard McClintock, a Latin professor at Hampden-Sydney consectetur adip isicing elit, sed dolore magna aliqua hampden elit.', image: require('../../assets/sofbox-v2/images/home-1/21.jpeg') },
+        { name: 'Walhan Bobe', designation: 'CEO Conic', description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium incididunt ut labore et dolore Sed omnis iste ut perspiciatis.', image: require('../../assets/sofbox-v2/images/home-1/23.jpeg') }
       ]
     }
   }

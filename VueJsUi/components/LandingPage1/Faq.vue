@@ -18,7 +18,7 @@
         <div class="col-md-12 col-lg-6">
           <div class="iq-accordion">
             <div class="iq-accordion accordion-active">
-              <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Can sofbox be used for any business ?</a>
+              <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Can conic be used for any business ?</a>
               <div class="accordion-details">
                 <div class="row">
                   <div class="col-sm-3">
@@ -31,7 +31,7 @@
               </div>
             </div>
             <div class="iq-accordion">
-              <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Is sofbox template responsive ?</a>
+              <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Is conic template responsive ?</a>
               <div class="accordion-details">
                 Yes. Every page is fully responsive and retina ready, which makes your creation look good on any device.
               </div>

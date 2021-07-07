@@ -39,7 +39,7 @@ export default {
   data () {
     return {
       titleSectionProp: {
-        title: 'Best Ever Services Sofbox',
+        title: 'Best Ever Services Conic',
         description: 'If you are planning on developing a product landing app or website, take a look at this beautiful-crafted'
       },
 

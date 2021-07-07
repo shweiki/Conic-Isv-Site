@@ -59,9 +59,9 @@ export default {
       },
 
       testimonialList1: [
-        { name: 'Alex xander', designation: 'CEO Sofbox', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/sofbox-v2/images/home-1/25.jpeg') },
-        { name: 'Julia Aann', designation: 'COO Sofbox', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/sofbox-v2/images/home-1/26.jpeg') },
-        { name: 'Mac Znder', designation: 'Manager Sofbox', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/sofbox-v2/images/home-1/27.jpeg') }
+        { name: 'Alex xander', designation: 'CEO Conic', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/sofbox-v2/images/home-1/25.jpeg') },
+        { name: 'Julia Aann', designation: 'COO Conic', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/sofbox-v2/images/home-1/26.jpeg') },
+        { name: 'Mac Znder', designation: 'Manager Conic', description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium vero eos et consectetur accus adip adip.', image: require('../../assets/sofbox-v2/images/home-1/27.jpeg') }
       ]
     }
   }

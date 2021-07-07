@@ -14,7 +14,7 @@
         <div class="row">
           <div class="col-sm-12 text-center iq-font-dark">
             <div class="iq-pb-20">
-              © 2019 Sofbox Developed by <b>iqonicthemes</b>.
+              © 2019 Conic Developed by <b>iqonicthemes</b>.
             </div>
           </div>
         </div>

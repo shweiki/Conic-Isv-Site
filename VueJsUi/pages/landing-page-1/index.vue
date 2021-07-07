@@ -44,12 +44,12 @@
             1234 North Avenue Luke Lane, South Bend, IN 360001
           </p>
           <p slot="phone">
-            +0123 456 789
+            +962788675843
             <br>Mon-Fri 8:00am - 8:00pm
             <br>
           </p>
           <p slot="mail">
-            support@sofbox.com
+            support@conic-isv.com
             <br>24 X 7 online support
             <br>
           </p>

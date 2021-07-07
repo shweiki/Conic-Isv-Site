@@ -46,7 +46,7 @@
 		data-frame_1_mask="u:t;"
 		data-frame_999="o:0;st:w;sR:7050;"
 		style="z-index:13;font-family:var(--body-font-family);"
-		>Sofbox is the best Software<br />
+		>Conic is the best Software<br />
 		landing website ever.
 		</rs-layer><!--
 		--><rs-layer

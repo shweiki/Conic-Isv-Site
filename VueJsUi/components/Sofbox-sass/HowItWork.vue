@@ -3,7 +3,7 @@
     <div class="container">
       <div class="row">
         <div class="col-sm-12">
-          <BlackSectionTitle title="HOW ITS WORK" subtitle="How Does Sofbox Work" />
+          <BlackSectionTitle title="HOW ITS WORK" subtitle="How Does Conic Work" />
         </div>
       </div>
       <div class="row">
