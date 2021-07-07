@@ -30,6 +30,8 @@ import { sofbox } from '../../assets/app/app'
 export default {
   layout: 'LandingPage2',
   name: 'Index',
+  head: {"title":"Meta page 2","meta":[{"charset":"utf-8"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"hid":"description","name":"description","content":"Conic Vue Landing page testing meta 2"}],"link":[{"rel":"icon","type":"image\u002Fx-icon","href":"\u002Ffavicon.ico"}],"scripts":[],"style":[],"script":[]},
+
   components: {
 
     Home, FancyCards, About, OurService, ScreenShot, AboutApp, Clients, Overview, Footer
