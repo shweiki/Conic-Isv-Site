@@ -15,7 +15,7 @@
                   Address
                 </h5>
                 <p class="mb-0">
-                  1234 North Avenue Luke Lane, IN 360001
+                 Aqabah - th8  - almarsa complex F2
                 </p>
               </div>
             </div>
@@ -34,7 +34,7 @@
                   Phone
                 </h5>
                 <p class="mb-0">
-                  +0123 456 789
+                  +962788675843
                 </p>
               </div>
             </div>
@@ -53,7 +53,7 @@
                   Mail
                 </h5>
                 <p class="mb-0">
-                  support@sofbox.com
+                  Hello@Conic-Isv.com
                 </p>
               </div>
             </div>
