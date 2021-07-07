@@ -40,7 +40,7 @@ export default {
         },
 
         {
-          icon: 'ion-ios-settings',
+          icon: 'ion-iphone',
           title: 'Color Schemes',
           text: 'You can use color schemes as you need.'
         },
