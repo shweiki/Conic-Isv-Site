@@ -17,28 +17,29 @@
         </div>
         <div class="col-lg-5 col-md-12 left-img">
           <div class="media service-box">
-            <i aria-hidden="true" class="ion-ios-pie-outline" />
+            <i aria-hidden="true" class="ion-ios-world-outline" />
             <div class="media-body">
               <h5 class="iq-tw-7 mt-0">
-                Design
+                Web Development
               </h5>
               Sofbox’s beautiful and super clean looks will make your website look beautiful and elegant.
-            </div>
-          </div>
-          <div class="media service-box">
-            <i aria-hidden="true" class="ion-ios-grid-view-outline" />
-            <div class="media-body">
-              <h5 class="iq-tw-7 mt-0">
-                Code
-              </h5>
-              Source code is written clean which can be understood.
             </div>
           </div>
           <div class="media service-box">
             <i aria-hidden="true" class="ion-ios-monitor-outline" />
             <div class="media-body">
               <h5 class="iq-tw-7 mt-0">
-                Functionality
+                Software Development
+              </h5>
+              Source code is written clean which can be understood.
+            </div>
+          </div>
+          <div class="media service-box">
+            <i aria-hidden="true" class="ion-android-phone-portrait" style="margin-right: 25px;
+    margin-left: 13px;"/>
+            <div class="media-body">
+              <h5 class="iq-tw-7 mt-0">
+                Mobile Development
               </h5>
               Allows easily to customize as per your business needs.
             </div>
