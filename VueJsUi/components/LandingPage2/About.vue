@@ -6,14 +6,14 @@
       </div>
       <div slot="sectionTitle">
         <div class="heading-title left text-left">
-          <h3 class="iq-tw-7 iq-mb-25 title">
-            What can conic do ?
+          <h3 class="iq-tw-7 iq-mb-25 title" style="color: #fefefe;">
+            Grow your business with Conic
           </h3>
         </div>
       </div>
       <div slot="sectionBody">
         <p class=" iq-font-15 iq-mb-25">
-          You can fully customize the template with ease. Every page is fully responsive and retina ready which makes your creation look good on any device.
+         With Conic POS you can manage every aspect of your business, and drive business growth.
         </p>
         <a href="javascript:void(0)" class="button ">Click Here</a>
       </div>
@@ -24,14 +24,14 @@
       </div>
       <div slot="sectionTitle">
         <div class="heading-title left text-left">
-          <h3 class="iq-mb-25 iq-tw-7 title">
-            Beautiful interface
+          <h3 class="iq-mb-25 iq-tw-7 title" style="color: #fefefe;">
+            Customizable technology
           </h3>
         </div>
       </div>
       <div slot="sectionBody">
         <p class="">
-          Conic’s harmonious design and super clean looks will make your website look beautiful and elegant.
+          Conic builds smart, customized point of sale systems to make running your business easier
         </p>
         <a href="javascript:void(0)" class="button  iq-mt-5 ">Download</a>
       </div>

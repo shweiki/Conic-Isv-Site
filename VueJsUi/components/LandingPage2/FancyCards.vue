@@ -4,10 +4,10 @@
       <div class="row">
         <div class="col-sm-12">
           <div class="heading-title">
-            <h3 class="title iq-tw-7">
-              What is conic ?
+            <h3 class="title iq-tw-7" style="color: #fefefe;">
+              Your business is complex, Conic makes it easier.
             </h3>
-            <p>Conic is a sleek, clean and powerful landing page template</p>
+            <p>All the technology you need to run your business on one easy-to-use platform.</p>
           </div>
         </div>
 
@@ -33,27 +33,27 @@ export default {
     return {
       cardData: [
         {
-          icon: 'ion-ios-monitor-outline',
-          title: 'High Resolution',
-          text: 'Provided with high resolution images.'
+          icon: 'ion-clipboard',
+          title: 'Dashboard and Analytics',
+          text: 'Run real-time reports and see how your business is doing'
 
         },
 
         {
-          icon: 'ion-iphone',
-          title: 'Color Schemes',
+          icon: 'ion-cash',
+          title: 'Save Time and Money',
           text: 'You can use color schemes as you need.'
         },
 
         {
-          icon: 'ion-social-googleplus-outline',
-          title: 'Google Fonts',
+          icon: 'ion-ios-color-wand',
+          title: 'easy to use',
           text: 'You can change the fonts of the website.'
         },
 
         {
-          icon: 'ion-ios-heart-outline',
-          title: 'Clean Codes',
+          icon: 'ion-checkmark',
+          title: 'design and power',
           text: 'Clean code which can be understood.'
         }
 
