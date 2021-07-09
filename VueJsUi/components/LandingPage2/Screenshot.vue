@@ -178,13 +178,6 @@ export default {
           title: 'Clean',
           active: false,
           icon: 'ion-ios-checkmark-outline'
-        },
-        {
-          id: 'revolution1-tab',
-          href: 'revolution1',
-          title: 'Revolution Slider',
-          active: false,
-          icon: 'ion-ios-albums-outline'
         }
       ]
     }
