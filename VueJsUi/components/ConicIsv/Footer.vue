@@ -100,7 +100,7 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/',
               title: 'Home'
             },
             {

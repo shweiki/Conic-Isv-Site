@@ -25,7 +25,7 @@
                 <li v-for="(option,index) in navItemList" :key="index" class="nav-item menu-item">
                   <a class="nav-link" :class="option.active !== undefined && option.active ? ' active ' : ''" :href="option.href" @click="jumpTo(option.href)">
                     {{ option.title }}
-                    <i v-if="option.children" class="fa fa-angle-down toggledrop" aria-hidden="true" />
+                    <i v-if="option.children" class="" aria-hidden="true" />
                   </a>
                   <ul v-if="option.children" class="sub-menu" style="display: none;">
                     <li

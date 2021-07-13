@@ -2,7 +2,7 @@
   <div data-spy="scroll" data-offset="80">
     <Loader />
     <HeaderStyle1 :logo-img="logo" :nav-item-list="navItems" :styled-logo="styleLogo">
-      <a slot="navContent" href="#" class="button bt-black pull-right">Download</a>
+      
     </HeaderStyle1>
     <nuxt />
   </div>
@@ -11,7 +11,7 @@
 import {menu} from '../config/constant.js'
 import logoImg from '../assets/images/logo.png'
 export default {
-  name: 'LandingPage2',
+  name: 'ConicIsv',
   head () {
     return {
       bodyAttrs: {
@@ -25,16 +25,16 @@ export default {
       styleLogo: false,
       logo: logoImg,
       navItems: [
+        { href: '#contact', title: 'التواصل' },
+        { href: '#great-screenshots', title: 'منتجاتنا' },
+        { href: '#software-features', title: 'الخدمات' },
+        { href: '#how-it-works', title: 'من نحن' },
         { href: '#iq-home',
-          title: 'Home',
+          title: 'الصفحة الرئيسية',
           active: true,
           children: true,
           child: menu
-        },
-        { href: '#how-it-works', title: 'About' },
-        { href: '#software-features', title: 'Service' },
-        { href: '#great-screenshots', title: 'Screenshots' },
-        { href: '#contact', title: 'Contact' }
+        }
       ]
     }
   },

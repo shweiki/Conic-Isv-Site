@@ -20,7 +20,7 @@ import Service from '../../components/LandingPage4/Service'
 import Features from '../../components/LandingPage4/Features'
 import Blog from '../../components/LandingPage4/Blog'
 import AboutMe from '../../components/LandingPage4/About-Me'
-import Clients from '../../components/LandingPage2/Clients'
+import Clients from '../../components/ConicIsv/Clients'
 import Contact from '../../components/LandingPage4/Contact'
 import Footer from '../../components/LandingPage4/Footer'
 

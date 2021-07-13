@@ -6,7 +6,7 @@
       <About />
       <OurService />
       <ScreenShot />
-      <AboutApp />
+      <Blog />
       <Clients />
       <Overview />
       <Footer />
@@ -16,25 +16,26 @@
   </div>
 </template>
 <script>
-import Home from '../../components/LandingPage2/Home'
-import About from '../../components/LandingPage2/About'
-import FancyCards from '../../components/LandingPage2/FancyCards'
-import OurService from '../../components/LandingPage2/OurService'
-import ScreenShot from '../../components/LandingPage2/Screenshot'
-import AboutApp from '../../components/LandingPage2/AboutApp'
-import Clients from '../../components/LandingPage2/Clients'
-import Overview from '../../components/LandingPage2/Overview'
-import Footer from '../../components/LandingPage2/Footer'
+import Home from '../../components/ConicIsv/Home'
+import About from '../../components/ConicIsv/About'
+import FancyCards from '../../components/ConicIsv/FancyCards'
+import OurService from '../../components/ConicIsv/OurService'
+import ScreenShot from '../../components/ConicIsv/Screenshot'
+import AboutApp from '../../components/ConicIsv/AboutApp'
+import Clients from '../../components/ConicIsv/Clients'
+import Overview from '../../components/ConicIsv/Overview'
+import Footer from '../../components/ConicIsv/Footer'
+import Blog from '../../components/ConicIsv/Blog'
 import { sofbox } from '../../assets/app/app'
 
 export default {
-  layout: 'LandingPage2',
+  layout: 'ConicIsv',
   name: 'Index',
   head: {"title":"Meta page 2","meta":[{"charset":"utf-8"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"hid":"description","name":"description","content":"Conic Vue Landing page testing meta 2"}],"link":[{"rel":"icon","type":"image\u002Fx-icon","href":"\u002Ffavicon.ico"}],"scripts":[],"style":[],"script":[]},
 
   components: {
 
-    Home, FancyCards, About, OurService, ScreenShot, AboutApp, Clients, Overview, Footer
+    Home, FancyCards, About, OurService, ScreenShot, AboutApp, Clients,Blog, Overview, Footer
   },
   data () {
     return {
