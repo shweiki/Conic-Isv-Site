@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\ErpSolution\\Conic-isv-Site\\Conic-Isv-Site.csproj": {}
+    "C:\\ErpSolution\\Conic-Isv-Site\\Conic-Isv-Site.csproj": {}
   },
   "projects": {
-    "C:\\ErpSolution\\Conic-isv-Site\\Conic-Isv-Site.csproj": {
+    "C:\\ErpSolution\\Conic-Isv-Site\\Conic-Isv-Site.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\ErpSolution\\Conic-isv-Site\\Conic-Isv-Site.csproj",
+        "projectUniqueName": "C:\\ErpSolution\\Conic-Isv-Site\\Conic-Isv-Site.csproj",
         "projectName": "Conic-Isv-Site",
-        "projectPath": "C:\\ErpSolution\\Conic-isv-Site\\Conic-Isv-Site.csproj",
+        "projectPath": "C:\\ErpSolution\\Conic-Isv-Site\\Conic-Isv-Site.csproj",
         "packagesPath": "C:\\Users\\tana pc\\.nuget\\packages\\",
-        "outputPath": "C:\\ErpSolution\\Conic-isv-Site\\obj\\",
+        "outputPath": "C:\\ErpSolution\\Conic-Isv-Site\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
