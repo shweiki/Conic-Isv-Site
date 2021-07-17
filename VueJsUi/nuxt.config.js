@@ -67,6 +67,7 @@ export default {
         '@nuxtjs/axios',
         '@nuxtjs/pwa',
         'nuxt-i18n', 
+        '@nuxtjs/google-analytics'
     ],
     /*
      ** Build configuration
@@ -78,6 +79,12 @@ export default {
      langDir:'~/lang/',
      seo: true,
     },
+    googleAnalytics: {
+        id: 'G-10FDPNC3BV',
+        dev: true,
+        checkDuplicatedScript: true,
+        
+      },
 
     build: {
         /*
