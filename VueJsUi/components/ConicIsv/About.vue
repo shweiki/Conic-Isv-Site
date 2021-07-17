@@ -7,7 +7,8 @@
       <div slot="sectionTitle">
         <div class="heading-title left text-left">
           <h3 class="iq-tw-7 iq-mb-25 title" style="color: #fefefe;">
-            Grow your business with Conic
+            
+            {{ $t('About.S1') }}
           </h3>
         </div>
       </div>

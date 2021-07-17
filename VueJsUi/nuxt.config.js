@@ -65,11 +65,20 @@ export default {
         // Doc: https://bootstrap-vue.js.org/docs/
         'bootstrap-vue/nuxt',
         '@nuxtjs/axios',
-        '@nuxtjs/pwa'
+        '@nuxtjs/pwa',
+        'nuxt-i18n', 
     ],
     /*
      ** Build configuration
      */
+     i18n: {locales: [{ code: 'en', iso: 'en-US', file: 'en.js', dir: 'ltr', name:'English' },
+     { code: 'ar', iso: 'ar-EG', file: 'ar.js', dir: 'rtl', name:'عربي' },],
+     defaultLocale: 'en',
+     defaultDirection: 'ltr',
+     langDir:'~/lang/',
+     seo: true,
+    },
+
     build: {
         /*
          ** You can extend webpack config here
@@ -99,4 +108,10 @@ export default {
             ]
         }
     }
+    
 }
+// module.exports = {
+//     plugins: [
+//       { src: '~/components/i18n/i18n.js' }
+//     ]
+//   }
