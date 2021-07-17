@@ -1,9 +1,14 @@
 <template>
   <div data-spy="scroll" data-offset="80">
     <Loader />
+
     <HeaderStyle1 :logo-img="logo" :nav-item-list="navItems" :styled-logo="styleLogo">
-      
+ 
     </HeaderStyle1>
+             <nuxt-link 
+  v-for="locale in availableLocales"
+  :key="locale.code"
+  :to="switchLocalePath(locale.code)">{{ locale.name }}</nuxt-link>
     <nuxt />
   </div>
 </template>
@@ -12,6 +17,9 @@ import {menu} from '../config/constant.js'
 import logoImg from '../assets/images/logo.png'
 export default {
   name: 'ConicIsv',
+  computed: {availableLocales () {
+    return this.$i18n.locales.filter(i => i.code !== this.$i18n.locale)
+  }},
   head () {
     return {
       bodyAttrs: {
@@ -21,22 +29,41 @@ export default {
     }
   },
   data () {
-    return {
+    if (this.$i18n.locale == 'ar') {   return {
       styleLogo: false,
       logo: logoImg,
       navItems: [
-        { href: '#contact', title: 'التواصل' },
-        { href: '#great-screenshots', title: 'منتجاتنا' },
-        { href: '#software-features', title: 'الخدمات' },
-        { href: '#how-it-works', title: 'من نحن' },
+        { href: '#contact', title: this.$t('Menu.Contact') },
+        { href: '#great-screenshots', title: this.$t('Menu.Product') },
+        { href: '#software-features', title: this.$t('Menu.Services') },
+        { href: '#how-it-works', title: this.$t('Menu.AboutUs') },
         { href: '#iq-home',
-          title: 'الصفحة الرئيسية',
+          title: this.$t('Menu.Home'),
           active: true,
           children: true,
           child: menu
         }
       ]
+    }}
+    else{
+      return {
+      styleLogo: false,
+      logo: logoImg,
+      navItems: [
+        
+        { href: '#iq-home', title: this.$t('Menu.Home'),
+          active: true,
+          children: true,
+          child: menu
+        },
+        { href: '#how-it-works', title: this.$t('Menu.AboutUs') },
+        { href: '#software-features', title: this.$t('Menu.Services') },
+        { href: '#great-screenshots', title: this.$t('Menu.Product') },
+        { href: '#contact', title: this.$t('Menu.Contact') },
+      ]
     }
+    }
+ 
   },
   mounted () {
   }
