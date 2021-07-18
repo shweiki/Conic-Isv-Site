@@ -80,7 +80,7 @@ export default {
      seo: true,
     },
     googleAnalytics: {
-        id: 'G-10FDPNC3BV',
+        id: 'UA-202576394-2',
         dev: true,
         checkDuplicatedScript: true,
         
