@@ -35,7 +35,8 @@ import { sofbox } from '../../assets/app/app'
 export default {
   layout: 'ConicIsv',
   name: 'Index',
-  head: {"title":"Meta page 2","meta":[{"charset":"utf-8"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"hid":"description","name":"description","content":"Conic Vue Landing page testing meta 2"}],"link":[{"rel":"icon","type":"image\u002Fx-icon","href":"\u002Ffavicon.ico"}],"scripts":[],"style":[],"script":[]},
+  head: {"title":"Meta page 2","meta":[{"charset":"utf-8"},{"name":"viewport","content":"width=device-width, initial-scale=1"},
+  {"hid":"conic isv home","name":"conic isv home page","content":"Conic pos software costumized point of sale systems"}],"link":[{"rel":"icon","type":"image\u002Fx-icon","href":"\u002Ffavicon.ico"}],"scripts":[],"style":[],"script":[]},
 
   components: {
 

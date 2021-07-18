@@ -16,13 +16,15 @@ export default {
             { charset: 'utf-8' },
             { name: 'viewport', content: 'width=device-width, initial-scale=1' },
             {
-                hid: 'description',
-                name: 'description',
+                hid: 'conic isv',
+                name: 'conic isv',
                 content: process.env.npm_package_description || ''
             }
         ],
         link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
-        scripts: []
+        scripts: [{
+            src:'~/components/test.js'
+        }]
     },
     /*
      ** Customize the progress-bar color
@@ -43,7 +45,7 @@ export default {
     /*
      ** Plugins to load before mounting the App
      */
-    plugins: ['~plugins/sofbox.js'],
+    plugins: ['~plugins/sofbox.js', '~/components/i18n/i18n.js' ],
 
     router: {
         base: '/'
@@ -78,6 +80,7 @@ export default {
      defaultDirection: 'ltr',
      langDir:'~/lang/',
      seo: true,
+     detectBrowserLanguage: false
     },
     googleAnalytics: {
         id: 'UA-202576394-2',
@@ -117,8 +120,3 @@ export default {
     }
     
 }
-// module.exports = {
-//     plugins: [
-//       { src: '~/components/i18n/i18n.js' }
-//     ]
-//   }

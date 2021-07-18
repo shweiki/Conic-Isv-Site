@@ -18,13 +18,13 @@
               aria-expanded="false"
               aria-label="Toggle navigation"
             >
-              <span class="ion-navicon" />
-            </button>
+             <span class="ion-navicon" />
+            </button> 
             <div id="navbarSupportedContent" class="collapse navbar-collapse">
               <ul class="navbar-nav mr-auto w-100 justify-content-end menu">
                 <li v-for="(option,index) in navItemList" :key="index" class="nav-item menu-item">
                   <a class="nav-link" :class="option.active !== undefined && option.active ? ' active ' : ''" :href="option.href" @click="jumpTo(option.href)">
-                    {{ option.title }}
+                    {{ $t(`Menu.${option.title}`)}}
                     <i v-if="option.children" class="" aria-hidden="true" />
                   </a>
                   <ul v-if="option.children" class="sub-menu" style="display: none;">
