@@ -46,8 +46,8 @@ export default {
 }
 </script>
 <style>
-@import url("@/assets/sofbox-v2/css/variable/cloudhosting-variable.css");
-@import url("@/assets/sofbox-v2/css/typography.css");
-@import url("@/assets/sofbox-v2/css/sofbox-style.css");
-@import url("@/assets/sofbox-v2/css/responsive.css");
+@import url("../assets/sofbox-v2/css/variable/cloudhosting-variable.css");
+@import url("../assets/sofbox-v2/css/typography.css");
+@import url("../assets/sofbox-v2/css/sofbox-style.css");
+@import url("../assets/sofbox-v2/css/responsive.css");
 </style>
