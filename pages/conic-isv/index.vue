@@ -20,7 +20,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </template>
 <script>
-import Home from '../../components/ConicIsv/Home'
+import Home from '@/components/ConicIsv/Home.vue'
 import About from '../../components/ConicIsv/About'
 import FancyCards from '../../components/ConicIsv/FancyCards'
 import OurService from '../../components/ConicIsv/OurService'

@@ -10,20 +10,20 @@ export default {
     head: {
         title: process.env.npm_package_name || '',
         meta: [{
-                name: "google-site-verification",
-                content: "iKDG_9ZUxjwmRXd7VtKq8GuK-zHKjnXO5-rWuatNrcw"
-            },
-            { charset: 'utf-8' },
-            { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-            {
-                hid: 'conic isv',
-                name: 'conic isv',
-                content: process.env.npm_package_description || ''
-            }
+            name: "google-site-verification",
+            content: "iKDG_9ZUxjwmRXd7VtKq8GuK-zHKjnXO5-rWuatNrcw"
+        },
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        {
+            hid: 'conic isv',
+            name: 'conic isv',
+            content: process.env.npm_package_description || ''
+        }
         ],
         link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
         scripts: [{
-            src:'~/components/test.js'
+            src: '~/components/test.js'
         }]
     },
     /*
@@ -45,7 +45,7 @@ export default {
     /*
      ** Plugins to load before mounting the App
      */
-    plugins: ['~plugins/sofbox.js', '~/components/i18n/i18n.js' ],
+    plugins: ['~plugins/sofbox.js', '~/components/i18n/i18n.js'],
 
     router: {
         base: '/'
@@ -68,31 +68,37 @@ export default {
         'bootstrap-vue/nuxt',
         '@nuxtjs/axios',
         '@nuxtjs/pwa',
-        'nuxt-i18n', 
+        'nuxt-i18n',
         '@nuxtjs/google-analytics'
     ],
     /*
      ** Build configuration
      */
-     i18n: {locales: [{ code: 'en', iso: 'en-US', file: 'en.js', dir: 'ltr', name:'English' },
-     { code: 'ar', iso: 'ar-EG', file: 'ar.js', dir: 'rtl', name:'عربي' },],
-     defaultLocale: 'en',
-     defaultDirection: 'ltr',
-     langDir:'~/lang/',
-     seo: true,
-     detectBrowserLanguage: false
+    i18n: {
+        locales: [{ code: 'en', iso: 'en-US', file: 'en.js', dir: 'ltr', name: 'English' },
+        { code: 'ar', iso: 'ar-EG', file: 'ar.js', dir: 'rtl', name: 'عربي' },],
+        defaultLocale: 'en',
+        defaultDirection: 'ltr',
+        langDir: '~/lang/',
+        seo: true,
+        detectBrowserLanguage: false
     },
     googleAnalytics: {
         id: 'UA-202576394-2',
         dev: true,
         checkDuplicatedScript: true,
-        
-      },
+
+    },
 
     build: {
         /*
          ** You can extend webpack config here
-         */
+         */   
+        postcss: {
+            plugins: {
+                'postcss-custom-properties': false
+            }
+        },
         extractCSS: {
             allChunks: true
         },
@@ -100,13 +106,14 @@ export default {
             layouts: true
         },
         vendor: ['jquery', 'bootstrap'],
-        extend(config, ctx) {},
+        extend(config, ctx) { },
         babel: {
             compact: true,
             plugins: [
                 ['@babel/plugin-proposal-private-methods', { loose: true }]
             ]
-        }
+        },
+
     },
     server: {
         port: 5700 // default: 3000
@@ -118,5 +125,5 @@ export default {
             ]
         }
     }
-    
+
 }
