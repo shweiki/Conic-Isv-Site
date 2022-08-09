@@ -25,7 +25,6 @@
             <a href="javascript:void(0)" class="button bt-black iq-mt-5 ">Download</a>
           </div>
           <div class="col-lg-6">
-            <img class="banner-img img-fluid watch-img wow slideInDown" :src="require('../../assets/images/banner/19.png')" alt="">
             <img class="banner-img wow bounceInDown" data-wow-duration="2s" :src="require('../../assets/images/banner/17.png')" alt="">
             <img class="banner-phone img-fluid center-block wow fadeInUp" :src="require('../../assets/images/product/mob.png')" alt="">
           </div>

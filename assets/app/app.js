@@ -129,6 +129,32 @@ export const sofbox = {
       })
     }
   },
+  initRevSliderConicISV () {
+    if (tpj('#rev_slider_8_1').revolution === undefined) {
+      setTimeout(() => {
+        this.initRevSliderConicISV()
+      }, 100)
+    } else {
+      tpj('#rev_slider_8_1').show().revolution({
+        jsFileLocation: '../static/assets/revslider/js/',
+        sliderLayout: 'fullwidth',
+        visibilityLevels: '1240,1240,778,480',
+        gridwidth: '1600,1600,776,480',
+        gridheight: '700,700,600,500',
+        minHeight: '',
+        spinner: 'spinner0',
+        editorheight: '700,768,600,500',
+        responsiveLevels: '1240,1240,778,480',
+        disableProgressBar: 'on',
+        navigation: {
+          onHoverStop: false
+        },
+        fallbacks: {
+          allowHTML5AutoPlayOnAndroid: true
+        }
+      })
+    }
+  },
   initRevSliderCloudHosting () {
     if (tpj('#rev_slider_8_1').revolution === undefined) {
       setTimeout(() => {

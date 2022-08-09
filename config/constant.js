@@ -38,6 +38,10 @@ export const menu = [
 // eslint-disable-next-line semi
 ];
 export const saasmenu = [
+   {
+    href: '/conic-isv',
+    title: 'conic isv'
+  },
   {
     href: '/saas-main',
     title: 'Saas Main'
@@ -73,6 +77,10 @@ export const saasmenu = [
   {
     href: '/help-desk',
     title: 'Help Desk'
+  },
+  {
+    href: '/sofbox-saas',
+    title: 'sofbox saas'
   }
 
 ]
