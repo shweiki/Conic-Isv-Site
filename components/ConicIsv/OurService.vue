@@ -5,9 +5,9 @@
         <div class="col-sm-12">
           <div class="heading-title">
             <h3 class="title iq-tw-7">
-              Conic Specialities
+              {{ $t('OurService.Title') }}
             </h3>
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+            <p>{{ $t('OurService.Desc') }}</p>
           </div>
         </div>
       </div>
@@ -19,29 +19,22 @@
           <div class="media service-box">
             <i aria-hidden="true" class="ion-ios-world-outline" />
             <div class="media-body">
-              <h5 class="iq-tw-7 mt-0">
-                Web Development
-              </h5>
-              Conic’s beautiful and super clean looks will make your website look beautiful and elegant.
+              <h5 class="iq-tw-7 mt-0">{{ $t('OurService.S1Title') }}</h5>
+              {{ $t('OurService.S1Text') }}
             </div>
           </div>
           <div class="media service-box">
             <i aria-hidden="true" class="ion-ios-monitor-outline" />
             <div class="media-body">
-              <h5 class="iq-tw-7 mt-0">
-                Software Development
-              </h5>
-              Source code is written clean which can be understood.
+              <h5 class="iq-tw-7 mt-0">{{ $t('OurService.S2Title') }}</h5>
+              {{ $t('OurService.S2Text') }}
             </div>
           </div>
           <div class="media service-box">
-            <i aria-hidden="true" class="ion-android-phone-portrait" style="margin-right: 25px;
-    margin-left: 13px;"/>
+            <i aria-hidden="true" class="ion-android-phone-portrait" style="margin-right: 25px; margin-left: 13px;" />
             <div class="media-body">
-              <h5 class="iq-tw-7 mt-0">
-                Mobile Development
-              </h5>
-              Allows easily to customize as per your business needs.
+              <h5 class="iq-tw-7 mt-0">{{ $t('OurService.S3Title') }}</h5>
+              {{ $t('OurService.S3Text') }}
             </div>
           </div>
         </div>
@@ -57,5 +50,4 @@ export default {
 </script>
 
 <style scoped>
-
 </style>

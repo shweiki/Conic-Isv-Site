@@ -5,19 +5,19 @@
         <div class="col-sm-12">
           <div class="heading-title">
             <h3 class="title iq-tw-7" style="color: #fefefe;">
-              Your business is complex, Conic makes it easier.
+              {{ $t('FancyCards.Title') }}
             </h3>
-            <p>All the technology you need to run your business on one easy-to-use platform.</p>
+            <p>{{ $t('FancyCards.Desc') }}</p>
           </div>
         </div>
-
         <div class="container">
           <div class="row">
             <div v-for="(option,index) in cardData" :key="index" class="col-sm-12 col-lg-3 col-md-6">
               <FancyCard
                 :icon="option.icon"
                 :title="option.title"
-                :text="option.text"></FancyCard>
+                :text="option.text"
+              />
             </div>
           </div>
         </div>
@@ -27,39 +27,16 @@
 </template>
 <script>
 export default {
-  name: 'About',
-
-  data () {
-    return {
-      cardData: [
-        {
-          icon: 'ion-clipboard',
-          title: 'Dashboard and Analytics',
-          text: 'Run real-time reports and see how your business is doing'
-
-        },
-
-        {
-          icon: 'ion-cash',
-          title: 'Save Time and Money',
-          text: 'You can use color schemes as you need.'
-        },
-
-        {
-          icon: 'ion-ios-color-wand',
-          title: 'easy to use',
-          text: 'You can change the fonts of the website.'
-        },
-
-        {
-          icon: 'ion-checkmark',
-          title: 'design and power',
-          text: 'Clean code which can be understood.'
-        }
-
+  name: 'FancyCards',
+  computed: {
+    cardData () {
+      return [
+        { icon: 'ion-clipboard', title: this.$t('FancyCards.Card1Title'), text: this.$t('FancyCards.Card1Text') },
+        { icon: 'ion-cash', title: this.$t('FancyCards.Card2Title'), text: this.$t('FancyCards.Card2Text') },
+        { icon: 'ion-ios-color-wand', title: this.$t('FancyCards.Card3Title'), text: this.$t('FancyCards.Card3Text') },
+        { icon: 'ion-checkmark', title: this.$t('FancyCards.Card4Title'), text: this.$t('FancyCards.Card4Text') }
       ]
     }
   }
 }
-
 </script>

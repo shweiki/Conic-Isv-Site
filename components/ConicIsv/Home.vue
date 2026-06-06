@@ -9,20 +9,12 @@
         <div class="row">
           <div class="col-lg-6">
             <h1 class="text-uppercase iq-font-white iq-tw-3">
-              We are building <b class="iq-tw-7">software</b> to help
+              {{ $t('Home.TitlePre') }} <b class="iq-tw-7">{{ $t('Home.TitleBold') }}</b> {{ $t('Home.TitlePost') }}
             </h1>
             <p class="iq-font-white iq-pt-15 iq-mb-40">
-              We are a company boutique for digital transformation and software development that offers state-of - the-art engineering solutions, helping  businesses and business customers untangle complicated problems.
+              {{ $t('Home.Desc') }}
             </p>
-            <!--<div class="waves-box">
-              <a href="http://www.youtube.com/watch?v=kzyFmrFky7Y" class="iq-video popup-youtube" target="_blank"><i class="ion-ios-play-outline" /></a>
-              <div class="iq-waves">
-                <div class="waves wave-1" />
-                <div class="waves wave-2" />
-                <div class="waves wave-3" />
-              </div>
-            </div>-->
-            <a href="/sofbox-saas/contact-us" class="button bt-black iq-mt-5 ">Get Started</a>
+            <a href="/sofbox-saas/contact-us" class="button bt-black iq-mt-5 ">{{ $t('Home.Btn') }}</a>
           </div>
           <div class="col-lg-6">
             <img class="banner-img wow bounceInDown" data-wow-duration="2s" :src="require('../../assets/images/banner/17.png')" alt="">
