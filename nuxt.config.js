@@ -119,7 +119,7 @@ export default {
         { path: '/api/contact', handler: '~/server/api/contact.js' }
     ],
     server: {
-        port: 5700 // default: 3000
+        port: process.env.PORT || 5700
     },
     vue: {
         config: {
