@@ -33,8 +33,7 @@ Design and Developed by: iqonicthemes.in
 /*---------------------------------------------------------------------
 Google Font
 -----------------------------------------------------------------------*/
-@import url('https://fonts.googleapis.com/css?family=Montserrat:400,600,700,800,900');
-@import url('https://fonts.googleapis.com/css?family=Muli:400,600,700,800,900');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
 
 /*---------------------------------------------------------------------
 import Css
@@ -46,12 +45,12 @@ General
 *::-moz-selection { background: #2737ff; color: #fff; text-shadow: none; }
 ::-moz-selection { background: #2737ff; color: #fff; text-shadow: none; }
 ::selection { background: #2737ff; color: #fff; text-shadow: none; }
-body { font-family: 'Muli', sans-serif; font-weight: normal; font-style: normal; font-size: 16px; line-height: 2em; color: #e0e0e0; }
+body { font-family: 'Inter', sans-serif; font-weight: normal; font-style: normal; font-size: 16px; line-height: 2em; color: #e0e0e0; }
 a:focus { text-decoration: none !important; }
 a{color:#ffffff;}
 a:focus, a:hover { color: #ff9068; text-decoration: none !important; }
 a, button { outline: medium none !important; }
-h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; font-style: normal; font-weight: 700; color: #ffffff; margin: 0px; }
+h1, h2, h3, h4, h5, h6 { font-family: 'Plus Jakarta Sans', sans-serif; font-style: normal; font-weight: 700; color: #ffffff; margin: 0px; }
 h1 a, h2 a, h3 a, h4 a, h5 a, h6 a { color: inherit; }
 label { font-weight: normal; }
 h1 { font-size: 52px; line-height: 1.3em; }
@@ -98,7 +97,7 @@ Font-Weight
 Heading Title
 -----------------------------------------------------------------------*/
 .title-box { margin-bottom: 100px; text-align: center;font-weight: bold;  }
-.title { font-family: 'Muli', sans-serif; color:#666666; margin-bottom: 30px;  font-weight: 800;text-transform: uppercase; position: relative; display: inline-block; padding-left: 20px; padding-right: 60px;}
+.title { font-family: 'Inter', sans-serif; color:#666666; margin-bottom: 30px;  font-weight: 800;text-transform: uppercase; position: relative; display: inline-block; padding-left: 20px; padding-right: 60px;}
 .title:after{position: absolute; width: 6px; height: 6px; line-height: 6px; content:""; background:#ff9068 ; left: 0 ;top: 8px;}
 .title:before{position: absolute; width: 50px; height: 4px; line-height: 6px; content:""; background:#ff9068 ; right:0 ;top: 10px;}
 
@@ -132,7 +131,7 @@ textarea.form-control,textarea {background: none; height: 230px; padding: 15px 3
 /*----------------------------------------------------------------------
  Buttons
 -----------------------------------------------------------------------*/
-.button {font-family: 'Montserrat',sans-serif;-webkit-border-radius: 5px;
+.button {font-family: 'Plus Jakarta Sans',sans-serif;-webkit-border-radius: 5px;
 -moz-border-radius: 5px;
 border-radius: 5px;  color: #ffffff; cursor: pointer; padding: 8px 30px; font-weight: 600; font-size: 16px; position: relative;display: inline-block;
 background-image: linear-gradient(to right, #766dfe 0%, #2735ff 51%, #2735ff 100%); transition: all .5s ease-in-out; transition: all .5s ease-in-out; -moz-transition: all .5s ease-in-out; -ms-transition: all .5s ease-in-out; -o-transition: all .5s ease-in-out; -webkit-transition: all .5s ease-in-out;

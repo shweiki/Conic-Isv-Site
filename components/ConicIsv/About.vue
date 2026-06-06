@@ -16,7 +16,7 @@
         <p class=" iq-font-15 iq-mb-25">
          With Conic POS you can manage every aspect of your business, and drive business growth.
         </p>
-        <a href="javascript:void(0)" class="button ">Click Here</a>
+        <a href="/sofbox-saas/contact-us" class="button ">Click Here</a>
       </div>
     </AnimateSection>
     <AnimateSection ids="how-works" class-name="overview-block-ptb how-works r-mt-40" reverse="true" :animation="true">
@@ -34,7 +34,7 @@
         <p class="">
           Conic builds smart, customized point of sale systems to make running your business easier
         </p>
-        <a href="javascript:void(0)" class="button  iq-mt-5 ">Download</a>
+        <a href="/sofbox-saas/contact-us" class="button  iq-mt-5 ">Download</a>
       </div>
     </AnimateSection>
   </div>

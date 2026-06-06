@@ -9,7 +9,7 @@
           <p class="iq-font-white iq-mb-30">
             Interested in making custom websites as per your needs. Contact with us today!
           </p>
-          <a href="javascript:void(0)" class="button bt-black">Let's Started</a>
+          <a href="/sofbox-saas/contact-us" class="button bt-black">Contact Us</a>
         </div>
       </div>
     </div>

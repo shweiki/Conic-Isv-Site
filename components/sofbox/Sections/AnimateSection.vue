@@ -1,7 +1,7 @@
 <template>
-  <section :id="ids" :class="className">
+  <section :id="ids" :class="className" style="position: relative; overflow: hidden;">
     <AnimateShape v-if="animation" :animation-shape-right="reverse"></AnimateShape>
-    <div class="container-fluid">
+    <div class="container-fluid" style="position: relative; z-index: 1;">
       <div :class="reverse ? 'row flex-row-reverse' : 'row'">
         <div class="col-lg-6 col-md-6 ">
           <slot name="sectionImage" />
