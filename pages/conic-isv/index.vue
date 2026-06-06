@@ -1,6 +1,7 @@
 ﻿<template>
   <div>
     <Home />
+    <Stats />
     <div class="main-content">
       <FancyCards />
       <About />
@@ -18,6 +19,7 @@
 import { sofbox } from "../../assets/app/app";
 
 import Home from "../../components/ConicIsv/Home";
+import Stats from "../../components/ConicIsv/Stats";
 import About from "../../components/ConicIsv/About";
 import FancyCards from "../../components/ConicIsv/FancyCards";
 import OurService from "../../components/ConicIsv/OurService";
@@ -47,6 +49,7 @@ export default {
 
   components: {
     Home,
+    Stats,
     FancyCards,
     About,
     OurService,

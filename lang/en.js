@@ -16,11 +16,21 @@ export default {
         Counter: 'Counter',
         Faq: 'FAQ'
     },
+    Stats: {
+        Stat1Value: '50+',
+        Stat1Label: 'Businesses Served',
+        Stat2Value: '10+',
+        Stat2Label: 'Years in Industry',
+        Stat3Value: '99.9%',
+        Stat3Label: 'System Uptime',
+        Stat4Value: '24/7',
+        Stat4Label: 'Customer Support'
+    },
     Home: {
-        TitlePre: 'We are building',
+        TitlePre: 'We build',
         TitleBold: 'software',
-        TitlePost: 'to help',
-        Desc: 'We are a company boutique for digital transformation and software development that offers state-of-the-art engineering solutions, helping businesses and business customers untangle complicated problems.',
+        TitlePost: 'that powers your business',
+        Desc: 'A boutique software company delivering enterprise-grade POS systems and digital transformation solutions — engineered for businesses in Jordan and the Middle East.',
         Btn: 'Get Started'
     },
     FancyCards: {
@@ -47,21 +57,36 @@ export default {
         Title: 'Conic Specialities',
         Desc: 'We provide comprehensive solutions to meet your business needs',
         S1Title: 'Web Development',
-        S1Text: "Conic's beautiful and super clean looks will make your website look beautiful and elegant.",
+        S1Text: 'Modern, responsive web applications built for speed, accessibility, and scale.',
+        S1F1: 'Custom web applications',
+        S1F2: 'REST API & third-party integrations',
+        S1F3: 'Responsive & cross-browser ready',
         S2Title: 'Software Development',
-        S2Text: 'Source code is written clean which can be understood.',
+        S2Text: 'Enterprise-grade POS and ERP solutions crafted with clean, maintainable architecture.',
+        S2F1: 'Enterprise POS & ERP systems',
+        S2F2: 'Multi-branch & multi-currency support',
+        S2F3: 'Clean, well-documented codebase',
         S3Title: 'Mobile Development',
-        S3Text: 'Allows easily to customize as per your business needs.'
+        S3Text: 'Native and hybrid mobile apps that stay fast and reliable — even offline.',
+        S3F1: 'iOS & Android native apps',
+        S3F2: 'Offline-first architecture',
+        S3F3: 'Real-time data sync'
     },
     Screenshot: {
         Title: 'Why Choose Conic?',
-        Desc: 'Conic provides beautiful and elegant solutions for your business',
+        Desc: 'Purpose-built software for businesses that demand reliability, clarity, and control',
         Tab1: 'Retina Ready',
-        Tab2: 'Latest Designs',
+        Tab2: 'Modern Design',
         Tab3: 'Easy to Customize',
-        Tab4: 'Clean',
-        ContentTitle: 'We Are An Agency That Focuses On Digital Design Solutions',
-        ContentDesc: 'The template can be fully customizable with ease. Clean code which can be understood. Simply choose the layout that suits your needs, customize the sections, headers, sliders, colors, choose from pre-made useful elements.',
+        Tab4: 'Clean & Reliable',
+        Tab1ContentTitle: 'Pixel-Perfect on Every Screen',
+        Tab1ContentDesc: 'Conic POS renders sharply on any display — from compact receipt stations to widescreen dashboards. Your team always gets a crisp, legible interface.',
+        Tab2ContentTitle: 'A Modern UI Your Team Will Love',
+        Tab2ContentDesc: 'Built on contemporary design principles, Conic delivers an intuitive experience that cuts training time and keeps employees focused on customers, not screens.',
+        Tab3ContentTitle: 'Tailored to Your Workflow',
+        Tab3ContentDesc: 'Every business is different. Configure layouts, user permissions, product categories, and reports to match exactly how your business operates — no code required.',
+        Tab4ContentTitle: 'Stable Code. Dependable System.',
+        Tab4ContentDesc: 'Engineered for long-term reliability, Conic runs on a clean, well-structured codebase — fewer bugs, faster updates, and a system you can count on every day.',
         Btn: 'Get Started'
     },
     Blog: {
@@ -78,10 +103,15 @@ export default {
         Card5Title: 'Stocktaking',
         Card5Text: 'Count your inventory, compare it with recorded stock, and review past stocktaking records.'
     },
+    Clients: {
+        Heading: 'Trusted by businesses across the region'
+    },
     Overview: {
+        Eyebrow: 'Ready to get started?',
         Title: 'Build your own solution with Conic',
-        Desc: 'Interested in a customized solution for your needs? Contact us today!',
-        Btn: 'Contact Us'
+        Desc: 'Interested in a customized POS or software solution for your business? Our team is ready to help.',
+        Btn: 'Contact Us',
+        Btn2: 'Call Us Now'
     },
     Contact: {
         Title: 'Contact Us',
@@ -102,12 +132,11 @@ export default {
         EmailSupport: '24 × 7 online support'
     },
     Footer: {
+        Tagline: 'Enterprise POS & software solutions crafted for businesses in Jordan and the Middle East.',
         PlatformsTitle: 'Platforms',
-        MenuTitle: 'Menu',
-        CommunityTitle: 'Community',
-        CompanyTitle: 'Company',
-        AddressTitle: 'Address',
-        Terms: 'Terms and Conditions',
+        SupportTitle: 'Quick Links',
+        AddressTitle: 'Get in Touch',
+        Terms: 'Terms & Conditions',
         Privacy: 'Privacy Policy',
         Rights: 'All Rights Reserved'
     }

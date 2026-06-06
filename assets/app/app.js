@@ -3,6 +3,7 @@ let tpj
 let WOW
 let $skrollr
 let scroll
+let jarallax
 if (typeof window !== 'undefined') {
   const $ = require('jquery')
   window.$ = $
@@ -12,7 +13,7 @@ if (typeof window !== 'undefined') {
   scroll = require('../../assets/sofbox-v2/js/scrollme')
   $skrollr = require('skrollr')
   require('owl.carousel/dist/owl.carousel')
-  require('jarallax/dist/jarallax.min')
+  ;({ jarallax } = require('jarallax'))
   require('isotope-layout')
   require('magnific-popup/dist/jquery.magnific-popup.min')
   import('../../static/revslider/js/revolution.tools.min')

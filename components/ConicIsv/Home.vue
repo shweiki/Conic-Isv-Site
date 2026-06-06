@@ -6,19 +6,25 @@
   >
     <div class="container-fluid">
       <div class="banner-text">
-        <div class="row">
+        <div class="row align-items-center">
           <div class="col-lg-6">
-            <h1 class="text-uppercase iq-font-white iq-tw-3">
-              {{ $t('Home.TitlePre') }} <b class="iq-tw-7">{{ $t('Home.TitleBold') }}</b> {{ $t('Home.TitlePost') }}
+            <p class="conic-hero-eyebrow iq-font-white">Enterprise Software Solutions</p>
+            <h1 class="iq-font-white iq-tw-7 conic-hero-title">
+              {{ $t('Home.TitlePre') }}<br>
+              <span class="conic-hero-accent">{{ $t('Home.TitleBold') }}</span><br>
+              {{ $t('Home.TitlePost') }}
             </h1>
-            <p class="iq-font-white iq-pt-15 iq-mb-40">
+            <p class="iq-font-white iq-pt-15 iq-mb-40 conic-hero-desc">
               {{ $t('Home.Desc') }}
             </p>
-            <a href="/conic-isv/contact-us" class="button bt-black iq-mt-5 ">{{ $t('Home.Btn') }}</a>
+            <div class="conic-hero-actions">
+              <a href="/conic-isv/contact-us" class="button bt-black iq-mt-5">{{ $t('Home.Btn') }}</a>
+              <a href="#how-it-works" class="conic-hero-link iq-mt-5">Learn more <i class="ion-ios-arrow-down" /></a>
+            </div>
           </div>
           <div class="col-lg-6">
-            <img class="banner-img wow bounceInDown" data-wow-duration="2s" :src="require('../../assets/images/banner/17.png')" alt="">
-            <img class="banner-phone img-fluid center-block wow fadeInUp" :src="require('../../assets/images/product/mob.png')" alt="">
+            <img class="banner-img wow bounceInDown" data-wow-duration="2s" :src="require('../../assets/images/banner/17.png')" alt="Conic ISV enterprise software platform">
+            <img class="banner-phone img-fluid center-block wow fadeInUp" :src="require('../../assets/images/product/mob.png')" alt="Conic ISV POS on mobile">
           </div>
         </div>
       </div>
@@ -41,3 +47,53 @@ export default {
   name: 'Home'
 }
 </script>
+<style scoped>
+.conic-hero-eyebrow {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  opacity: 0.75;
+  margin-bottom: 16px;
+}
+.conic-hero-title {
+  font-size: 3rem;
+  line-height: 1.15;
+  margin-bottom: 0;
+}
+.conic-hero-accent {
+  color: #4ac4f3;
+  font-weight: 800;
+}
+.conic-hero-desc {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  opacity: 0.9;
+  max-width: 480px;
+}
+.conic-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.conic-hero-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.conic-hero-link:hover {
+  color: #4ac4f3;
+}
+.conic-hero-link i {
+  margin-left: 4px;
+}
+@media (max-width: 991px) {
+  .conic-hero-title { font-size: 2.2rem; }
+}
+@media (max-width: 576px) {
+  .conic-hero-title { font-size: 1.8rem; }
+}
+</style>
