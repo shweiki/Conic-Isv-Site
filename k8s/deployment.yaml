@@ -1,0 +1,99 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: conic-isv-site
+  namespace: default
+  labels:
+    app: conic-isv-site
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: conic-isv-site
+  template:
+    metadata:
+      labels:
+        app: conic-isv-site
+    spec:
+      containers:
+      - name: conic-isv-site
+        image: registry.gitlab.com/conic-isv/conic-isv-site:latest
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 3000
+          name: http
+          protocol: TCP
+        env:
+        - name: NODE_ENV
+          value: "production"
+        - name: HOST
+          value: "0.0.0.0"
+        - name: PORT
+          value: "3000"
+        - name: SMTP_HOST
+          valueFrom:
+            secretKeyRef:
+              name: conic-isv-secrets
+              key: smtp-host
+              optional: true
+        - name: SMTP_PORT
+          valueFrom:
+            secretKeyRef:
+              name: conic-isv-secrets
+              key: smtp-port
+              optional: true
+        - name: SMTP_SECURE
+          valueFrom:
+            secretKeyRef:
+              name: conic-isv-secrets
+              key: smtp-secure
+              optional: true
+        - name: SMTP_USER
+          valueFrom:
+            secretKeyRef:
+              name: conic-isv-secrets
+              key: smtp-user
+              optional: true
+        - name: SMTP_PASS
+          valueFrom:
+            secretKeyRef:
+              name: conic-isv-secrets
+              key: smtp-pass
+              optional: true
+        - name: SMTP_FROM
+          valueFrom:
+            secretKeyRef:
+              name: conic-isv-secrets
+              key: smtp-from
+              optional: true
+        - name: SMTP_TO
+          valueFrom:
+            secretKeyRef:
+              name: conic-isv-secrets
+              key: smtp-to
+              optional: true
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "100m"
+          limits:
+            memory: "512Mi"
+            cpu: "500m"
+        livenessProbe:
+          httpGet:
+            path: /
+            port: 3000
+          initialDelaySeconds: 30
+          periodSeconds: 10
+          timeoutSeconds: 5
+          failureThreshold: 3
+        readinessProbe:
+          httpGet:
+            path: /
+            port: 3000
+          initialDelaySeconds: 10
+          periodSeconds: 5
+          timeoutSeconds: 3
+          failureThreshold: 3
+      imagePullSecrets:
+      - name: gitlab-registry-secret

@@ -1,0 +1,28 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: default
+
+resources:
+  - deployment.yaml
+  - service.yaml
+  - ingress.yaml
+
+commonLabels:
+  app: conic-isv-site
+  managed-by: argocd
+
+patchesStrategicMerge:
+  - |-
+    apiVersion: apps/v1
+    kind: Deployment
+    metadata:
+      name: conic-isv-site
+    spec:
+      selector:
+        matchLabels:
+          app: conic-isv-site
+
+images:
+  - name: registry.gitlab.com/conic-isv/conic-isv-site
+    newTag: latest
