@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <section id="how-it-works" class="overview-block-ptb it-works">
       <div class="container">
@@ -61,7 +61,7 @@
         <h6 class="iq-tw-6 iq-mb-15 iq-mt-25">
           Discover our best ever services.
         </h6>
-        <a href="javascript:void(0)" class="button iq-mt-20">Click Here</a>
+        <a href="/conic-isv/contact-us" class="button iq-mt-20">Contact Us</a>
       </div>
       <div slot="cardMedia" class="col-lg-6 align-self-center">
         <img class="iq-works-img pull-right img-fluid" src="../../assets/images/drive/01.png" alt="drive01">

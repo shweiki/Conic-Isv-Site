@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <section id="team" class="overview-block-ptb white-bg">
     <div class="container">
       <div class="row">
@@ -23,10 +23,10 @@
             </div>
             <div slot="cardOverlay">
               <ul>
-                <li><a href="javascript:void(0)"><i class="fab fa-twitter" /></a></li>
-                <li><a href="javascript:void(0)"><i class="fab fa-facebook" /></a></li>
-                <li><a href="javascript:void(0)"><i class="fab fa-google" /></a></li>
-                <li><a href="javascript:void(0)"><i class="fab fa-github" /></a></li>
+                <li><a href="/conic-isv/contact-us"><i class="fab fa-twitter" /></a></li>
+                <li><a href="/conic-isv/contact-us"><i class="fab fa-facebook" /></a></li>
+                <li><a href="/conic-isv/contact-us"><i class="fab fa-google" /></a></li>
+                <li><a href="/conic-isv/contact-us"><i class="fab fa-github" /></a></li>
               </ul>
             </div>
           </CardStyle8>

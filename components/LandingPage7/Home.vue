@@ -1,4 +1,4 @@
-<template>
+﻿<template>
     <ParallaxStyle1 ids="iq-home" class-names="iq-banner-03 overview-block-pt iq-bg-over iq-over-blue-90 iq-parallax" :bg-image="require('../../assets/images/bg/01.jpg')">
          <div class="container">
             <div class="banner-text">
@@ -6,7 +6,7 @@
                     <div class="col-md-6">
                     <h1 class="text-uppercase iq-font-white iq-tw-3">Provides To Make Better <b class="iq-tw-7">software</b></h1>
                     <p class="iq-font-white iq-pt-15 iq-mb-40">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley,</p>
-                    <a href="javascript:void(0)" class="button bt-black">Download</a>
+                    <a href="/conic-isv/contact-us" class="button bt-black">Contact Us</a>
                     </div>
                     <div class="col-md-6">
                     <div class="iq-banner-video">

@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <ParallaxStyle1 ids="iq-home" :bg-image="bgImage" class-names="iq-banner overview-block-pt iq-bg-over iq-over-blue-90 iq-parallax">
     <div class="container-fluid">
       <div class="banner-text">
@@ -18,7 +18,7 @@
                 <div class="waves wave-3" />
               </div>
             </div>-->
-            <a href="javascript:void(0)" class="button bt-black iq-mt-5">Download</a>
+            <a href="/conic-isv/contact-us" class="button bt-black iq-mt-5">Contact Us</a>
           </div>
           <div class="col-lg-6">
             <img class="banner-img" :src="require('../../assets/images/banner/01.png')" alt="">

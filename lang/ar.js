@@ -73,6 +73,24 @@ export default {
         Desc: 'هل أنت مهتم بإنشاء حلول مخصصة وفق احتياجاتك؟ تواصل معنا اليوم!',
         Btn: 'تواصل معنا'
     },
+    Contact: {
+        Title: 'تواصل معنا',
+        Subtitle: 'يسعدنا التواصل معك. أرسل لنا رسالة!',
+        FormTitle: 'راسلنا',
+        InfoTitle: 'معلومات التواصل',
+        NamePlaceholder: 'الاسم *',
+        EmailPlaceholder: 'البريد الإلكتروني *',
+        PhonePlaceholder: 'رقم الهاتف',
+        MessagePlaceholder: 'رسالتك *',
+        SendBtn: 'إرسال الرسالة',
+        Sending: 'جارٍ الإرسال...',
+        SuccessMsg: 'تم إرسال رسالتك! سنتواصل معك قريباً.',
+        AddressLabel: 'العنوان',
+        PhoneLabel: 'الهاتف',
+        PhoneHours: 'الاثنين – الجمعة 8:00 ص – 8:00 م',
+        EmailLabel: 'البريد الإلكتروني',
+        EmailSupport: 'دعم متواصل 24/7'
+    },
     Footer: {
         PlatformsTitle: 'المنصات',
         MenuTitle: 'القائمة',

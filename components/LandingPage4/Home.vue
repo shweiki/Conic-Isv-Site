@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <ParallaxStyle1 ids="iq-home" :bg-image="bgImage" class-names="iq-banner-07 hero-section  overview-block-pt iq-bg-over iq-over-black-10  iq-parallax">
     <div class="container">
       <div class="banner-text">
@@ -9,7 +9,7 @@
             </h1>
             <p class="iq-pt-15 iq-mb-40">
               Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-            <a href="javascript:void(0)" class="button bt-blue">Download</a>
+            <a href="/conic-isv/contact-us" class="button bt-blue">Contact Us</a>
           </div>
         </div>
       </div>

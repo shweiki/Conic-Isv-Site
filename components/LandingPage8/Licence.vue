@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <SectionStyle6 :colRight="4" :colLeft="8" section-class="overview-block-ptb blue-bg iq-font-white box-mail">
       <div slot="sectionTitle">
@@ -12,8 +12,8 @@
         Lorem Ipsum is simply dummy text of the printing and typesetting industry.
       </template>
       <div slot="sectionFooter">
-        <a href="javascript:void(0)" class="button bt-black iq-mt-10 iq-mr-20">Renew Home</a>
-        <a href="javascript:void(0)" class="button-line-white iq-mt-10">Renew Business</a>
+        <a href="/conic-isv/contact-us" class="button bt-black iq-mt-10 iq-mr-20">Renew Home</a>
+        <a href="/conic-isv/contact-us" class="button-line-white iq-mt-10">Renew Business</a>
       </div>
     </SectionStyle6>
   </div>

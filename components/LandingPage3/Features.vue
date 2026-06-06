@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <AnimateSection ids="great-features" class-name="overview-block-ptb how-works r-mt-40" :animation="false">
       <div slot="sectionImage">
@@ -13,7 +13,7 @@
         <p class="iq-font-15 iq-mb-25">
           Conic has some popular specialities that can make your website look beautiful. Provided with high resolution images.
         </p>
-        <a href="javascript:void(0)" class="button">Click Here</a>
+        <a href="/conic-isv/contact-us" class="button">Contact Us</a>
       </div>
     </AnimateSection>
     <AnimateSection class-name="overview-block-pb how-works r-mt-40 iq-rmt-80" reverse="true" :animation="false">
@@ -29,7 +29,7 @@
         <p class="iq-font-15 iq-mb-25">
           Simply choose the layout that suits your needs, customize the sections, headers, sliders, colors, choose from pre-made useful elements.
         </p>
-        <a href="javascript:void(0)" class="button ">Download</a>
+        <a href="/conic-isv/contact-us" class="button ">Contact Us</a>
       </div>
     </AnimateSection>
 
@@ -46,7 +46,7 @@
         <p class="iq-font-15 iq-mb-25">
           Choose unique elements and customize sections as per your business requirements. We create beautiful and creative designs that makes your website look elegant.
         </p>
-        <a href="javascript:void(0)" class="button">Click Here</a>
+        <a href="/conic-isv/contact-us" class="button">Contact Us</a>
       </div>
     </AnimateSection>
   </div>

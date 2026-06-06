@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <ParallaxStyle1 :bg-image="image" class-names="iq-ptb-100 iq-counter-box iq-bg-over iq-over-blue-90 iq-font-white iq-parallax" ids="counter">
     <div class="container">
       <div class="row">
@@ -54,7 +54,7 @@
             <p class="iq-mt-30">
               It has survived not only five centuries, but also the leap into electronic type setting, Lorem Ipsum is simply dummy text of the printing and typesetting industry.
             </p>
-            <a href="javascript:void(0)" class="button bt-black iq-mt-15 iq-mb-30">Download</a>
+            <a href="/conic-isv/contact-us" class="button bt-black iq-mt-15 iq-mb-30">Contact Us</a>
           </div>
           <div class="col-lg-6">
             <div class="counter-info-img">

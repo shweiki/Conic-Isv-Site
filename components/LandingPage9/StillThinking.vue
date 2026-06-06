@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <ParallaxStyle1 :bg-image="bgImage" class-names="overview-block-ptb  text-center iq-screenshots iq-bg-over iq-over-blue-80">
     <div class="container">
       <div class="row">
@@ -9,7 +9,7 @@
             </h3>
             <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
           </div>
-          <a href="javascript:void(0)" class="button bt-black">Let's Started</a>
+          <a href="/conic-isv/contact-us" class="button bt-black">Let's Started</a>
         </div>
       </div>
     </div>

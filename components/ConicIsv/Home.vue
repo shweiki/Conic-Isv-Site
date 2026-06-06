@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <ParallaxStyle1
     ids="iq-home"
     class-names="iq-banner overview-block-pt iq-bg-over iq-over-blue-90 iq-parallax"
@@ -14,7 +14,7 @@
             <p class="iq-font-white iq-pt-15 iq-mb-40">
               {{ $t('Home.Desc') }}
             </p>
-            <a href="/sofbox-saas/contact-us" class="button bt-black iq-mt-5 ">{{ $t('Home.Btn') }}</a>
+            <a href="/conic-isv/contact-us" class="button bt-black iq-mt-5 ">{{ $t('Home.Btn') }}</a>
           </div>
           <div class="col-lg-6">
             <img class="banner-img wow bounceInDown" data-wow-duration="2s" :src="require('../../assets/images/banner/17.png')" alt="">

@@ -73,6 +73,24 @@ export default {
         Desc: 'Interested in a customized solution for your needs? Contact us today!',
         Btn: 'Contact Us'
     },
+    Contact: {
+        Title: 'Contact Us',
+        Subtitle: "We'd love to hear from you. Send us a message!",
+        FormTitle: 'Get in Touch',
+        InfoTitle: 'Contact Information',
+        NamePlaceholder: 'Name *',
+        EmailPlaceholder: 'Email *',
+        PhonePlaceholder: 'Phone',
+        MessagePlaceholder: 'Message *',
+        SendBtn: 'Send Message',
+        Sending: 'Sending...',
+        SuccessMsg: 'Your message has been sent! We will get back to you soon.',
+        AddressLabel: 'Address',
+        PhoneLabel: 'Phone',
+        PhoneHours: 'Mon–Fri 8:00am – 8:00pm',
+        EmailLabel: 'Email',
+        EmailSupport: '24 × 7 online support'
+    },
     Footer: {
         PlatformsTitle: 'Platforms',
         MenuTitle: 'Menu',

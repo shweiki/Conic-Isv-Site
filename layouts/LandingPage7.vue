@@ -1,8 +1,8 @@
-<template>
+﻿<template>
   <div data-spy="scroll" data-offset="80">
     <Loader />
     <HeaderStyle1 :logo-img="logo" :nav-item-list="navItems" :styled-logo="styleLogo" class-name="header-white p-0">
-      <a href="#" slot="navContent" class="button pull-right">Download</a>
+      <a href="/conic-isv/contact-us" slot="navContent" class="button pull-right">Contact Us</a>
     </HeaderStyle1>
     <nuxt />
   </div>

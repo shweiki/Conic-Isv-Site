@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <!--Contact-->
   <section id="contact" class="overview-block-ptb blue-bg text-center iq-font-white ">
     <div class="container">
@@ -6,7 +6,7 @@
         Get Started Today
       </h2>
       <p>Simply dummy text of the printing and typesetting industry. Lorem Ipsum has been</p>
-      <a href="javascript:void(0)" class="button bt-black iq-mt-10">Let's Started</a>
+      <a href="/conic-isv/contact-us" class="button bt-black iq-mt-10">Let's Started</a>
     </div>
   </section>
   <!--Contact end-->

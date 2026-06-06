@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <!-- Banner -->
   <ParallaxStyle1
     ids="iq-home"
@@ -15,7 +15,7 @@
             <p class="iq-font-white iq-pt-15 iq-mb-20 iq-mlr-100 iq-plr-50">
               Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley,
             </p>
-            <a href="javascript:void(0)" class="button bt-black iq-mt-10 iq-mb-50">Download</a>
+            <a href="/conic-isv/contact-us" class="button bt-black iq-mt-10 iq-mb-50">Contact Us</a>
           </div>
           <div class="col-md-12">
             <iframe class="banner-video" src="https://www.youtube.com/embed/kzyFmrFky7Y?rel=0&amp;showinfo=0&amp;autoplay=1&loop=3&autopause=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen />

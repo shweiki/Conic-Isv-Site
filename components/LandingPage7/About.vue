@@ -1,4 +1,4 @@
-<template>
+﻿<template>
     <div>
         <!-- How it works ? -->
         <section id="how-it-works" class="overview-block-ptb it-works re4-mt-50">
@@ -35,7 +35,7 @@
                 <p class="iq-font-15">Simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
                 <p class="iq-font-15 iq-mt-20">It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
                 <h6 class="iq-tw-6 iq-mt-25">Discover our best ever services.</h6>
-                <a href="javascript:void(0)" class="button iq-mt-10">Click Here</a>
+                <a href="/conic-isv/contact-us" class="button iq-mt-10">Contact Us</a>
             </div>
             <div class="col-lg-6 align-self-center">
                 <img class="iq-works-img" :src="require('../../assets/images/drive/01.png')" alt="drive01">

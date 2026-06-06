@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <BannerStyle1 reverse="true">
     <div slot="media">
       <img :src="require('../../assets/images/bg/17.png')" class="banner-img img-fluid iq-pr-50" alt="">
@@ -9,7 +9,7 @@
         Sofbox
       </h2>
       <p>We are a company boutique for digital transformation and software development that offers state of the art engineering solutions.</p>
-      <a href="javascript:void(0)" class="button bt-black iq-mt-5 ">Download</a>
+      <a href="/conic-isv/contact-us" class="button bt-black iq-mt-5 ">Contact Us</a>
     </div>
   </BannerStyle1>
 </template>

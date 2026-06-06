@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <section id="iq-services" class="iq-counter-box-1 overview-block-ptb it-works re4-mt-50 iq-font-black text-center">
       <div class="container">
@@ -20,11 +20,11 @@
                 {{ feature.title }}
               </h5>
               <p>{{ feature.description }}</p>
-              <a href="javascript:void(0)"><u>{{ feature.buttonLabel }}</u></a>
+              <a href="/conic-isv/contact-us"><u>{{ feature.buttonLabel }}</u></a>
             </div>
           </div>
         </div>
-        <a href="javascript:void(0)" class="button-blue-shadow iq-mt-10">Read More</a>
+        <a href="/conic-isv/contact-us" class="button-blue-shadow iq-mt-10">Read More</a>
       </div>
     </section>
   </div>

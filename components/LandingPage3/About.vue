@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <AnimateSection ids="how-it-works" class-name="overview-block-ptb how-works r-mt-40"  :animation="false">
       <div slot="sectionImage">
@@ -13,7 +13,7 @@
         <p class="iq-font-15 iq-mb-25">
           Conic is a sleek, clean and powerful Saas, Software landing page template. With modern and stunning UI/UX elements.
         </p>
-        <a href="javascript:void(0)" class="button">Click Here</a>
+        <a href="/conic-isv/contact-us" class="button">Contact Us</a>
       </div>
     </AnimateSection>
 
@@ -30,7 +30,7 @@
         <p class="iq-font-15 iq-mb-25">
           You can fully customize the template with ease. Every page is fully responsive and retina ready which makes your creation look good on any device.
         </p>
-        <a href="javascript:void(0)" class="button ">Download</a>
+        <a href="/conic-isv/contact-us" class="button ">Contact Us</a>
       </div>
     </AnimateSection>
   </div>

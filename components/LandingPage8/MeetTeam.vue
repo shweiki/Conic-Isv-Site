@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <SectionStyle id="iq-team" section-class="overview-block-ptb text-center">
       <h3 slot="sectionTitle" class="title iq-tw-7">
@@ -13,7 +13,7 @@
         <Team />
       </div>
       <div slot="sectionFooter">
-        <a href="javascript:void(0)" class="button-blue-shadow iq-mt-40">
+        <a href="/conic-isv/contact-us" class="button-blue-shadow iq-mt-40">
           Here More Team Members
         </a>
       </div>

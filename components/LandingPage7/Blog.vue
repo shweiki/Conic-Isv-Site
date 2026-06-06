@@ -1,4 +1,4 @@
-<template>
+﻿<template>
     <div>
         <!-- Latest Blog Post -->
         <section id="blog" class="overview-block-ptb grey-bg iq-blog blog-section">
@@ -26,7 +26,7 @@
                             </div>
                         </div>
                         <div slot="cardTitle">
-                            <a href="javascript:void(0)">
+                            <a href="/conic-isv/contact-us">
                             <h5 class="iq-tw-7 iq-mb-10">Blogpost With HTML Video</h5>
                             </a>
                         </div>
@@ -35,9 +35,9 @@
                         </div>
                         <div slot="cardFooter">
                             <ul class="list-inline">
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
                             </ul>
                         </div>
                         </CardStyle1>
@@ -48,7 +48,7 @@
                             <img class="img-fluid center-block" :src="require('../../assets/images/blog/01.jpg')" alt="#">
                         </div>
                         <div slot="cardTitle">
-                            <a href="javascript:void(0)">
+                            <a href="/conic-isv/contact-us">
                             <h5 class="iq-tw-7 iq-mb-10">Blogpost With Image</h5>
                             </a>
                         </div>
@@ -57,9 +57,9 @@
                         </div>
                         <div slot="cardFooter">
                             <ul class="list-inline">
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
                             </ul>
                         </div>
                         </CardStyle1>
@@ -72,7 +72,7 @@
                             </div>
                         </div>
                         <div slot="cardTitle">
-                            <a href="javascript:void(0)">
+                            <a href="/conic-isv/contact-us">
                             <h5 class="iq-tw-7 iq-mb-10">Blogpost With Vimeo</h5>
                             </a>
                         </div>
@@ -81,9 +81,9 @@
                         </div>
                         <div slot="cardFooter">
                             <ul class="list-inline">
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
                             </ul>
                         </div>
                         </CardStyle1>
@@ -96,7 +96,7 @@
                             </div>
                         </div>
                         <div slot="cardTitle">
-                            <a href="javascript:void(0)">
+                            <a href="/conic-isv/contact-us">
                             <h5 class="iq-tw-7 iq-mb-10">Blogpost With Youtube</h5>
                             </a>
                         </div>
@@ -105,9 +105,9 @@
                         </div>
                         <div slot="cardFooter">
                             <ul class="list-inline">
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
                             </ul>
                         </div>
                         </CardStyle1>
@@ -125,7 +125,7 @@
                             </div>
                         </div>
                         <div slot="cardTitle">
-                            <a href="javascript:void(0)">
+                            <a href="/conic-isv/contact-us">
                             <h5 class="iq-tw-7 iq-mb-10">Blogpost With Audio</h5>
                             </a>
                         </div>
@@ -134,9 +134,9 @@
                         </div>
                         <div slot="cardFooter">
                             <ul class="list-inline">
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
                             </ul>
                         </div>
                         </CardStyle1>
@@ -147,7 +147,7 @@
                             <img class="img-fluid center-block" :src="require('../../assets/images/blog/02.jpg')" alt="#">
                         </div>
                         <div slot="cardTitle">
-                            <a href="javascript:void(0)">
+                            <a href="/conic-isv/contact-us">
                             <h5 class="iq-tw-7 iq-mb-10">Blogpost With Image</h5>
                             </a>
                         </div>
@@ -156,9 +156,9 @@
                         </div>
                         <div slot="cardFooter">
                             <ul class="list-inline">
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
-                            <li class="list-inline-item"><a href="javascript:void(0)"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-user-circle" aria-hidden="true"></i> Tom Herry</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-calendar" aria-hidden="true"></i> 12 Aug 2017</a></li>
+                            <li class="list-inline-item"><a href="/conic-isv/contact-us"><i class="fa fa-comment" aria-hidden="true"></i> 5</a></li>
                             </ul>
                         </div>
                         </CardStyle1>

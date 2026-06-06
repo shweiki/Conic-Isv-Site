@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <section id="software-features" class="life-work overview-block-ptb how-works">
     <div class="container">
       <div class="row">
@@ -9,7 +9,7 @@
           <p class="">Simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p>
           <p class="">It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
           <h6 class="iq-tw-6 mb-3">Discover our best ever services.</h6>
-          <a href="javascript:void(0)" class="button">Click Here</a>
+          <a href="/conic-isv/contact-us" class="button">Contact Us</a>
         </div>
         <div class="iq-software-demo-1">
           <img class="img-fluid" :src="require('../../assets/images/drive/15.jpg')" alt="drive05">

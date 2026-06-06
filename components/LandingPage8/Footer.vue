@@ -13,7 +13,7 @@
     </template>
     <div slot="sectionFooter">
       <a href="/conic-isv" class="button bt-black iq-mt-10 iq-mr-20">Renew Home</a>
-      <a href="/conic-isv" class="button-line-white iq-mt-10">Re Download</a>
+      <a href="/conic-isv/contact-us" class="button-line-white iq-mt-10">Contact Us</a>
     </div>
   </SectionStyle6>
   <SectionStyle section-class="overview-block-ptb text-center">
@@ -27,7 +27,7 @@
     </p>
     <div slot="sectionFooter">
       <a href="/conic-isv" class="button-blue-shadow iq-mt-20 iq-mr-20">Learn More</a>
-      <a href="/conic-isv" class="button-line-shadow iq-mt-20">Download</a>
+      <a href="/conic-isv/contact-us" class="button-line-shadow iq-mt-20">Contact Us</a>
     </div>
   </SectionStyle>
   <FooterMain class="iq-footer3 iq-ptb-20">

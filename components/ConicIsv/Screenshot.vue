@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <section id="great-screenshots" class="overview-block-ptb iq-tab horizontal blue-bg">
     <div class="container">
       <div class="row">
@@ -38,7 +38,7 @@
                 <div class="col-lg-6  col-md-6 text-left align-self-center">
                   <h3 class="iq-tw-7 iq-font-white">{{ $t('Screenshot.ContentTitle') }}</h3>
                   <p class="iq-mt-30 iq-font-white">{{ $t('Screenshot.ContentDesc') }}</p>
-                  <a href="/sofbox-saas/contact-us" class="button bt-black">{{ $t('Screenshot.Btn') }}</a>
+                  <a href="/conic-isv/contact-us" class="button bt-black">{{ $t('Screenshot.Btn') }}</a>
                 </div>
               </div>
             </div>
@@ -50,7 +50,7 @@
                 <div class="col-lg-6 col-md-6 text-left align-self-center">
                   <h3 class="iq-tw-7 iq-font-white">{{ $t('Screenshot.ContentTitle') }}</h3>
                   <p class="iq-mt-30 iq-font-white">{{ $t('Screenshot.ContentDesc') }}</p>
-                  <a href="/sofbox-saas/contact-us" class="button bt-black">{{ $t('Screenshot.Btn') }}</a>
+                  <a href="/conic-isv/contact-us" class="button bt-black">{{ $t('Screenshot.Btn') }}</a>
                 </div>
               </div>
             </div>
@@ -62,7 +62,7 @@
                 <div class="col-lg-6 col-md-6 text-left align-self-center">
                   <h3 class="iq-tw-7 iq-font-white">{{ $t('Screenshot.ContentTitle') }}</h3>
                   <p class="iq-mt-30 iq-font-white">{{ $t('Screenshot.ContentDesc') }}</p>
-                  <a href="/sofbox-saas/contact-us" class="button bt-black">{{ $t('Screenshot.Btn') }}</a>
+                  <a href="/conic-isv/contact-us" class="button bt-black">{{ $t('Screenshot.Btn') }}</a>
                 </div>
               </div>
             </div>
@@ -74,7 +74,7 @@
                 <div class="col-lg-6 col-md-6 text-left align-self-center">
                   <h3 class="iq-tw-7 iq-font-white">{{ $t('Screenshot.ContentTitle') }}</h3>
                   <p class="iq-mt-30 iq-font-white">{{ $t('Screenshot.ContentDesc') }}</p>
-                  <a href="/sofbox-saas/contact-us" class="button bt-black">{{ $t('Screenshot.Btn') }}</a>
+                  <a href="/conic-isv/contact-us" class="button bt-black">{{ $t('Screenshot.Btn') }}</a>
                 </div>
               </div>
             </div>

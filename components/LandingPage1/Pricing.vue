@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <section id="pricing" class="overview-block-ptb grey-bg iq-price-table">
     <div class="container">
       <div class="row">
@@ -25,7 +25,7 @@
                 <li><s>Customer Support 24/7</s></li>
               </ul>
               <div slot="cardFooter">
-                <a class="button" href="javascript:void(0)">Purchase</a>
+                <a class="button" href="/conic-isv/contact-us">Purchase</a>
               </div>
             </PricingCardStyle2>
           </div>
@@ -44,7 +44,7 @@
               <li>Customer Support 24/7</li>
             </ul>
             <div slot="cardFooter">
-              <a class="button" href="javascript:void(0)">Purchase</a>
+              <a class="button" href="/conic-isv/contact-us">Purchase</a>
             </div>
           </PricingCardStyle2>
         </div>
@@ -62,7 +62,7 @@
               <li>Customer Support 24/7</li>
             </ul>
             <div slot="cardFooter">
-              <a class="button" href="javascript:void(0)">Purchase</a>
+              <a class="button" href="/conic-isv/contact-us">Purchase</a>
             </div>
           </PricingCardStyle2>
         </div>

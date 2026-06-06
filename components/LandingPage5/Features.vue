@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <section id="feature" class="overview-block-ptb how-works">
     <div class="container">
       <div class="row">
@@ -14,7 +14,7 @@
               It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.
             </p>
           </div>
-          <a href="javascript:void(0)" class="button">Click Here</a>
+          <a href="/conic-isv/contact-us" class="button">Contact Us</a>
         </div>
         <div class="col-md-12 col-lg-6">
           <img class="iq-works-img" :src="require('../../assets/images/banner/11.png')" alt="drive01">

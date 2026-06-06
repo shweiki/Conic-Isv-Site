@@ -1,9 +1,9 @@
-<template>
+﻿<template>
   <div data-spy="scroll" data-offset="80">
     <Loader />
     <HeaderStyle1 :logo-img="logo" :nav-item-list="navItems" :styled-logo="styleLogo" class="header-one">
 <!--
-      <a slot="navContent" href="#" class="button bt-black pull-right">Download</a>
+      <a slot="navContent" href="/conic-isv/contact-us" class="button bt-black pull-right">Contact Us</a>
 -->
       <TopbarStyle1 slot="topBar">
         <ul slot="leftLinks">

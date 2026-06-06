@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <section class="overview-block-ptb blue-bg text-center">
     <div class="container">
       <div class="row">
@@ -9,7 +9,7 @@
           <p class="iq-font-white iq-mb-30">
             {{ $t('Overview.Desc') }}
           </p>
-          <a href="/sofbox-saas/contact-us" class="button bt-black">{{ $t('Overview.Btn') }}</a>
+          <a href="/conic-isv/contact-us" class="button bt-black">{{ $t('Overview.Btn') }}</a>
         </div>
       </div>
     </div>

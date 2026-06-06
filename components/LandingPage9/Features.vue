@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <section id="iq-software-features" class="grey-bg bg-full-features">
       <div class="container-fluid no-padding">
@@ -17,7 +17,7 @@
               <p class="iq-font-15">
                 It has survived not only five centuries, but also the leap into electronic type setting.
               </p>
-              <a href="javascript:void(0)" class="button iq-mt-5">Download</a>
+              <a href="/conic-isv/contact-us" class="button iq-mt-5">Contact Us</a>
             </div>
           </div>
         </div>

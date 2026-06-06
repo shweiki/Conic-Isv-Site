@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <AnimateSection ids="how-it-works" class-name="overview-block-ptb how-works" :animation="true">
       <div slot="sectionImage">
@@ -13,7 +13,7 @@
       </div>
       <div slot="sectionBody">
         <p class=" iq-font-15 iq-mb-25">{{ $t('About.S1Body') }}</p>
-        <a href="/sofbox-saas/contact-us" class="button ">{{ $t('About.S1Btn') }}</a>
+        <a href="/conic-isv/contact-us" class="button ">{{ $t('About.S1Btn') }}</a>
       </div>
     </AnimateSection>
     <AnimateSection ids="how-works" class-name="overview-block-ptb how-works r-mt-40" reverse="true" :animation="true">
@@ -29,7 +29,7 @@
       </div>
       <div slot="sectionBody">
         <p class="">{{ $t('About.S2Body') }}</p>
-        <a href="/sofbox-saas/contact-us" class="button  iq-mt-5 ">{{ $t('About.S2Btn') }}</a>
+        <a href="/conic-isv/contact-us" class="button  iq-mt-5 ">{{ $t('About.S2Btn') }}</a>
       </div>
     </AnimateSection>
   </div>

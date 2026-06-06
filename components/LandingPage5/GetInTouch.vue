@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <ParallaxStyle1
     ids="get-in-tech"
     class-names="overview-block-ptb iq-bg-over text-center  iq-over-blue-80 iq-screenshots iq-parallax"
@@ -13,7 +13,7 @@
             </h3>
             <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley,</p>
           </div>
-          <a href="javascript:void(0)" class="button bt-black">Let's Started</a>
+          <a href="/conic-isv/contact-us" class="button bt-black">Let's Started</a>
         </div>
       </div>
     </div>

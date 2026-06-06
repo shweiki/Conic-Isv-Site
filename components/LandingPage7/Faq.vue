@@ -1,4 +1,4 @@
-<template>
+﻿<template>
     <div>
         <section class="overview-block-ptb white-bg iq-asked">
             <div class="container">
@@ -17,7 +17,7 @@
                 <div class="col-md-12 col-lg-6">
                     <div class="iq-accordion">
                     <div class="iq-accordion accordion-active">
-                        <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Ipsum is simply dummy the printing?</a>
+                        <a href="/conic-isv/contact-us" class="accordion-title iq-tw-7 iq-font-grey">Ipsum is simply dummy the printing?</a>
                         <div class="accordion-details">
                         <div class="row">
                             <div class="col-sm-3"><img alt="#" class="img-fluid" :src="require('../../assets/images/blog/01.jpg')"></div>
@@ -26,11 +26,11 @@
                         </div>
                     </div>
                     <div class="iq-accordion">
-                        <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Dummy the printing and type setting?</a>
+                        <a href="/conic-isv/contact-us" class="accordion-title iq-tw-7 iq-font-grey">Dummy the printing and type setting?</a>
                         <div class="accordion-details">It has survived not only five centuries, but also the leap into electronic typesetting. Neque porro quisquam est.</div>
                     </div>
                     <div class="iq-accordion">
-                        <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Standard dummy since the 1500s?</a>
+                        <a href="/conic-isv/contact-us" class="accordion-title iq-tw-7 iq-font-grey">Standard dummy since the 1500s?</a>
                         <div class="accordion-details">
                         <div class="row">
                             <div class="col-sm-9"> It has survived not only five centuries, but also the leap into electronic typesetting. Neque porro quisquam est.</div>
@@ -39,7 +39,7 @@
                         </div>
                     </div>
                     <div class="iq-accordion">
-                        <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">It has survived five centuries?</a>
+                        <a href="/conic-isv/contact-us" class="accordion-title iq-tw-7 iq-font-grey">It has survived five centuries?</a>
                         <div class="accordion-details">It has survived not only five centuries, but also the leap into electronic typesetting. Neque porro quisquam est.</div>
                     </div>
                     </div>

@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <section class="overview-block-ptb white-bg iq-asked">
     <div class="container">
       <div class="row">
@@ -18,7 +18,7 @@
         <div class="col-md-12 col-lg-6">
           <div class="iq-accordion">
             <div class="iq-accordion accordion-active">
-              <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Can conic be used for any business ?</a>
+              <a href="/conic-isv/contact-us" class="accordion-title iq-tw-7 iq-font-grey">Can conic be used for any business ?</a>
               <div class="accordion-details">
                 <div class="row">
                   <div class="col-sm-3">
@@ -31,13 +31,13 @@
               </div>
             </div>
             <div class="iq-accordion">
-              <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Is conic template responsive ?</a>
+              <a href="/conic-isv/contact-us" class="accordion-title iq-tw-7 iq-font-grey">Is conic template responsive ?</a>
               <div class="accordion-details">
                 Yes. Every page is fully responsive and retina ready, which makes your creation look good on any device.
               </div>
             </div>
             <div class="iq-accordion">
-              <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Can we change the color scheme ?</a>
+              <a href="/conic-isv/contact-us" class="accordion-title iq-tw-7 iq-font-grey">Can we change the color scheme ?</a>
               <div class="accordion-details">
                 <div class="row">
                   <div class="col-sm-9">
@@ -50,7 +50,7 @@
               </div>
             </div>
             <div class="iq-accordion">
-              <a href="javascript:void(0)" class="accordion-title iq-tw-7 iq-font-grey">Are the sections customizable ?</a>
+              <a href="/conic-isv/contact-us" class="accordion-title iq-tw-7 iq-font-grey">Are the sections customizable ?</a>
               <div class="accordion-details">
                 Yes. You can choose the layout and change the sections as per your needs. You can also choose pre-made useful elements.
               </div>

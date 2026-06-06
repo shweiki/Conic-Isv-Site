@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <section id="iq-home" class="iq-banner-02 style-1 overview-block-pt iq-bg-over iq-over-Gradient-top">
       <div class="container">
@@ -11,8 +11,8 @@
               <p class="iq-font-dark iq-pt-15 iq-mb-20 iq-plr-100 iq-mlr-100">
                 Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's.
               </p>
-              <a href="javascript:void(0)" class="button-blue-shadow iq-mt-10 iq-mr-30">Sign up For 30 day Trial</a>
-              <a href="javascript:void(0)" class="button-line-shadow iq-mt-10">Buy Now license Here</a>
+              <a href="/conic-isv/contact-us" class="button-blue-shadow iq-mt-10 iq-mr-30">Sign up For 30 day Trial</a>
+              <a href="/conic-isv/contact-us" class="button-line-shadow iq-mt-10">Buy Now license Here</a>
             </div>
             <div class="col-md-12">
               <img :src="require('../../assets/images/banner/12.png')" class="banner-img img-fluid center-block iq-mt-60" alt="">
