@@ -13,7 +13,7 @@
       </div>
       <div class="row">
         <div class="col-lg-7 col-md-12">
-          <img :src="require('../../assets/images/drive/iPad-Mockup.png')" class="img-fluid" alt="#">
+          <img :src="require('../../assets/images/drive/iPad-Mockup.png')" class="img-fluid" alt="Conic ISV POS system on iPad">
         </div>
         <div class="col-lg-5 col-md-12 left-img">
           <div class="media service-box">
@@ -31,12 +31,13 @@
             </div>
           </div>
           <div class="media service-box">
-            <i aria-hidden="true" class="ion-android-phone-portrait" style="margin-right: 25px; margin-left: 13px;" />
+            <i aria-hidden="true" class="ion-android-phone-portrait" />
             <div class="media-body">
               <h5 class="iq-tw-7 mt-0">{{ $t('OurService.S3Title') }}</h5>
               {{ $t('OurService.S3Text') }}
             </div>
           </div>
+          <a href="/conic-isv/contact-us" class="button iq-mt-20">{{ $t('Overview.Btn') }}</a>
         </div>
       </div>
     </div>

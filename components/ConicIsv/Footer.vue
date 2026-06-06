@@ -35,7 +35,7 @@
         </div>
         <div class="col-auto">
           <div class="iq-copyright iq-ml-10">
-            © 2021 <a href="/conic-isv">Conic-isv</a> {{ $t('Footer.Rights') }}
+            © {{ new Date().getFullYear() }} <a href="/conic-isv">Conic ISV</a> {{ $t('Footer.Rights') }}
           </div>
         </div>
       </div>

@@ -10,15 +10,13 @@
             <p>{{ $t('FancyCards.Desc') }}</p>
           </div>
         </div>
-        <div class="container">
-          <div class="row">
-            <div v-for="(option,index) in cardData" :key="index" class="col-sm-12 col-lg-3 col-md-6">
-              <FancyCard
-                :icon="option.icon"
-                :title="option.title"
-                :text="option.text"
-              />
-            </div>
+        <div class="row">
+          <div v-for="(option,index) in cardData" :key="index" class="col-sm-12 col-lg-3 col-md-6">
+            <FancyCard
+              :icon="option.icon"
+              :title="option.title"
+              :text="option.text"
+            />
           </div>
         </div>
       </div>

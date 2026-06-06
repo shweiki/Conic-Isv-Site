@@ -1,5 +1,6 @@
 <template>
   <div data-spy="scroll" data-offset="80">
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5JVTJ5" height="0" width="0" style="display:none;visibility:hidden" /></noscript>
     <Loader />
     <HeaderStyle1 :logo-img="logo" :nav-item-list="navItems" :styled-logo="styleLogo">
       <a slot="navContent" class="button bt-black pull-right">

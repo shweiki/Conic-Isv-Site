@@ -1,8 +1,4 @@
-﻿<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5JVTJ5"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-<template>
+﻿<template>
   <div>
     <Home />
     <div class="main-content">
@@ -15,7 +11,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <Overview />
       <Footer />
     </div>
-    <ColorCustomizer />
     <ScrollTop />
   </div>
 </template>
@@ -27,7 +22,6 @@ import About from "../../components/ConicIsv/About";
 import FancyCards from "../../components/ConicIsv/FancyCards";
 import OurService from "../../components/ConicIsv/OurService";
 import ScreenShot from "../../components/ConicIsv/Screenshot";
-import AboutApp from "../../components/ConicIsv/AboutApp";
 import Clients from "../../components/ConicIsv/Clients";
 import Overview from "../../components/ConicIsv/Overview";
 import Footer from "../../components/ConicIsv/Footer";
@@ -57,7 +51,6 @@ export default {
     About,
     OurService,
     ScreenShot,
-    AboutApp,
     Clients,
     Blog,
     Overview,

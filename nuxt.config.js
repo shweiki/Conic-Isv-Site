@@ -17,12 +17,14 @@ export default {
             { hid: 'og:title', property: 'og:title', content: 'Conic ISV | Enterprise Point of Sale Solutions' },
             { hid: 'og:description', property: 'og:description', content: 'Conic ISV delivers enterprise-grade Point of Sale solutions — customized POS systems for businesses in Jordan and the Middle East.' },
             { hid: 'og:type', property: 'og:type', content: 'website' },
-            { hid: 'og:url', property: 'og:url', content: 'https://conic-isv.com/conic-isv' }
+            { hid: 'og:url', property: 'og:url', content: 'https://conic-isv.com/conic-isv' },
+        { hid: 'og:image', property: 'og:image', content: 'https://conic-isv.com/icon.png' },
+        { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
+        { hid: 'twitter:title', name: 'twitter:title', content: 'Conic ISV | Enterprise Point of Sale Solutions' },
+        { hid: 'twitter:description', name: 'twitter:description', content: 'Conic ISV delivers enterprise-grade Point of Sale solutions — customized POS systems for businesses in Jordan and the Middle East.' },
+        { hid: 'twitter:image', name: 'twitter:image', content: 'https://conic-isv.com/icon.png' }
         ],
-        link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
-        scripts: [{
-            src: '~/components/test.js'
-        }]
+        link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }]
     },
     /*
      ** Customize the progress-bar color
@@ -36,7 +38,6 @@ export default {
         { src: '@fortawesome/fontawesome-free/css/all.min.css', lang: 'css' },
         { src: 'animate.css/animate.min.css', lang: 'css' },
         { src: '~assets/app/app.css', lang: 'css' },
-        { src: 'animate.css/animate.min.css', lang: 'css' },
         { src: '~assets/css/owl.carousel.min.css', lang: 'css' },
         { src: 'owl.carousel/dist/assets/owl.theme.default.css', lang: 'css' }
     ],

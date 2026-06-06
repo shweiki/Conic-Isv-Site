@@ -104,10 +104,9 @@
                   </div>
                 </div>
                 <div class="iq-mt-20">
-                  <a href="/conic-isv" class="iq-mr-15 iq-font-blue" style="font-size: 20px;"><i class="fab fa-facebook-f" /></a>
-                  <a href="/conic-isv" class="iq-mr-15 iq-font-blue" style="font-size: 20px;"><i class="fab fa-twitter" /></a>
-                  <a href="/conic-isv" class="iq-mr-15 iq-font-blue" style="font-size: 20px;"><i class="fab fa-linkedin" /></a>
-                  <a href="/conic-isv" class="iq-mr-15 iq-font-blue" style="font-size: 20px;"><i class="fab fa-instagram" /></a>
+                  <a href="https://wa.me/962779502553" target="_blank" rel="noopener noreferrer" class="iq-mr-15 iq-font-blue" style="font-size: 20px;" aria-label="WhatsApp"><i class="fab fa-whatsapp" /></a>
+                  <a href="https://linkedin.com/company/conic-isv" target="_blank" rel="noopener noreferrer" class="iq-mr-15 iq-font-blue" style="font-size: 20px;" aria-label="LinkedIn"><i class="fab fa-linkedin" /></a>
+                  <a href="mailto:support@conic-isv.com" class="iq-mr-15 iq-font-blue" style="font-size: 20px;" aria-label="Email"><i class="fas fa-envelope" /></a>
                 </div>
               </div>
             </div>
@@ -127,6 +126,17 @@ import Footer from '../../components/ConicIsv/Footer'
 export default {
   name: 'ContactUs',
   layout: 'ConicIsv',
+  head () {
+    return {
+      title: 'Contact Us | Conic ISV',
+      meta: [
+        { hid: 'description', name: 'description', content: 'Get in touch with Conic ISV. Send us a message, call us, or visit us in Amman, Jordan.' },
+        { hid: 'og:title', property: 'og:title', content: 'Contact Us | Conic ISV' },
+        { hid: 'og:description', property: 'og:description', content: 'Get in touch with Conic ISV. Send us a message, call us, or visit us in Amman, Jordan.' },
+        { hid: 'og:url', property: 'og:url', content: 'https://conic-isv.com/conic-isv/contact-us' }
+      ]
+    }
+  },
   components: { Footer },
   data () {
     return {

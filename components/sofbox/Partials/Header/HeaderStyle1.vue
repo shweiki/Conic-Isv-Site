@@ -6,8 +6,8 @@
       <div class="row">
         <div class="col-sm-12">
           <nav class="navbar navbar-expand-lg navbar-light">
-            <a class="navbar-brand" href="#">
-              <img :id="styledLogo ? 'logo_img' : ''" class="img-fluid" :src="logoImg" alt="#">
+            <a class="navbar-brand" href="/conic-isv">
+              <img :id="styledLogo ? 'logo_img' : ''" class="img-fluid" :src="logoImg" alt="Conic ISV logo">
             </a>
             <button
               class="navbar-toggler"
@@ -69,14 +69,13 @@ export default {
     this.$root.$on('bv::scrollspy::activate', this.onActivate)
   },
   methods: {
-    onActivate (target) {
-      console.log('Received event: "bv::scrollspy::activate" for target ', target)
-    },
+    onActivate () {},
     jumpTo (href) {
       if (!href || !href.startsWith('#')) { return }
       const target = $(href)
       if (!target.length) { return }
       $('html, body').stop().animate({ scrollTop: target.offset().top }, 1500)
+      $('#navbarSupportedContent').collapse('hide')
     }
   }
 }
