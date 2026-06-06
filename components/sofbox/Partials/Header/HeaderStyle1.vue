@@ -24,7 +24,7 @@
               <ul class="navbar-nav mr-auto w-100 justify-content-end menu">
                 <li v-for="(option,index) in navItemList" :key="index" class="nav-item menu-item">
                   <a class="nav-link" :class="option.active !== undefined && option.active ? ' active ' : ''" :href="option.href" @click="jumpTo(option.href)">
-                    {{ $t(`Menu.${option.title}`)}}
+                    {{ $te(`Menu.${option.title}`) ? $t(`Menu.${option.title}`) : option.title }}
                     <i v-if="option.children" class="" aria-hidden="true" />
                   </a>
                   <ul v-if="option.children" class="sub-menu" style="display: none;">
@@ -73,9 +73,10 @@ export default {
       console.log('Received event: "bv::scrollspy::activate" for target ', target)
     },
     jumpTo (href) {
-      $('html, body').stop().animate({
-        scrollTop: $(href).offset().top
-      }, 1500)
+      if (!href || !href.startsWith('#')) { return }
+      const target = $(href)
+      if (!target.length) { return }
+      $('html, body').stop().animate({ scrollTop: target.offset().top }, 1500)
     }
   }
 }

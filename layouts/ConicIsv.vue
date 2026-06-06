@@ -16,7 +16,6 @@
   </div>
 </template>
 <script>
-import { menu } from '../config/constant.js'
 import logoImg from '../assets/images/logo.png'
 export default {
   name: 'ConicIsv',
@@ -37,11 +36,11 @@ export default {
           { href: '#great-screenshots', title: 'Products' },
           { href: '#software-features', title: 'Services' },
           { href: '#how-it-works', title: 'AboutUs' },
-          { href: '#iq-home', title: 'Home', active: true, children: true, child: menu }
+          { href: '#iq-home', title: 'Home', active: true }
         ]
       }
       return [
-        { href: '#iq-home', title: 'Home', active: true, children: true, child: menu },
+        { href: '#iq-home', title: 'Home', active: true },
         { href: '#how-it-works', title: 'AboutUs' },
         { href: '#software-features', title: 'Services' },
         { href: '#great-screenshots', title: 'Products' },

@@ -58,28 +58,28 @@ export default {
         { icon: true, iconClass: 'ion-ios-email-outline', text: 'hello@conic-isv.com' }
       ],
       footerPlatform: [{ section: [
-        { href: '/conic-isv', title: 'Linux' },
-        { href: '/conic-isv', title: 'Windows' },
-        { href: '/conic-isv', title: 'Web' },
-        { href: '/conic-isv', title: 'Android' }
+        { href: '/conic-isv/contact-us', title: 'Linux' },
+        { href: '/conic-isv/contact-us', title: 'Windows' },
+        { href: '/conic-isv/contact-us', title: 'Web' },
+        { href: '/conic-isv/contact-us', title: 'Android' }
       ]}],
       footerHome: [{ section: [
-        { href: '/', title: 'Home' },
-        { href: '/conic-isv', title: 'About us' },
-        { href: '/conic-isv', title: 'Our team' },
+        { href: '/conic-isv', title: 'Home' },
+        { href: '/about-us', title: 'About us' },
+        { href: '/team', title: 'Our team' },
         { href: '/conic-isv', title: 'Portfolio' }
       ]}],
       footerCommunity: [{ section: [
-        { href: '/conic-isv', title: 'Knowledge' },
-        { href: '/conic-isv', title: 'Developers' },
-        { href: '/conic-isv', title: 'FAQ' },
-        { href: '/conic-isv', title: 'Forum' }
+        { href: '/conic-isv/contact-us', title: 'Knowledge' },
+        { href: '/conic-isv/contact-us', title: 'Developers' },
+        { href: '/faq', title: 'FAQ' },
+        { href: '/conic-isv/contact-us', title: 'Forum' }
       ]}],
       footerCompany: [{ section: [
-        { href: '/conic-isv', title: 'About' },
-        { href: '/conic-isv', title: 'Blog' },
-        { href: '/conic-isv', title: 'Press' },
-        { href: '/conic-isv', title: 'Careers' }
+        { href: '/about-us', title: 'About' },
+        { href: '/blog', title: 'Blog' },
+        { href: '/conic-isv/contact-us', title: 'Press' },
+        { href: '/careers', title: 'Careers' }
       ]}]
     }
   }

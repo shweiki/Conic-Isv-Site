@@ -4,7 +4,17 @@ export default {
         Products: 'Products',
         Services: 'Services',
         AboutUs: 'About Us',
-        Home: 'Home'
+        Home: 'Home',
+        About: 'About',
+        Service: 'Service',
+        Pricing: 'Pricing',
+        Team: 'Team',
+        Blog: 'Blog',
+        Features: 'Features',
+        Feature: 'Feature',
+        Testimonial: 'Testimonial',
+        Counter: 'Counter',
+        Faq: 'FAQ'
     },
     Home: {
         TitlePre: 'We are building',

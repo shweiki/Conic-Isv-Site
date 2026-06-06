@@ -4,7 +4,17 @@ export default {
         Products: 'منتجاتنا',
         Services: 'خدماتنا',
         AboutUs: 'من نحن',
-        Home: 'الصفحة الرئيسية'
+        Home: 'الصفحة الرئيسية',
+        About: 'من نحن',
+        Service: 'الخدمة',
+        Pricing: 'الأسعار',
+        Team: 'الفريق',
+        Blog: 'المدونة',
+        Features: 'المميزات',
+        Feature: 'الميزة',
+        Testimonial: 'آراء العملاء',
+        Counter: 'الأرقام',
+        Faq: 'الأسئلة الشائعة'
     },
     Home: {
         TitlePre: 'نبني',
