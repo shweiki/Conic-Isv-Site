@@ -386,9 +386,6 @@ export const sofbox = {
     $('.nav-link').click(function (event) {
       event.preventDefault()
     })
-    $('[data-spy="scroll"]').each(function () {
-      $(this).scrollspy('refresh')
-    })
   },
 
   wowInit () {
