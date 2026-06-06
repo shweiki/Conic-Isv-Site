@@ -24,5 +24,5 @@ patchesStrategicMerge:
           app: conic-isv-site
 
 images:
-  - name: registry.gitlab.com/conic-isv/conic-isv-site
+  - name: registry.gitlab.com/shweiki/conic-isv-site
     newTag: latest

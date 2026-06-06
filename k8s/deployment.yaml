@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: conic-isv-site
-        image: registry.gitlab.com/conic-isv/conic-isv-site:latest
+        image: registry.gitlab.com/shweiki/conic-isv-site:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 3000
