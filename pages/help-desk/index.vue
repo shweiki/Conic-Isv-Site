@@ -18,38 +18,38 @@
       <template v-slot:menu>
         <ul>
           <li>
-            <a class="text-white" href="javascript:void(0)">About Us</a>
+            <a class="text-white" href="/conic-isv">About Us</a>
           </li>
           <li>
-            <a class="text-white" href="javascript:void(0)">Theme</a>
+            <a class="text-white" href="/conic-isv">Theme</a>
           </li>
           <li>
-            <a class="text-white" href="javascript:void(0)">Features</a>
+            <a class="text-white" href="/conic-isv">Features</a>
           </li>
           <li>
-            <a class="text-white" href="javascript:void(0)">Pricing</a>
+            <a class="text-white" href="/conic-isv">Pricing</a>
           </li>
           <li>
-            <a class="text-white" href="javascript:void(0)">Blog</a>
+            <a class="text-white" href="/conic-isv">Blog</a>
           </li>
         </ul>
       </template>
       <template v-slot:aboutus>
         <ul>
           <li>
-            <a class="text-white" href="javascript:void(0)">About Sofbox</a>
+            <a class="text-white" href="/conic-isv">About Sofbox</a>
           </li>
           <li>
-            <a class="text-white" href="javascript:void(0)">Roadmap</a>
+            <a class="text-white" href="/conic-isv">Roadmap</a>
           </li>
           <li>
-            <a class="text-white" href="javascript:void(0)">How it Work</a>
+            <a class="text-white" href="/conic-isv">How it Work</a>
           </li>
           <li>
-            <a class="text-white" href="javascript:void(0)">Team</a>
+            <a class="text-white" href="/conic-isv">Team</a>
           </li>
           <li>
-            <a class="text-white" href="javascript:void(0)">News</a>
+            <a class="text-white" href="/conic-isv">News</a>
           </li>
         </ul>
       </template>

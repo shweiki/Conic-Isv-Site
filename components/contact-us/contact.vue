@@ -15,7 +15,7 @@
                   Address
                 </h5>
                 <p class="mb-0">
-                 Aqabah - th8  - almarsa complex F2
+                 Jordan - Amman
                 </p>
               </div>
             </div>
@@ -34,7 +34,7 @@
                   Phone
                 </h5>
                 <p class="mb-0">
-                  +962788675843
+                  +962779502553
                 </p>
               </div>
             </div>

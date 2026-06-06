@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <footer>
     <ParallaxStyle1
       :bg-image="require('../../assets/images/bg/01.jpg')"
@@ -32,7 +32,7 @@
                   autocomplete="new-password"
                 />
               </div>
-              <a class="button bt-black iq-ml-25" href="javascript:void(0)">subscribe</a>
+              <a class="button bt-black iq-ml-25" href="/conic-isv">subscribe</a>
             </form>
           </div>
         </div>
@@ -40,9 +40,9 @@
     </ParallaxStyle1>
     <Contact />
     <FooterStyle3>
-      <template slot="address">1234 North Avenue Luke Lane, South Bend, IN 360001</template>
+      <template slot="address">Jordan - Amman</template>
       <template slot="phone">
-        +962788675843
+        +962779502553
         <br />Mon-Fri 8:00am - 8:00pm
         <br />
       </template>
@@ -53,22 +53,22 @@
       </template>
       <ul slot="links">
         <li>
-          <a href="javascript:void(0)">
+          <a href="/conic-isv">
             <i class="fab fa-twitter"></i>
           </a>
         </li>
         <li>
-          <a href="javascript:void(0)">
+          <a href="/conic-isv">
             <i class="fab fa-facebook"></i>
           </a>
         </li>
         <li>
-          <a href="javascript:void(0)">
+          <a href="/conic-isv">
             <i class="fab fa-google"></i>
           </a>
         </li>
         <li>
-          <a href="javascript:void(0)">
+          <a href="/conic-isv">
             <i class="fab fa-github"></i>
           </a>
         </li>

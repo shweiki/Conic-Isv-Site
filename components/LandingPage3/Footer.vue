@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <FooterMain footer-class="iq-footerr iq-pt-40 iq-pb-20">
     <div slot="footerContent">
       <div class="row">
@@ -26,10 +26,10 @@
               <img id="logo_img" class="img-fluid logo_img" :src="require('../../assets/images/color-customizer/color-1.png')" alt="#">
             </li>
             <li class="d-inline-block iq-mr-10">
-              <a href="javascript:void(0)">Term and Condition</a>
+              <a href="/conic-isv">Term and Condition</a>
             </li>
             <li class="d-inline-block">
-              <a href="javascript:void(0)"> Privacy Policy</a>
+              <a href="/conic-isv"> Privacy Policy</a>
             </li>
           </ul>
         </div>
@@ -57,13 +57,13 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-location-outline',
-          text: 'Aqabah - th8  - almarsa complex F2'
+          text: 'Jordan - Amman'
         },
 
         {
           icon: true,
           iconClass: 'ion-ios-telephone-outline',
-          text: '+962788675843'
+          text: '+962779502553'
         },
 
         {
@@ -77,19 +77,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Linux'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Windows'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Web'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Android'
             }
           ]
@@ -100,19 +100,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Home'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'About us'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Our team'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Portfolio'
             }
           ]
@@ -124,19 +124,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Knowledge'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Developers'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'FAQ'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Forum'
             }
           ]
@@ -147,19 +147,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'About'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Blog'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Press'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Careers'
             }
           ]

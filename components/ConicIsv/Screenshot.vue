@@ -44,7 +44,7 @@
                   <p class="iq-mt-30 iq-font-white">
                     The template can be fully customizable with ease. Clean code which can be understood. Simply choose the layout that suits your needs, customize the sections, headers, sliders, colors, choose from pre-made useful elements.
                   </p>
-                  <a href="javascript:void(0)" class="button bt-black">Let's Started</a>
+                  <a href="/sofbox-saas/contact-us" class="button bt-black">Let's Started</a>
                 </div>
               </div>
             </div>
@@ -60,7 +60,7 @@
                   <p class="iq-mt-30 iq-font-white">
                     The template can be fully customizable with ease. Clean code which can be understood. Simply choose the layout that suits your needs, customize the sections, headers, sliders, colors, choose from pre-made useful elements.
                   </p>
-                  <a href="javascript:void(0)" class="button bt-black">Let's Started</a>
+                  <a href="/sofbox-saas/contact-us" class="button bt-black">Let's Started</a>
                 </div>
               </div>
             </div>
@@ -76,7 +76,7 @@
                   <p class="iq-mt-30 iq-font-white">
                     The template can be fully customizable with ease. Clean code which can be understood. Simply choose the layout that suits your needs, customize the sections, headers, sliders, colors, choose from pre-made useful elements.
                   </p>
-                  <a href="javascript:void(0)" class="button bt-black">Let's Started</a>
+                  <a href="/sofbox-saas/contact-us" class="button bt-black">Let's Started</a>
                 </div>
               </div>
             </div>
@@ -95,7 +95,7 @@
                   <p class="iq-mt-30 iq-font-white">
                     The template can be fully customizable with ease. Clean code which can be understood. Simply choose the layout that suits your needs, customize the sections, headers, sliders, colors, choose from pre-made useful elements.
                   </p>
-                  <a href="javascript:void(0)" class="button bt-black">Let's Started</a>
+                  <a href="/sofbox-saas/contact-us" class="button bt-black">Let's Started</a>
                 </div>
               </div>
             </div>
@@ -114,7 +114,7 @@
                   <p class="iq-mt-30 iq-font-white">
                     The template can be fully customizable with ease. Clean code which can be understood. Simply choose the layout that suits your needs, customize the sections, headers, sliders, colors, choose from pre-made useful elements.
                   </p>
-                  <a href="javascript:void(0)" class="button bt-black">Let's Started</a>
+                  <a href="/sofbox-saas/contact-us" class="button bt-black">Let's Started</a>
                 </div>
               </div>
             </div>
@@ -133,7 +133,7 @@
                   <p class="iq-mt-30 iq-font-white">
                     The template can be fully customizable with ease. Clean code which can be understood. Simply choose the layout that suits your needs, customize the sections, headers, sliders, colors, choose from pre-made useful elements.
                   </p>
-                  <a href="javascript:void(0)" class="button bt-black">Let's Started</a>
+                  <a href="/sofbox-saas/contact-us" class="button bt-black">Let's Started</a>
                 </div>
               </div>
             </div>

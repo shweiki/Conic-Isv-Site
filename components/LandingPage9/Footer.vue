@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <FooterMain class="iq-footer3 iq-ptb-20">
     <div slot="footerContent">
       <div class="row">
@@ -24,10 +24,10 @@
         <div class="col-lg-6 col-md-5 col-sm-12">
           <ul class="link">
             <li class="d-inline-block iq-mr-20">
-              <a href="javascript:void(0)">Term and Condition</a>
+              <a href="/conic-isv">Term and Condition</a>
             </li>
             <li class="d-inline-block">
-              <a href="javascript:void(0)"> Privacy Policy</a>
+              <a href="/conic-isv"> Privacy Policy</a>
             </li>
           </ul>
         </div>
@@ -58,12 +58,12 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-location-outline',
-          text: 'Aqabah - th8  - almarsa complex F2'
+          text: 'Jordan - Amman'
         },
         {
           icon: true,
           iconClass: 'ion-ios-telephone-outline',
-          text: '+962788675843'
+          text: '+962779502553'
         },
         {
           icon: true,
@@ -75,19 +75,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Home'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'About us'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Our team'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Portfolio'
             }
           ]
@@ -95,19 +95,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'FAQs'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Blog'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Our services'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/sofbox-saas/contact-us',
               title: 'Contact us'
             }
           ]
@@ -130,10 +130,10 @@ export default {
       ],
 
       socialNavItems: [
-        { href: 'javascript:void(0)', icon: '<i class="fab fa-twitter"></i>' },
-        { href: 'javascript:void(0)', icon: '<i class="fab fa-facebook-f"></i>' },
-        { href: 'javascript:void(0)', icon: '<i class="fab fa-google"></i>' },
-        { href: 'javascript:void(0)', icon: '<i class="fab fa-github"></i>' }
+        { href: '/conic-isv', icon: '<i class="fab fa-twitter"></i>' },
+        { href: '/conic-isv', icon: '<i class="fab fa-facebook-f"></i>' },
+        { href: '/conic-isv', icon: '<i class="fab fa-google"></i>' },
+        { href: '/conic-isv', icon: '<i class="fab fa-github"></i>' }
       ]
     }
   }

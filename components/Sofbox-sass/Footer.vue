@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <FooterMain footer-class="iq-footer">
     <template v-slot:footerContent>
       <div class="row">
@@ -13,7 +13,7 @@
                 >
                   <ul class="social-links">
                     <li v-for="(option,index) in socialNavItems" :key="index" class="list-inline">
-                      <a href="javascript:void(0)"><i :class="option.class" /></a>
+                      <a href="/conic-isv"><i :class="option.class" /></a>
                     </li>
                   </ul>
                 </FooterLogo>
@@ -74,12 +74,12 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-location-outline',
-          text: 'Aqabah - th8  - almarsa complex F2'
+          text: 'Jordan - Amman'
         },
         {
           icon: true,
           iconClass: 'ion-ios-telephone-outline',
-          text: '+962788675843'
+          text: '+962779502553'
         },
         {
           icon: true,
@@ -91,19 +91,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Home'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'About us'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Our team'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Portfolio'
             }
           ]
@@ -111,19 +111,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'FAQs'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Blog'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Our services'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/sofbox-saas/contact-us',
               title: 'Contact us'
             }
           ]

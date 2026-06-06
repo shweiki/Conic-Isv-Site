@@ -1,4 +1,4 @@
-<!-- Google Tag Manager (noscript) -->
+﻿<!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5JVTJ5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
@@ -36,22 +36,19 @@ import Blog from "../../components/ConicIsv/Blog";
 export default {
   layout: "ConicIsv",
   head: {
-    title: "Meta page 2",
+    title: "Conic ISV | Enterprise Point of Sale Solutions",
     meta: [
       { charset: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      {
-        hid: "conic isv home",
-        name: "conic isv home page",
-        content: "Conic pos software costumized point of sale systems",
-      },
+      { hid: "description", name: "description", content: "Conic ISV delivers enterprise-grade Point of Sale solutions — customized POS systems for businesses in Jordan and the Middle East." },
+      { hid: "og:title", property: "og:title", content: "Conic ISV | Enterprise Point of Sale Solutions" },
+      { hid: "og:description", property: "og:description", content: "Conic ISV delivers enterprise-grade Point of Sale solutions — customized POS systems for businesses in Jordan and the Middle East." },
+      { hid: "og:type", property: "og:type", content: "website" },
+      { hid: "og:url", property: "og:url", content: "https://conic-isv.com/conic-isv" },
     ],
     link: [
-      { rel: "icon", type: "image\u002Fx-icon", href: "\u002Ffavicon.ico" },
+      { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
     ],
-    scripts: [],
-    style: [],
-    script: [],
   },
 
   components: {
@@ -77,3 +74,4 @@ export default {
   },
 };
 </script>
+

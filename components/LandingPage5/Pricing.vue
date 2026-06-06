@@ -35,7 +35,7 @@
                   </li>
                 </ul>
                 <span slot="cardPrice" class="pricing-price">Free</span>
-                <a slot="cardButton" class="iq-mt-40 button" href="javascript:void(0)">Purchase</a>
+                <a slot="cardButton" class="iq-mt-40 button" href="/conic-isv">Purchase</a>
               </div>
             </PricingCardStyle4>
           </div>
@@ -58,7 +58,7 @@
                   <span class="pricing-price">$150</span>
                 </div>
                 <div slot="cardButton">
-                  <a class="iq-mt-40 button" href="javascript:void(0)">Purchase</a>
+                  <a class="iq-mt-40 button" href="/conic-isv">Purchase</a>
                 </div>
               </div>
             </PricingCardStyle4>
@@ -80,7 +80,7 @@
                 </ul>
                 <div slot="cardPrice">
                   <span class="pricing-price">$400</span>
-                  <a class="iq-mt-40 button" href="javascript:void(0)">Purchase</a>
+                  <a class="iq-mt-40 button" href="/conic-isv">Purchase</a>
                 </div>
               </div>
             </PricingCardStyle4>

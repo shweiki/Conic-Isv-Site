@@ -1,4 +1,4 @@
-
+﻿
 <template>
 <div>
   <SectionStyle6 :full-width="true" :reverse="true" section-class="blue-bg iq-ptb-40 get-feature iq-font-white iq-mt-30">
@@ -12,8 +12,8 @@
       Lorem Ipsum is simply dummy text of the printing and typesetting industry.
     </template>
     <div slot="sectionFooter">
-      <a href="javascript:void(0)" class="button bt-black iq-mt-10 iq-mr-20">Renew Home</a>
-      <a href="javascript:void(0)" class="button-line-white iq-mt-10">Re Download</a>
+      <a href="/conic-isv" class="button bt-black iq-mt-10 iq-mr-20">Renew Home</a>
+      <a href="/conic-isv" class="button-line-white iq-mt-10">Re Download</a>
     </div>
   </SectionStyle6>
   <SectionStyle section-class="overview-block-ptb text-center">
@@ -26,8 +26,8 @@
       Lorem Ipsum is simply dummy text of the printing and typesetting industry.
     </p>
     <div slot="sectionFooter">
-      <a href="javascript:void(0)" class="button-blue-shadow iq-mt-20 iq-mr-20">Learn More</a>
-      <a href="javascript:void(0)" class="button-line-shadow iq-mt-20">Download</a>
+      <a href="/conic-isv" class="button-blue-shadow iq-mt-20 iq-mr-20">Learn More</a>
+      <a href="/conic-isv" class="button-line-shadow iq-mt-20">Download</a>
     </div>
   </SectionStyle>
   <FooterMain class="iq-footer3 iq-ptb-20">
@@ -88,12 +88,12 @@ export default {
         {
           icon: true,
           iconClass: 'ion-ios-location-outline',
-          text: 'Aqabah - th8  - almarsa complex F2'
+          text: 'Jordan - Amman'
         },
         {
           icon: true,
           iconClass: 'ion-ios-telephone-outline',
-          text: '+962788675843'
+          text: '+962779502553'
         },
         {
           icon: true,
@@ -105,19 +105,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Home'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'About us'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Our team'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Portfolio'
             }
           ]
@@ -125,19 +125,19 @@ export default {
         {
           section: [
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'FAQs'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Blog'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/conic-isv',
               title: 'Our services'
             },
             {
-              href: 'javascript:void(0)',
+              href: '/sofbox-saas/contact-us',
               title: 'Contact us'
             }
           ]
@@ -160,10 +160,10 @@ export default {
       ],
 
       socialNavItems: [
-        { href: 'javascript:void(0)', icon: '<i class="fab fa-twitter"></i>' },
-        { href: 'javascript:void(0)', icon: '<i class="fab fa-facebook-f"></i>' },
-        { href: 'javascript:void(0)', icon: '<i class="fab fa-google"></i>' },
-        { href: 'javascript:void(0)', icon: '<i class="fab fa-github"></i>' }
+        { href: '/conic-isv', icon: '<i class="fab fa-twitter"></i>' },
+        { href: '/conic-isv', icon: '<i class="fab fa-facebook-f"></i>' },
+        { href: '/conic-isv', icon: '<i class="fab fa-google"></i>' },
+        { href: '/conic-isv', icon: '<i class="fab fa-github"></i>' }
       ]
     }
   }

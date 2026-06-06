@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <footer id="contact" class="iq-footerr iq-pt-40">
     <div class="container">
       <div class="row">
@@ -18,11 +18,11 @@
             <ul class="iq-contact">
               <li>
                 <i class="ion-ios-location-outline" />
-                <p>Aqabah - th8  - almarsa complex F2</p>
+                <p>Jordan - Amman</p>
               </li>
               <li>
                 <i class="ion-ios-telephone-outline" />
-                <p>+962788675843</p>
+                <p>+962779502553</p>
               </li>
               <li>
                 <i class="ion-ios-email-outline" />
@@ -38,18 +38,18 @@
           <div class="row">
             <div class="col-lg-6 col-md-6 col-sm-6">
               <ul class="menu">
-                <li><a href="javascript:void(0)">Home</a></li>
-                <li><a href="javascript:void(0)">About Us</a></li>
-                <li><a href="javascript:void(0)">Our Team</a></li>
-                <li><a href="javascript:void(0)">Portfolio</a></li>
+                <li><a href="/conic-isv">Home</a></li>
+                <li><a href="/conic-isv">About Us</a></li>
+                <li><a href="/conic-isv">Our Team</a></li>
+                <li><a href="/conic-isv">Portfolio</a></li>
               </ul>
             </div>
             <div class="col-lg-6 col-md-6 col-sm-6">
               <ul class="menu">
-                <li><a href="javascript:void(0)">Faqs</a></li>
-                <li><a href="javascript:void(0)">Blog</a></li>
-                <li><a href="javascript:void(0)">Our Services</a></li>
-                <li><a href="javascript:void(0)">Contact Us</a></li>
+                <li><a href="/conic-isv">Faqs</a></li>
+                <li><a href="/conic-isv">Blog</a></li>
+                <li><a href="/conic-isv">Our Services</a></li>
+                <li><a href="/sofbox-saas/contact-us">Contact Us</a></li>
               </ul>
             </div>
           </div>
@@ -60,13 +60,13 @@
           </h5>
           <ul class="office-day">
             <li>
-              <a href="javascript:void(0)">Help Center</a>
+              <a href="/conic-isv">Help Center</a>
             </li>
             <li>
-              <a href="javascript:void(0)">Product</a>
+              <a href="/conic-isv">Product</a>
             </li>
             <li>
-              <a href="javascript:void(0)">Tool</a>
+              <a href="/conic-isv">Tool</a>
             </li>
           </ul>
         </div>
@@ -76,10 +76,10 @@
         <div class="col-auto mr-auto">
           <ul class="link">
             <li class="d-inline-block iq-mr-20">
-              <a href="javascript:void(0)">Term and Condition</a>
+              <a href="/conic-isv">Term and Condition</a>
             </li>
             <li class="d-inline-block">
-              <a href="javascript:void(0)"> Privacy Policy</a>
+              <a href="/conic-isv"> Privacy Policy</a>
             </li>
           </ul>
         </div>

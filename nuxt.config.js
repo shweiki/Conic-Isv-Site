@@ -8,18 +8,16 @@ export default {
         // subFolders: false // HTML files are generated according to the route path
     },
     head: {
-        title: process.env.npm_package_name || '',
-        meta: [{
-            name: "google-site-verification",
-            content: "iKDG_9ZUxjwmRXd7VtKq8GuK-zHKjnXO5-rWuatNrcw"
-        },
-        { charset: 'utf-8' },
-        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        {
-            hid: 'conic isv',
-            name: 'conic isv',
-            content: process.env.npm_package_description || ''
-        }
+        title: 'Conic ISV | Enterprise Point of Sale Solutions',
+        meta: [
+            { name: 'google-site-verification', content: 'iKDG_9ZUxjwmRXd7VtKq8GuK-zHKjnXO5-rWuatNrcw' },
+            { charset: 'utf-8' },
+            { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+            { hid: 'description', name: 'description', content: 'Conic ISV delivers enterprise-grade Point of Sale solutions — customized POS systems for businesses in Jordan and the Middle East.' },
+            { hid: 'og:title', property: 'og:title', content: 'Conic ISV | Enterprise Point of Sale Solutions' },
+            { hid: 'og:description', property: 'og:description', content: 'Conic ISV delivers enterprise-grade Point of Sale solutions — customized POS systems for businesses in Jordan and the Middle East.' },
+            { hid: 'og:type', property: 'og:type', content: 'website' },
+            { hid: 'og:url', property: 'og:url', content: 'https://conic-isv.com/conic-isv' }
         ],
         link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
         scripts: [{

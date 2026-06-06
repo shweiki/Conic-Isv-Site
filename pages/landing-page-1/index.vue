@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div>
     <Home />
     <div class="main-content">
@@ -32,7 +32,7 @@
                     <label for="inputPassword2" class="sr-only">Password</label>
                     <input id="inputPassword2" type="email" class="form-control" placeholder="Enter your email" autocomplete="new-password">
                   </div>
-                  <a class="button bt-black iq-ml-25" href="javascript:void(0)">subscribe</a>
+                  <a class="button bt-black iq-ml-25" href="/conic-isv">subscribe</a>
                 </form>
               </div>
             </div>
@@ -41,10 +41,10 @@
         <Contact />
         <FooterStyle3>
           <p slot="address">
-            1234 North Avenue Luke Lane, South Bend, IN 360001
+            Jordan - Amman
           </p>
           <p slot="phone">
-            +962788675843
+            +962779502553
             <br>Mon-Fri 8:00am - 8:00pm
             <br>
           </p>
@@ -54,10 +54,10 @@
             <br>
           </p>
           <ul slot="links">
-            <li><a href="javascript:void(0)"><i class="fab fa-twitter" /></a></li>
-            <li><a href="javascript:void(0)"><i class="fab fa-facebook" /></a></li>
-            <li><a href="javascript:void(0)"><i class="fab fa-google" /></a></li>
-            <li><a href="javascript:void(0)"><i class="fab fa-github" /></a></li>
+            <li><a href="/conic-isv"><i class="fab fa-twitter" /></a></li>
+            <li><a href="/conic-isv"><i class="fab fa-facebook" /></a></li>
+            <li><a href="/conic-isv"><i class="fab fa-google" /></a></li>
+            <li><a href="/conic-isv"><i class="fab fa-github" /></a></li>
           </ul>
         </FooterStyle3>
       </footer>

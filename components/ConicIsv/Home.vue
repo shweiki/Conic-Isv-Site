@@ -22,7 +22,7 @@
                 <div class="waves wave-3" />
               </div>
             </div>-->
-            <a href="javascript:void(0)" class="button bt-black iq-mt-5 ">Download</a>
+            <a href="/sofbox-saas/contact-us" class="button bt-black iq-mt-5 ">Get Started</a>
           </div>
           <div class="col-lg-6">
             <img class="banner-img wow bounceInDown" data-wow-duration="2s" :src="require('../../assets/images/banner/17.png')" alt="">
