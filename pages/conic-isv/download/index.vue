@@ -12,13 +12,13 @@
             </p>
             <div class="conic-download-actions">
               <a
-                href="https://github.com/shweiki/conic-erp/releases/latest"
+                href="https://github.com/shweiki/conic-erp/releases/download/v1.0.2/Conic-ERP-Setup-1.0.2.exe"
                 class="conic-btn-primary"
                 target="_blank"
                 rel="noopener"
               >
                 <i class="ion-ios-cloud-download-outline" />
-                Download for Windows
+                Download for Windows — v1.0.2
               </a>
               <a href="/conic-isv/contact-us" class="conic-btn-secondary">
                 Need help? Contact us
@@ -40,7 +40,7 @@
                 <div class="conic-step-number">1</div>
                 <div class="conic-step-body">
                   <h5>Download the installer</h5>
-                  <p>Click the button above to download the latest <strong>conic-erp-setup.exe</strong> from our releases page.</p>
+                  <p>Click the button above to download <strong>Conic-ERP-Setup-1.0.2.exe</strong> directly. The file is ~120 MB.</p>
                 </div>
               </div>
               <div class="conic-step">
