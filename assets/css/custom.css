@@ -1,0 +1,41 @@
+/*
+
+Template: Conic - Angular 8 Software landing page
+Author: iqonic.design
+Version: 1.0
+Design and Developed by: iqonic.design
+
+NOTE: This is main stylesheet of template, This file contains the styling for the actual Template. Please do not change anything here! write in a custom.css file if required!
+
+*/
+
+.far, .fab, .fas {
+    font-weight: 900 !important;
+}
+
+html[dir="rtl"] body {
+    font-family: 'IBM Plex Arabic', 'Inter', sans-serif;
+    text-align: right;
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] h5,
+html[dir="rtl"] h6 {
+    font-family: 'IBM Plex Arabic', 'Plus Jakarta Sans', sans-serif;
+}
+
+html[dir="rtl"] .navbar-nav {
+    padding-right: 0;
+}
+
+html[dir="rtl"] .text-left {
+    text-align: right !important;
+}
+
+html[dir="rtl"] .mr-auto {
+    margin-right: 0 !important;
+    margin-left: auto !important;
+}
